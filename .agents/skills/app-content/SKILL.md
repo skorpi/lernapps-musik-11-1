@@ -143,7 +143,8 @@ Beispiel (Musterseite): `src/choral/syllabisch-melismatisch.yaml`.
 2. Ordner `src/<kapitel>/` mit `chapter.yaml` (Titel, Seitenreihenfolge, `selfAssessment`) und einer Datei pro Seite.
 3. Jede Seite nach „Content structure“; Übungen aus „Exercise patterns“; Fakten für Zeitleiste/`generated` in `src/data/`.
 4. Notenbilder als SVG nach „Figures“.
-5. `npx --no -- lernapps check`, Screenshots ansehen, dann committen; diese Datei im selben Commit anpassen.
+5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt (nur Übungen, die ohne ihre Seite verständlich sind; erzeugte Übungen und Komponenten bevorzugt).
+6. `npx --no -- lernapps check`, Screenshots ansehen, dann committen; diese Datei im selben Commit anpassen.
 
 ## Rules learned from mistakes
 

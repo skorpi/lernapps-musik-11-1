@@ -2,3 +2,13 @@
 title: Notation
 summary: Wie man Musik im Mittelalter aufgeschrieben hat und wie du Quadratnotation liest.
 pages: [notation-entwicklung, quadratnotation-lesen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /notation/notation-entwicklung/#notation-entwicklung-ordnen
+        - /notation/notation-entwicklung/#notation-entwicklung-mensural
+        - /notation/notation-entwicklung/#notation-entwicklung-merkmale
+    - exercises:
+        - /notation/quadratnotation-lesen/#quadratnotation-lesen-neume
+        - /notation/quadratnotation-lesen/#quadratnotation-lesen-neume
+        - /notation/quadratnotation-lesen/#quadratnotation-lesen-neumen

@@ -12,3 +12,25 @@ pages:
     barform,
     mehrstimmigkeit,
   ]
+selfAssessment:
+  pages:
+    - exercises:
+        - /weltliche-musik/auffuehrungspraxis/#auffuehrungspraxis-bordun-g
+        - /weltliche-musik/auffuehrungspraxis/#auffuehrungspraxis-wissen
+        - /weltliche-musik/instrumente-ma/#instrumente-ma-merkmale
+        - /weltliche-musik/instrumente-ma/#instrumente-ma-fest
+    - exercises:
+        - /weltliche-musik/spielleute/#spielleute-aufgaben
+        - /weltliche-musik/spielleute/#spielleute-kirche
+        - /weltliche-musik/vaganten-carmina-burana/#vaganten-carmina-burana-abteilungen
+        - /weltliche-musik/vaganten-carmina-burana/#vaganten-carmina-burana-unterschied
+    - exercises:
+        - /weltliche-musik/minnesang/#minnesang-art
+        - /weltliche-musik/minnesang/#minnesang-merkmale
+        - /weltliche-musik/minne-topoi/#minne-topoi-zuordnen
+        - /weltliche-musik/minne-topoi/#minne-topoi-pastourelle
+    - exercises:
+        - /weltliche-musik/barform/#barform-neue-strophe
+        - /weltliche-musik/barform/#barform-schema
+        - /weltliche-musik/mehrstimmigkeit/#mehrstimmigkeit-erkennen
+        - /weltliche-musik/mehrstimmigkeit/#mehrstimmigkeit-merkmale

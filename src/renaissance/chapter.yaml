@@ -2,3 +2,10 @@
 title: Übergang zur Renaissance
 summary: Wie sich am Ende des Mittelalters das Bild von der Welt und vom Menschen wandelte.
 pages: [weltbild-wandel, menschenbild-wandel]
+selfAssessment:
+  pages:
+    - exercises:
+        - /renaissance/weltbild-wandel/#weltbild-wandel-begriffe
+        - /renaissance/weltbild-wandel/#weltbild-wandel-bedeutung
+        - /renaissance/menschenbild-wandel/#menschenbild-wandel-zuordnen
+        - /renaissance/menschenbild-wandel/#menschenbild-wandel-musik

@@ -2,3 +2,16 @@
 title: Der Gregorianische Choral
 summary: Der einstimmige Gesang der Kirche im Mittelalter, seine Stile und sein Platz im Gottesdienst.
 pages: [choral-merkmale, syllabisch-melismatisch, messe-ordinarium-proprium, psalmodie]
+selfAssessment:
+  pages:
+    - exercises:
+        - /choral/choral-merkmale/#choral-merkmale-erkennen
+        - /choral/choral-merkmale/#choral-merkmale-zeit
+        - /choral/syllabisch-melismatisch/#syllabisch-melismatisch-kyrie
+    - exercises:
+        - /choral/syllabisch-melismatisch/#syllabisch-melismatisch-psalm
+        - /choral/messe-ordinarium-proprium/#messe-ordinarium-proprium-drei
+        - /choral/messe-ordinarium-proprium/#messe-ordinarium-proprium-ordinarium
+    - exercises:
+        - /choral/psalmodie/#psalmodie-reihenfolge
+        - /choral/psalmodie/#psalmodie-begriffe

@@ -2,3 +2,16 @@
 title: Kirchentonarten
 summary: Die sechs Kirchentonleitern erkennen, bestimmen und selbst schreiben.
 pages: [kirchentonarten-stufen, kirchentonart-bestimmen, kirchentonart-schreiben, choral-tonart-vermuten]
+selfAssessment:
+  pages:
+    - exercises:
+        - /kirchentonarten/kirchentonarten-stufen/#kirchentonarten-stufen-folge
+        - /kirchentonarten/kirchentonarten-stufen/#kirchentonarten-stufen-halbton
+        - /kirchentonarten/kirchentonart-bestimmen/#kirchentonart-bestimmen-ueben
+    - exercises:
+        - /kirchentonarten/kirchentonart-bestimmen/#kirchentonart-bestimmen-ueben
+        - /kirchentonarten/kirchentonart-schreiben/#kirchentonart-schreiben-dur-finden
+        - /kirchentonarten/kirchentonart-schreiben/#kirchentonart-schreiben-leiter
+    - exercises:
+        - /kirchentonarten/choral-tonart-vermuten/#choral-tonart-vermuten-kyrie
+        - /kirchentonarten/choral-tonart-vermuten/#choral-tonart-vermuten-schritte
