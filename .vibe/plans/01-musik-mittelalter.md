@@ -171,6 +171,19 @@ Die Hürden sind noch offen (Antwort „weiß ich noch nicht“). Die Fehler unt
 - **Sprache:** nur Deutsch, Du-Form (von der Erstellerin bestätigt).
 - **Hören:** Hörbeispiele nur als YouTube-Videos hinter zwei Klicks, ohne Pflicht; keine Aufgabe hängt davon ab.
 
+### Lerner-Check der Musterseite (behoben)
+
+- Strich nach einer Silbe (Melisma-Linie) war nicht erklärt → Satz im Einstieg und in den Bildbeschreibungen.
+- Widersprüchliche Rückmeldungen beim Zählen auf „ia“ → beide Meldungen sagen jetzt: vom Ton direkt über der Silbe bis zum Ende des Strichs.
+- Erste Zählaufgabe verriet die Antwort („acht Silben“) → Frage ohne Silbenzahl, Fehler „9“ (Hilfslinie mitgezählt) ergänzt.
+- Sequenz, Psalm, Kyrie unerklärt → je ein kurzer Satz bei der ersten Nennung; Jubilus wird direkt am Notenbild B benannt.
+- Psalm-Frage war reines Wiedererkennen → neue Situation (Kloster, 20 Verse, alle singen mit).
+- Zuordnen per Ausschlussverfahren lösbar → eine Bedeutung bleibt übrig (Mehrstimmigkeit).
+- „Gemeinschaft“ vs. „Gemeinde“ → Konvent/Gemeinde erklärt, Aussage „alle Gläubigen“.
+- Hörauftrag nahm die Antwort vorweg → offene Hörfragen; Hinweis auf englische Videotitel.
+- „Als Nächstes“ stand unter jedem Schritt → in den letzten Abschnitt verschoben. (Ein Link zur nächsten Seite erscheint, sobald es sie gibt.)
+- Liedtext in den Notenbildern bei 360 px zu klein → Schrift 18, mehr Abstand zwischen den Tönen.
+
 ### Quellen (geöffnet)
 
 Material der Erstellerin (bleibt lokal, nur Richtschnur, nichts wörtlich): Themenübersicht der Kursarbeit; ABs zu Gregorianik, Psalmodie, Notation, Quadratnotation, Kirchentonarten (inkl. Übungen mit Lösungen), Aufführungspraxis, Instrumente, Spielleute, Vaganten/Carmina Burana, Minne/Barform, Mehrstimmigkeit, Weltbild, Analysetext, Fachsprache.

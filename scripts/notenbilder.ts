@@ -23,7 +23,7 @@ const LINIE = 10; // Abstand der Notenlinien
 const OBEN = 34; // y der obersten Linie
 const UNTEN = OBEN + 4 * LINIE; // y der untersten Linie (e')
 const LINKS = 52; // x des ersten Tons
-const SCHRITT = 24; // Abstand der Töne
+const SCHRITT = 30; // Abstand der Töne
 const PAPIER = "#fffdf7";
 const GROESSE = 1.5; // Anzeigegröße gegenüber den Zeichenkoordinaten
 const TINTE = "#1b1b1b";
@@ -79,7 +79,7 @@ const esc = (t: string): string => t.replace(/&/g, "&amp;").replace(/</g, "&lt;"
 export function zeichne(bild: Notenbild): string {
   const anzahl = bild.silben.reduce((n, s) => n + s.toene.length, 0);
   const breite = LINKS + anzahl * SCHRITT;
-  const textY = UNTEN + 34;
+  const textY = UNTEN + 38;
   // Freier Rand unten: Dort legt die Seite das Lizenz-Schildchen über das Bild.
   const hoehe = textY + 58;
   const teile: string[] = [];
@@ -96,10 +96,10 @@ export function zeichne(bild: Notenbild): string {
     }
     const x = xVon(erster);
     teile.push(
-      `<text x="${x}" y="${textY}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="${TINTE}">${esc(silbe.text)}</text>`,
+      `<text x="${x}" y="${textY}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="${TINTE}">${esc(silbe.text)}</text>`,
     );
     if (silbe.toene.length > 1) {
-      const breiteText = silbe.text.length * 4 + 4;
+      const breiteText = silbe.text.length * 5 + 5;
       teile.push(
         `<line x1="${x + breiteText}" y1="${textY + 1}" x2="${xVon(n - 1) + 4}" y2="${textY + 1}" stroke="${TINTE}" stroke-width="1"/>`,
       );
