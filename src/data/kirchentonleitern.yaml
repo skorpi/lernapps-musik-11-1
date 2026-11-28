@@ -1,0 +1,317 @@
+# Erzeugt von scripts/kirchentonleitern.ts – nicht von Hand ändern.
+# finalis: Anfangs- und Schlusston; dur: Dur-Tonart der Vorzeichen; stufe: Stufe der Finalis in dieser Dur-Tonart;
+# name: Kirchentonart; oben/unten: Name der Nachbarstufe (typischer Fehler: verzählt).
+- { finalis: C, vorzeichen: "keine Vorzeichen", dur: C-Dur, stufe: 1, name: Ionisch, oben: Dorisch, unten: Äolisch }
+- { finalis: D, vorzeichen: "keine Vorzeichen", dur: C-Dur, stufe: 2, name: Dorisch, oben: Phrygisch, unten: Ionisch }
+- { finalis: E, vorzeichen: "keine Vorzeichen", dur: C-Dur, stufe: 3, name: Phrygisch, oben: Lydisch, unten: Dorisch }
+- {
+    finalis: F,
+    vorzeichen: "keine Vorzeichen",
+    dur: C-Dur,
+    stufe: 4,
+    name: Lydisch,
+    oben: Mixolydisch,
+    unten: Phrygisch,
+  }
+- { finalis: G, vorzeichen: "keine Vorzeichen", dur: C-Dur, stufe: 5, name: Mixolydisch, oben: Äolisch, unten: Lydisch }
+- { finalis: A, vorzeichen: "keine Vorzeichen", dur: C-Dur, stufe: 6, name: Äolisch, oben: Ionisch, unten: Mixolydisch }
+- { finalis: G, vorzeichen: "1 ♯ (fis)", dur: G-Dur, stufe: 1, name: Ionisch, oben: Dorisch, unten: Äolisch }
+- { finalis: A, vorzeichen: "1 ♯ (fis)", dur: G-Dur, stufe: 2, name: Dorisch, oben: Phrygisch, unten: Ionisch }
+- { finalis: H, vorzeichen: "1 ♯ (fis)", dur: G-Dur, stufe: 3, name: Phrygisch, oben: Lydisch, unten: Dorisch }
+- { finalis: C, vorzeichen: "1 ♯ (fis)", dur: G-Dur, stufe: 4, name: Lydisch, oben: Mixolydisch, unten: Phrygisch }
+- { finalis: D, vorzeichen: "1 ♯ (fis)", dur: G-Dur, stufe: 5, name: Mixolydisch, oben: Äolisch, unten: Lydisch }
+- { finalis: E, vorzeichen: "1 ♯ (fis)", dur: G-Dur, stufe: 6, name: Äolisch, oben: Ionisch, unten: Mixolydisch }
+- { finalis: D, vorzeichen: "2 ♯ (fis, cis)", dur: D-Dur, stufe: 1, name: Ionisch, oben: Dorisch, unten: Äolisch }
+- { finalis: E, vorzeichen: "2 ♯ (fis, cis)", dur: D-Dur, stufe: 2, name: Dorisch, oben: Phrygisch, unten: Ionisch }
+- { finalis: Fis, vorzeichen: "2 ♯ (fis, cis)", dur: D-Dur, stufe: 3, name: Phrygisch, oben: Lydisch, unten: Dorisch }
+- { finalis: G, vorzeichen: "2 ♯ (fis, cis)", dur: D-Dur, stufe: 4, name: Lydisch, oben: Mixolydisch, unten: Phrygisch }
+- { finalis: A, vorzeichen: "2 ♯ (fis, cis)", dur: D-Dur, stufe: 5, name: Mixolydisch, oben: Äolisch, unten: Lydisch }
+- { finalis: H, vorzeichen: "2 ♯ (fis, cis)", dur: D-Dur, stufe: 6, name: Äolisch, oben: Ionisch, unten: Mixolydisch }
+- { finalis: A, vorzeichen: "3 ♯ (fis, cis, gis)", dur: A-Dur, stufe: 1, name: Ionisch, oben: Dorisch, unten: Äolisch }
+- {
+    finalis: H,
+    vorzeichen: "3 ♯ (fis, cis, gis)",
+    dur: A-Dur,
+    stufe: 2,
+    name: Dorisch,
+    oben: Phrygisch,
+    unten: Ionisch,
+  }
+- {
+    finalis: Cis,
+    vorzeichen: "3 ♯ (fis, cis, gis)",
+    dur: A-Dur,
+    stufe: 3,
+    name: Phrygisch,
+    oben: Lydisch,
+    unten: Dorisch,
+  }
+- {
+    finalis: D,
+    vorzeichen: "3 ♯ (fis, cis, gis)",
+    dur: A-Dur,
+    stufe: 4,
+    name: Lydisch,
+    oben: Mixolydisch,
+    unten: Phrygisch,
+  }
+- {
+    finalis: E,
+    vorzeichen: "3 ♯ (fis, cis, gis)",
+    dur: A-Dur,
+    stufe: 5,
+    name: Mixolydisch,
+    oben: Äolisch,
+    unten: Lydisch,
+  }
+- {
+    finalis: Fis,
+    vorzeichen: "3 ♯ (fis, cis, gis)",
+    dur: A-Dur,
+    stufe: 6,
+    name: Äolisch,
+    oben: Ionisch,
+    unten: Mixolydisch,
+  }
+- {
+    finalis: E,
+    vorzeichen: "4 ♯ (fis, cis, gis, dis)",
+    dur: E-Dur,
+    stufe: 1,
+    name: Ionisch,
+    oben: Dorisch,
+    unten: Äolisch,
+  }
+- {
+    finalis: Fis,
+    vorzeichen: "4 ♯ (fis, cis, gis, dis)",
+    dur: E-Dur,
+    stufe: 2,
+    name: Dorisch,
+    oben: Phrygisch,
+    unten: Ionisch,
+  }
+- {
+    finalis: Gis,
+    vorzeichen: "4 ♯ (fis, cis, gis, dis)",
+    dur: E-Dur,
+    stufe: 3,
+    name: Phrygisch,
+    oben: Lydisch,
+    unten: Dorisch,
+  }
+- {
+    finalis: A,
+    vorzeichen: "4 ♯ (fis, cis, gis, dis)",
+    dur: E-Dur,
+    stufe: 4,
+    name: Lydisch,
+    oben: Mixolydisch,
+    unten: Phrygisch,
+  }
+- {
+    finalis: H,
+    vorzeichen: "4 ♯ (fis, cis, gis, dis)",
+    dur: E-Dur,
+    stufe: 5,
+    name: Mixolydisch,
+    oben: Äolisch,
+    unten: Lydisch,
+  }
+- {
+    finalis: Cis,
+    vorzeichen: "4 ♯ (fis, cis, gis, dis)",
+    dur: E-Dur,
+    stufe: 6,
+    name: Äolisch,
+    oben: Ionisch,
+    unten: Mixolydisch,
+  }
+- {
+    finalis: H,
+    vorzeichen: "5 ♯ (fis, cis, gis, dis, ais)",
+    dur: H-Dur,
+    stufe: 1,
+    name: Ionisch,
+    oben: Dorisch,
+    unten: Äolisch,
+  }
+- {
+    finalis: Cis,
+    vorzeichen: "5 ♯ (fis, cis, gis, dis, ais)",
+    dur: H-Dur,
+    stufe: 2,
+    name: Dorisch,
+    oben: Phrygisch,
+    unten: Ionisch,
+  }
+- {
+    finalis: Dis,
+    vorzeichen: "5 ♯ (fis, cis, gis, dis, ais)",
+    dur: H-Dur,
+    stufe: 3,
+    name: Phrygisch,
+    oben: Lydisch,
+    unten: Dorisch,
+  }
+- {
+    finalis: E,
+    vorzeichen: "5 ♯ (fis, cis, gis, dis, ais)",
+    dur: H-Dur,
+    stufe: 4,
+    name: Lydisch,
+    oben: Mixolydisch,
+    unten: Phrygisch,
+  }
+- {
+    finalis: Fis,
+    vorzeichen: "5 ♯ (fis, cis, gis, dis, ais)",
+    dur: H-Dur,
+    stufe: 5,
+    name: Mixolydisch,
+    oben: Äolisch,
+    unten: Lydisch,
+  }
+- {
+    finalis: Gis,
+    vorzeichen: "5 ♯ (fis, cis, gis, dis, ais)",
+    dur: H-Dur,
+    stufe: 6,
+    name: Äolisch,
+    oben: Ionisch,
+    unten: Mixolydisch,
+  }
+- { finalis: F, vorzeichen: "1 ♭ (b)", dur: F-Dur, stufe: 1, name: Ionisch, oben: Dorisch, unten: Äolisch }
+- { finalis: G, vorzeichen: "1 ♭ (b)", dur: F-Dur, stufe: 2, name: Dorisch, oben: Phrygisch, unten: Ionisch }
+- { finalis: A, vorzeichen: "1 ♭ (b)", dur: F-Dur, stufe: 3, name: Phrygisch, oben: Lydisch, unten: Dorisch }
+- { finalis: B, vorzeichen: "1 ♭ (b)", dur: F-Dur, stufe: 4, name: Lydisch, oben: Mixolydisch, unten: Phrygisch }
+- { finalis: C, vorzeichen: "1 ♭ (b)", dur: F-Dur, stufe: 5, name: Mixolydisch, oben: Äolisch, unten: Lydisch }
+- { finalis: D, vorzeichen: "1 ♭ (b)", dur: F-Dur, stufe: 6, name: Äolisch, oben: Ionisch, unten: Mixolydisch }
+- { finalis: B, vorzeichen: "2 ♭ (b, es)", dur: B-Dur, stufe: 1, name: Ionisch, oben: Dorisch, unten: Äolisch }
+- { finalis: C, vorzeichen: "2 ♭ (b, es)", dur: B-Dur, stufe: 2, name: Dorisch, oben: Phrygisch, unten: Ionisch }
+- { finalis: D, vorzeichen: "2 ♭ (b, es)", dur: B-Dur, stufe: 3, name: Phrygisch, oben: Lydisch, unten: Dorisch }
+- { finalis: Es, vorzeichen: "2 ♭ (b, es)", dur: B-Dur, stufe: 4, name: Lydisch, oben: Mixolydisch, unten: Phrygisch }
+- { finalis: F, vorzeichen: "2 ♭ (b, es)", dur: B-Dur, stufe: 5, name: Mixolydisch, oben: Äolisch, unten: Lydisch }
+- { finalis: G, vorzeichen: "2 ♭ (b, es)", dur: B-Dur, stufe: 6, name: Äolisch, oben: Ionisch, unten: Mixolydisch }
+- { finalis: Es, vorzeichen: "3 ♭ (b, es, as)", dur: Es-Dur, stufe: 1, name: Ionisch, oben: Dorisch, unten: Äolisch }
+- { finalis: F, vorzeichen: "3 ♭ (b, es, as)", dur: Es-Dur, stufe: 2, name: Dorisch, oben: Phrygisch, unten: Ionisch }
+- { finalis: G, vorzeichen: "3 ♭ (b, es, as)", dur: Es-Dur, stufe: 3, name: Phrygisch, oben: Lydisch, unten: Dorisch }
+- {
+    finalis: As,
+    vorzeichen: "3 ♭ (b, es, as)",
+    dur: Es-Dur,
+    stufe: 4,
+    name: Lydisch,
+    oben: Mixolydisch,
+    unten: Phrygisch,
+  }
+- { finalis: B, vorzeichen: "3 ♭ (b, es, as)", dur: Es-Dur, stufe: 5, name: Mixolydisch, oben: Äolisch, unten: Lydisch }
+- { finalis: C, vorzeichen: "3 ♭ (b, es, as)", dur: Es-Dur, stufe: 6, name: Äolisch, oben: Ionisch, unten: Mixolydisch }
+- {
+    finalis: As,
+    vorzeichen: "4 ♭ (b, es, as, des)",
+    dur: As-Dur,
+    stufe: 1,
+    name: Ionisch,
+    oben: Dorisch,
+    unten: Äolisch,
+  }
+- {
+    finalis: B,
+    vorzeichen: "4 ♭ (b, es, as, des)",
+    dur: As-Dur,
+    stufe: 2,
+    name: Dorisch,
+    oben: Phrygisch,
+    unten: Ionisch,
+  }
+- {
+    finalis: C,
+    vorzeichen: "4 ♭ (b, es, as, des)",
+    dur: As-Dur,
+    stufe: 3,
+    name: Phrygisch,
+    oben: Lydisch,
+    unten: Dorisch,
+  }
+- {
+    finalis: Des,
+    vorzeichen: "4 ♭ (b, es, as, des)",
+    dur: As-Dur,
+    stufe: 4,
+    name: Lydisch,
+    oben: Mixolydisch,
+    unten: Phrygisch,
+  }
+- {
+    finalis: Es,
+    vorzeichen: "4 ♭ (b, es, as, des)",
+    dur: As-Dur,
+    stufe: 5,
+    name: Mixolydisch,
+    oben: Äolisch,
+    unten: Lydisch,
+  }
+- {
+    finalis: F,
+    vorzeichen: "4 ♭ (b, es, as, des)",
+    dur: As-Dur,
+    stufe: 6,
+    name: Äolisch,
+    oben: Ionisch,
+    unten: Mixolydisch,
+  }
+- {
+    finalis: Des,
+    vorzeichen: "5 ♭ (b, es, as, des, ges)",
+    dur: Des-Dur,
+    stufe: 1,
+    name: Ionisch,
+    oben: Dorisch,
+    unten: Äolisch,
+  }
+- {
+    finalis: Es,
+    vorzeichen: "5 ♭ (b, es, as, des, ges)",
+    dur: Des-Dur,
+    stufe: 2,
+    name: Dorisch,
+    oben: Phrygisch,
+    unten: Ionisch,
+  }
+- {
+    finalis: F,
+    vorzeichen: "5 ♭ (b, es, as, des, ges)",
+    dur: Des-Dur,
+    stufe: 3,
+    name: Phrygisch,
+    oben: Lydisch,
+    unten: Dorisch,
+  }
+- {
+    finalis: Ges,
+    vorzeichen: "5 ♭ (b, es, as, des, ges)",
+    dur: Des-Dur,
+    stufe: 4,
+    name: Lydisch,
+    oben: Mixolydisch,
+    unten: Phrygisch,
+  }
+- {
+    finalis: As,
+    vorzeichen: "5 ♭ (b, es, as, des, ges)",
+    dur: Des-Dur,
+    stufe: 5,
+    name: Mixolydisch,
+    oben: Äolisch,
+    unten: Lydisch,
+  }
+- {
+    finalis: B,
+    vorzeichen: "5 ♭ (b, es, as, des, ges)",
+    dur: Des-Dur,
+    stufe: 6,
+    name: Äolisch,
+    oben: Ionisch,
+    unten: Mixolydisch,
+  }

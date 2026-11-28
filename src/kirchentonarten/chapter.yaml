@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Kirchentonarten
 summary: Die sechs Kirchentonleitern erkennen, bestimmen und selbst schreiben.
-pages: [kirchentonarten-stufen]
+pages: [kirchentonarten-stufen, kirchentonart-bestimmen]
