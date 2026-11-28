@@ -16,7 +16,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du kennst den Choral als einstimmigen, lateinischen Gesang. Auf dieser Seite lernst du seine zwei Stile am
+      Du kennst die Merkmale des Chorals. Auf dieser Seite lernst du seine zwei Stile am
       Notenbild zu erkennen und zu erklären, wofür jeder Stil gedacht war.
   - type: section
     id: einstieg

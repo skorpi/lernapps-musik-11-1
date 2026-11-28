@@ -15,6 +15,16 @@ interface Silbe {
 interface Notenbild {
   datei: string;
   silben: Silbe[];
+  /** Lied mit Takt: Notenhälse, Taktangabe und Taktstriche nach je `proTakt` Tönen (alle Töne Viertel). */
+  takt?: { proTakt: number };
+  /** Nach diesen Tönen (Index über alle Töne) steht ein kurzer senkrechter Strich: Einschnitt in der Mitte des Verses. */
+  trenner?: number[];
+  /** Nach diesen Tönen beginnt eine neue Zeile mit eigenem Notensystem. */
+  umbruch?: number[];
+  /** Abstand der Töne, wenn die Silben länger sind (Standard: SCHRITT). */
+  schritt?: number;
+  /** Gibt die Lage dieser Töne in Prozent der Bildgröße aus (für Marker einer labelled-figure). */
+  marken?: number[];
   /** Markiert Töne mit einer Klammer darüber und einer Beschriftung (Indizes über alle Töne, einschließlich). */
   klammern?: { von: number; bis: number; text: string }[];
 }
@@ -32,7 +42,7 @@ const STAMM = ["c", "d", "e", "f", "g", "a", "h"] as const;
 
 /** Diatonischer Abstand zum e' (unterste Linie = 0, ein Schritt = halber Linienabstand). */
 export function stufe(ton: Ton): number {
-  const name = ton.replace(/'/g, "");
+  const name = stammton(ton);
   const index = STAMM.indexOf(name as (typeof STAMM)[number]);
   if (index < 0) throw new Error(`unbekannter Ton: ${ton}`);
   const striche = (ton.match(/'/g) ?? []).length;
@@ -41,6 +51,35 @@ export function stufe(ton: Ton): number {
 }
 
 const yVon = (s: number): number => UNTEN - (s * LINIE) / 2;
+
+/** Der Stammton eines Tons: "fis'" → "f", "es'" → "e", "b'" → "h", "as'" → "a". */
+export function stammton(ton: Ton): string {
+  const name = ton.replace(/'/g, "");
+  if (name === "b") return "h";
+  if (name === "as" || name === "es") return name[0] ?? "";
+  if (name.endsWith("is") || name.endsWith("es")) return name.slice(0, -2);
+  return name;
+}
+
+/** Das Vorzeichen eines Tons: 1 = Kreuz, -1 = b, 0 = keins. */
+export function vorzeichen(ton: Ton): number {
+  const name = ton.replace(/'/g, "");
+  if (name === "b" || name === "as" || name === "es") return -1;
+  if (name.length > 1 && name.endsWith("es")) return -1;
+  if (name.length > 1 && name.endsWith("is")) return 1;
+  return 0;
+}
+
+function kreuz(x: number, y: number): string {
+  return (
+    `<path d="M${x - 2} ${y - 8} V${y + 8} M${x + 2} ${y - 9} V${y + 7}" stroke="${TINTE}" stroke-width="1.2"/>` +
+    `<path d="M${x - 5} ${y - 2} L${x + 5} ${y - 4.5} M${x - 5} ${y + 4} L${x + 5} ${y + 1.5}" stroke="${TINTE}" stroke-width="2.4"/>`
+  );
+}
+
+function be(x: number, y: number): string {
+  return `<path d="M${x - 3} ${y - 12} V${y + 4} C${x + 4} ${y} ${x + 5} ${y - 6} ${x - 3} ${y - 3}" fill="none" stroke="${TINTE}" stroke-width="1.6"/>`;
+}
 
 function violinschluessel(x: number): string {
   // Eigene, vereinfachte Form des Violinschlüssels; die Schnecke liegt um die g'-Linie.
@@ -61,13 +100,23 @@ function violinschluessel(x: number): string {
   );
 }
 
-function notenkopf(x: number, s: number): string {
+function notenkopf(x: number, s: number, ton: Ton = "", hals = false): string {
   const y = yVon(s);
+  const v = vorzeichen(ton);
+  const zeichen = v === 1 ? kreuz(x - 13, y) : v === -1 ? be(x - 13, y) : "";
+  const strich = hals
+    ? s >= 4
+      ? `<line x1="${x - 5.2}" y1="${y + 1}" x2="${x - 5.2}" y2="${y + 30}" stroke="${TINTE}" stroke-width="1.3"/>`
+      : `<line x1="${x + 5.2}" y1="${y - 1}" x2="${x + 5.2}" y2="${y - 30}" stroke="${TINTE}" stroke-width="1.3"/>`
+    : "";
   let hilfslinien = "";
   for (let h = -2; h >= s; h -= 2) hilfslinien += linie(x - 9, x + 9, yVon(h));
   for (let h = 10; h <= s; h += 2) hilfslinien += linie(x - 9, x + 9, yVon(h));
   return (
-    hilfslinien + `<ellipse cx="${x}" cy="${y}" rx="5.6" ry="4.1" transform="rotate(-20 ${x} ${y})" fill="${TINTE}"/>`
+    hilfslinien +
+    zeichen +
+    strich +
+    `<ellipse cx="${x}" cy="${y}" rx="5.6" ry="4.1" transform="rotate(-20 ${x} ${y})" fill="${TINTE}"/>`
   );
 }
 
@@ -77,42 +126,78 @@ const linie = (x1: number, x2: number, y: number): string =>
 const esc = (t: string): string => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 
 export function zeichne(bild: Notenbild): string {
-  const anzahl = bild.silben.reduce((n, s) => n + s.toene.length, 0);
-  const breite = LINKS + anzahl * SCHRITT;
-  const textY = UNTEN + 38;
+  const schritt = bild.schritt ?? SCHRITT;
+  const trenner = new Set(bild.trenner ?? []);
+  const umbruch = new Set(bild.umbruch ?? []);
+  const links = LINKS + (bild.takt ? 22 : 0);
+  const zeilenHoehe = UNTEN + 50; // Notensystem mit Text darunter
+  // Lage jedes Tons: Zeile und x; nach einem Trenner oder Taktstrich etwas mehr Platz, nach einem Umbruch neue Zeile
+  const lage: { zeile: number; x: number }[] = [];
+  let zeile = 0;
+  let x = links;
+  const zeilenBreite: number[] = [];
+  const alle = bild.silben.flatMap((silbe) => silbe.toene);
+  alle.forEach((_, i) => {
+    lage.push({ zeile, x });
+    x += schritt;
+    if (trenner.has(i) || (bild.takt && (i + 1) % bild.takt.proTakt === 0)) x += schritt / 2;
+    if (umbruch.has(i)) {
+      zeilenBreite.push(x);
+      zeile++;
+      x = links;
+    }
+  });
+  zeilenBreite.push(x);
+  const breite = Math.max(...zeilenBreite);
+  const zeilen = zeilenBreite.length;
+  const pos = (i: number): { zeile: number; x: number } => lage[i] ?? { zeile: 0, x: 0 };
   // Freier Rand unten: Dort legt die Seite das Lizenz-Schildchen über das Bild.
-  const hoehe = textY + 58;
-  const teile: string[] = [];
-  teile.push(`<rect x="0" y="0" width="${breite}" height="${hoehe}" rx="6" fill="${PAPIER}"/>`);
-  for (let i = 0; i < 5; i++) teile.push(linie(6, breite - 8, OBEN + i * LINIE));
-  teile.push(violinschluessel(22));
+  const hoehe = zeilen * zeilenHoehe + 46;
+  const textY = UNTEN + 38;
+  const dy = (z: number): number => z * zeilenHoehe;
+  const teile: string[] = [`<rect x="0" y="0" width="${breite}" height="${hoehe}" rx="6" fill="${PAPIER}"/>`];
+  for (let z = 0; z < zeilen; z++) {
+    const inhalt: string[] = [];
+    for (let i = 0; i < 5; i++) inhalt.push(linie(6, breite - 8, OBEN + i * LINIE));
+    inhalt.push(violinschluessel(22));
+    if (bild.takt && z === 0) {
+      const zahl = (t: string, y: number): string =>
+        `<text x="52" y="${y}" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="21" fill="${TINTE}">${t}</text>`;
+      inhalt.push(zahl(String(bild.takt.proTakt), OBEN + 18) + zahl("4", OBEN + 38));
+    }
+    teile.push(`<g transform="translate(0 ${dy(z)})">${inhalt.join("")}</g>`);
+  }
   let n = 0;
-  const xVon = (i: number): number => LINKS + i * SCHRITT;
   for (const silbe of bild.silben) {
     const erster = n;
     for (const ton of silbe.toene) {
-      teile.push(notenkopf(xVon(n), stufe(ton)));
+      const p = pos(n);
+      const stueck: string[] = [notenkopf(p.x, stufe(ton), ton, bild.takt !== undefined)];
+      const strichNach = (bild.takt && (n + 1) % bild.takt.proTakt === 0) || trenner.has(n);
+      if (strichNach) {
+        const xt = p.x + (schritt * 3) / 4;
+        const kurz = trenner.has(n) ? 10 : 0;
+        stueck.push(
+          `<line x1="${xt}" y1="${OBEN + kurz}" x2="${xt}" y2="${UNTEN - kurz}" stroke="${TINTE}" stroke-width="1.5"/>`,
+        );
+      }
+      teile.push(`<g transform="translate(0 ${dy(p.zeile)})">${stueck.join("")}</g>`);
       n++;
     }
-    const x = xVon(erster);
-    teile.push(
-      `<text x="${x}" y="${textY}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="${TINTE}">${esc(silbe.text)}</text>`,
-    );
+    const p0 = pos(erster);
+    const pn = pos(n - 1);
+    let text = `<text x="${p0.x}" y="${textY}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="${TINTE}">${esc(silbe.text)}</text>`;
     if (silbe.toene.length > 1) {
       const breiteText = silbe.text.length * 5 + 5;
-      teile.push(
-        `<line x1="${x + breiteText}" y1="${textY + 1}" x2="${xVon(n - 1) + 4}" y2="${textY + 1}" stroke="${TINTE}" stroke-width="1"/>`,
-      );
+      text += `<line x1="${p0.x + breiteText}" y1="${textY + 1}" x2="${pn.x + 4}" y2="${textY + 1}" stroke="${TINTE}" stroke-width="1"/>`;
     }
+    teile.push(`<g transform="translate(0 ${dy(p0.zeile)})">${text}</g>`);
   }
-  for (const k of bild.klammern ?? []) {
-    const x1 = xVon(k.von) - 7;
-    const x2 = xVon(k.bis) + 7;
-    const y = 12;
-    teile.push(
-      `<path d="M${x1} ${y + 6} V${y} H${x2} V${y + 6}" fill="none" stroke="${TINTE}" stroke-width="1.2"/>` +
-        `<text x="${(x1 + x2) / 2}" y="${y - 3}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="${TINTE}">${esc(k.text)}</text>`,
-    );
+  for (const m of bild.marken ?? []) {
+    const p = pos(m);
+    const px = Math.round((p.x / breite) * 1000) / 10;
+    const py = Math.round(((dy(p.zeile) + OBEN - 14) / hoehe) * 1000) / 10;
+    console.log(`${bild.datei}: Ton ${m} bei x ${px} %, y ${py} %`);
   }
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" width="${breite * GROESSE}" height="${hoehe * GROESSE}" viewBox="0 0 ${breite} ${hoehe}">` +
@@ -148,6 +233,23 @@ export const BILDER: Notenbild[] = [
   {
     datei: "kyrie-melisma.svg",
     silben: silben("Ky-:d' ri-:f',g',f' e:e',f',g',a',g',f',e',f',e',d'"),
+  },
+  // Zum Vergleich: ein Lied mit Takt (eigene Melodie, Silben „la“)
+  {
+    datei: "lied-mit-takt.svg",
+    silben: silben("la:c'' la:a' la:g' la:a' la:f' la:g' la:a' la:f' la:g' la:e' la:f' la:d'"),
+    takt: { proTakt: 4 },
+  },
+  // Psalmton (vereinfacht, 8. Ton) auf den Anfang von Psalm 112 (111) „Beatus vir“
+  {
+    datei: "psalmton-beatus-vir.svg",
+    silben: silben(
+      "Be-:g' a-:a' tus:c'' vir:c'' qui:c'' ti-:c'' met:c'' Do-:d'' mi-:c'' num,:c'' in:c'' man-:c'' da-:c'' tis:c'' e-:c'' jus:c'' vo-:a' let:c'' ni-:a' mis.:g'",
+    ),
+    trenner: [9],
+    umbruch: [9],
+    schritt: 44,
+    marken: [1, 4, 8, 17, 19],
   },
 ];
 

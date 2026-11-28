@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Der Gregorianische Choral
 summary: Der einstimmige Gesang der Kirche im Mittelalter, seine Stile und sein Platz im Gottesdienst.
-pages: [syllabisch-melismatisch]
+pages: [choral-merkmale, syllabisch-melismatisch, messe-ordinarium-proprium, psalmodie]

@@ -416,7 +416,8 @@ page, which a link. -->
       change: change the pattern first.
       Creator: videotitel auf englisch ist total ok. passt so, sieht gut aus
 - [x] Kapitel grundlagen: Wiederholungsseite das-brauchst-du (Ganz-/Halbton, Dur-Tonleiter, Vorzeichen) mit 2 Kontrollfragen und Link zu musik-tonhoehe-harmonik
-- [ ] Kapitel choral: Seiten choral-merkmale, messe-ordinarium-proprium (Datendatei messe.yaml), psalmodie (labelled-figure Psalmformel) nach der Musterseite, mit Selbsteinschätzung
+- [x] Kapitel choral: Seiten choral-merkmale, messe-ordinarium-proprium (Datendatei messe.yaml), psalmodie (labelled-figure Psalmformel) nach der Musterseite, mit Selbsteinschätzung
+- [ ] Selbsteinschätzungen aller Kapitel außer grundlagen (Skill lernapps-explainer-self-assessment)
 - [ ] Kapitel notation: notation-entwicklung (notation.yaml, Zeitleiste, generated-Ordnen) und quadratnotation-lesen mit Komponente NeumenLesen (Logik, Test, Beispiele)
 - [ ] Komponente Klaviatur und Seite kirchentonarten/kirchentonarten-stufen (kirchentonarten.yaml)
 - [ ] Datendatei kirchentonleitern.yaml (per Skript erzeugt, geprüft) und Seite kirchentonart-bestimmen mit generated-Übung (Muster 8)
