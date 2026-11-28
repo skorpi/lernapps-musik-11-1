@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Weltliche Musik des Mittelalters
+summary: Wie Spielleute, Vaganten und Minnesänger musizierten, und wie die Mehrstimmigkeit entstand.
+pages: [auffuehrungspraxis, instrumente-ma, spielleute, vaganten-carmina-burana]

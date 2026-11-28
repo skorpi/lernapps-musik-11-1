@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Instrumente des Mittelalters
+description: "Mittelalterliche Instrumente nach Gruppen ordnen und die Merkmale der Instrumentalmusik nennen: hoch, hell, kleine Besetzungen, laut und leise."
+scope: |
+  Die Seite stellt die Instrumente des Mittelalters vor und die Merkmale ihrer Musik. Das Mittelalter übernahm vor
+  allem die Instrumente der Antike; sie waren nicht genormt, deshalb gab es viele Formen und Namen. Gruppen:
+  Streichinstrumente (Fiedel, ab dem 10. Jahrhundert, Vorläufer der Geige), Blasinstrumente (Blockflöten, Querflöten
+  aus Holz, Schalmei als Vorläufer der Oboe, Trompete; die Klarinette entstand erst um 1700), Zupfinstrumente (Harfe,
+  Leier, Laute, Psalterium als Vorform der Zither), Schlaginstrumente (Handtrommeln, Schellentrommel, Triangel,
+  Pauken) und die Drehleier, die in der Renaissance verschwand. Merkmale: Im frühen Mittelalter gab es keine
+  Bassinstrumente (lange, starke Saiten konnte man nicht herstellen); die Musik klang hoch, hell und durchdringend,
+  tiefe Lagen kamen nur von Schlaginstrumenten. Man unterschied laute Ensembles (heute „Alta Capella“: Schalmei,
+  Pommer, Trompete) für offizielle Anlässe, Krieg und Tanz, und leise Ensembles („Bassa Capella“: Saiteninstrumente,
+  Flöten) für Tanz und zur Begleitung von Gesang. Ein Orchester gab es nicht: meist spielten ein bis drei Musiker,
+  selten mehr als fünf oder sechs, und keine Stimme wurde von mehreren gleichen Instrumenten gespielt.
+blocks:
+  - type: text
+    text: |
+      Du kennst die Bausteine der Begleitung. Auf dieser Seite lernst du, auf welchen Instrumenten sie gespielt wurden
+      und wie die Instrumentalmusik des Mittelalters klang.
+  - type: section
+    id: einstieg
+    title: Schon im Mittelalter?
+    blocks:
+      - type: multiple-choice
+        id: instrumente-ma-einstieg
+        text: Welche dieser Instrumente gab es schon im Mittelalter? Rate zuerst, dann lies weiter.
+        options:
+          - text: Fiedel
+            correct: true
+            info: Die Fiedel entstand im 10. Jahrhundert. Aus ihr entwickelte sich später die Geige.
+          - text: Harfe
+            correct: true
+            info: Die Harfe kannte man schon in der Antike. Im Mittelalter war sie das wichtigste Zupfinstrument.
+          - text: Schalmei
+            correct: true
+            info: Die Schalmei ist ein lautes Holzblasinstrument. Aus ihr ging die Oboe hervor.
+          - text: Klarinette
+            correct: false
+            info: Die Klarinette entstand erst um 1700, also lange nach dem Mittelalter.
+        explanation: Viele Instrumente des Mittelalters sind Vorläufer heutiger Instrumente. Die Klarinette gehört nicht dazu.
+  - type: section
+    id: erklaerung
+    title: Instrumente und ihr Klang
+    blocks:
+      - type: table
+        caption: Instrumente des Mittelalters nach Gruppen
+        header: [Gruppe, Instrumente]
+        rowHeaders: true
+        rows:
+          - [Streichinstrumente, "Fiedel (Vorläufer der Geige)"]
+          - [Blasinstrumente, "Blockflöte, Querflöte aus Holz, Schalmei, Trompete"]
+          - [Zupfinstrumente, "Harfe, Leier, Laute, Psalterium"]
+          - [Schlaginstrumente, "Handtrommeln, Schellentrommel, Triangel, Pauken"]
+      - type: text
+        text: |
+          Im frühen Mittelalter gab es **keine Bassinstrumente**: Lange, starke Saiten konnte man noch nicht herstellen.
+          Die Musik klang deshalb **hoch, hell und durchdringend**. Man unterschied **laute** Ensembles (heute „Alta
+          Capella“ genannt: Schalmei, Trompete) für offizielle Anlässe, Krieg und Tanz und **leise** Ensembles („Bassa
+          Capella“: Saiteninstrumente, Flöten) für Tanz und Gesang.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Ein Orchester gab es nicht. Meist spielten ein bis drei Musiker, und keine Stimme wurde von mehreren gleichen Instrumenten gespielt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: instrumente-ma-gruppen
+        text: Ordne jedes Instrument seiner Gruppe zu.
+        pairs:
+          - left: Fiedel
+            right: Streichinstrument
+          - left: Schalmei
+            right: Blasinstrument
+          - left: Psalterium
+            right: Zupfinstrument
+          - left: Schellentrommel
+            right: Schlaginstrument
+        explanation: Das Psalterium ist eine Vorform der Zither, man zupft seine Saiten.
+      - type: single-choice
+        id: instrumente-ma-fest
+        text: Ein Fürst zieht feierlich in die Stadt ein, die Musik soll weithin zu hören sein. Welches Ensemble passt?
+        options:
+          - text: Schalmeien und Trompete
+            correct: true
+            info: Das ist eine laute Besetzung, die Alta Capella. Sie spielte bei offiziellen Anlässen.
+          - text: Harfe und Blockflöte
+            correct: false
+            info: Harfe und Flöte sind leise Instrumente. Sie passen zur Begleitung von Gesang oder zum Tanz im Saal.
+          - text: ein Orchester mit vielen Geigen
+            correct: false
+            info: Orchester gab es im Mittelalter nicht. Es spielten nur wenige Musiker zusammen.
+        explanation: "Für den feierlichen Einzug im Freien nahm man die lauten Instrumente: Schalmeien und Trompete."
+      - type: true-false
+        id: instrumente-ma-bass
+        text: Die Instrumentalmusik des frühen Mittelalters hatte einen kräftigen, tiefen Bass.
+        answer: false
+        explanation: Bassinstrumente fehlten, weil man lange, starke Saiten nicht herstellen konnte. Die Musik klang hoch und hell, tiefe Töne kamen nur von Schlaginstrumenten.
+      - type: multiple-choice
+        id: instrumente-ma-merkmale
+        text: Welche Merkmale gelten für die Instrumentalmusik des Mittelalters? Wähle alle.
+        options:
+          - text: kleine Besetzungen mit ein bis drei Musikern
+            correct: true
+            info: Selten spielten mehr als fünf oder sechs Musiker zusammen.
+          - text: laute und leise Ensembles für verschiedene Anlässe
+            correct: true
+            info: Laut für Feste und Krieg, leise für Gesang und Tanz im Saal.
+          - text: genormte Instrumente in festen Größen
+            correct: false
+            info: Instrumente waren nicht genormt. Darum gab es viele Formen und Namen.
+          - text: jede Stimme mehrfach besetzt
+            correct: false
+            info: Das kennt man vom Orchester. Im Mittelalter spielte jedes Instrument seine eigene Stimme.
+        explanation: Wenige Musiker, laute und leise Gruppen, viele verschiedene Instrumentenformen.
+  - type: text
+    text: "Als Nächstes: die Spielleute, die mit diesen Instrumenten durchs Land zogen."

@@ -422,7 +422,7 @@ page, which a link. -->
 - [x] Komponente Klaviatur und Seite kirchentonarten/kirchentonarten-stufen (kirchentonarten.yaml)
 - [x] Datendatei kirchentonleitern.yaml (per Skript erzeugt, geprüft) und Seite kirchentonart-bestimmen mit generated-Übung (Muster 8)
 - [x] Komponente Kirchentonleiter (bestimmen/schreiben, Logik, Test, Beispiele), Seiten kirchentonart-schreiben und choral-tonart-vermuten, Selbsteinschätzung Kapitel kirchentonarten
-- [ ] Kapitel weltliche-musik Teil 1: auffuehrungspraxis, instrumente-ma (gemeinfreie Bilder geprüft oder Tabelle), spielleute, vaganten-carmina-burana
+- [x] Kapitel weltliche-musik Teil 1: auffuehrungspraxis, instrumente-ma (gemeinfreie Bilder geprüft oder Tabelle), spielleute, vaganten-carmina-burana
 - [ ] Kapitel weltliche-musik Teil 2: minnesang, minne-topoi, barform (Palästinalied neu gesetzt), mehrstimmigkeit (mehrstimmigkeit.yaml, Organum-Notenbilder), Selbsteinschätzung
 - [ ] Kapitel renaissance: weltbild-wandel, menschenbild-wandel (Umschreibungen, keine Übersetzungen aus dem Material)
 - [ ] Kapitel analysetext: fachsprache, analysetext-aufbau, einleitung-schreiben (mit open-task), Selbsteinschätzung

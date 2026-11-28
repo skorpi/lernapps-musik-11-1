@@ -25,7 +25,9 @@ interface Notenbild {
   schritt?: number;
   /** Gibt die Lage dieser Töne in Prozent der Bildgröße aus (für Marker einer labelled-figure). */
   marken?: number[];
-  /** Markiert Töne mit einer Klammer darüber und einer Beschriftung (Indizes über alle Töne, einschließlich). */
+  /** Die Töne jeder Silbe erklingen gleichzeitig (übereinander), z. B. ein Bordun aus Grundton und Quinte. */
+  gleichzeitig?: boolean;
+  /** Markiert Spalten mit einer Klammer darüber und einer Beschriftung (Indizes über alle Töne, einschließlich). */
   klammern?: { von: number; bis: number; text: string }[];
 }
 
@@ -132,13 +134,19 @@ export function zeichne(bild: Notenbild): string {
   const ersterTon = bild.silben[0]?.toene[0] ?? "";
   const links = LINKS + (bild.takt ? 22 : 0) + (vorzeichen(ersterTon) !== 0 ? 12 : 0);
   const zeilenHoehe = UNTEN + 50; // Notensystem mit Text darunter
-  // Lage jedes Tons: Zeile und x; nach einem Trenner oder Taktstrich etwas mehr Platz, nach einem Umbruch neue Zeile
+  // Spalten: jeder Ton eine Spalte, bei „gleichzeitig“ jede Silbe eine Spalte (ihre Töne übereinander)
+  const spalteVon: number[] = [];
+  let spalten = 0;
+  for (const silbe of bild.silben) {
+    for (let k = 0; k < silbe.toene.length; k++) spalteVon.push(bild.gleichzeitig ? spalten : spalten + k);
+    spalten += bild.gleichzeitig ? 1 : silbe.toene.length;
+  }
+  // Lage jeder Spalte: Zeile und x; nach einem Trenner oder Taktstrich etwas mehr Platz, nach einem Umbruch neue Zeile
   const lage: { zeile: number; x: number }[] = [];
   let zeile = 0;
   let x = links;
   const zeilenBreite: number[] = [];
-  const alle = bild.silben.flatMap((silbe) => silbe.toene);
-  alle.forEach((_, i) => {
+  for (let i = 0; i < spalten; i++) {
     lage.push({ zeile, x });
     x += schritt;
     if (trenner.has(i) || (bild.takt && (i + 1) % bild.takt.proTakt === 0)) x += schritt / 2;
@@ -147,15 +155,16 @@ export function zeichne(bild: Notenbild): string {
       zeile++;
       x = links;
     }
-  });
+  }
   zeilenBreite.push(x);
   const breite = Math.max(...zeilenBreite);
   const zeilen = zeilenBreite.length;
-  const pos = (i: number): { zeile: number; x: number } => lage[i] ?? { zeile: 0, x: 0 };
+  const pos = (spalte: number): { zeile: number; x: number } => lage[spalte] ?? { zeile: 0, x: 0 };
   // Freier Rand unten: Dort legt die Seite das Lizenz-Schildchen über das Bild.
-  const hoehe = zeilen * zeilenHoehe + 46;
+  const oben = bild.klammern ? 18 : 0;
+  const hoehe = oben + zeilen * zeilenHoehe + 46;
   const textY = UNTEN + 38;
-  const dy = (z: number): number => z * zeilenHoehe;
+  const dy = (z: number): number => oben + z * zeilenHoehe;
   const teile: string[] = [`<rect x="0" y="0" width="${breite}" height="${hoehe}" rx="6" fill="${PAPIER}"/>`];
   for (let z = 0; z < zeilen; z++) {
     const inhalt: string[] = [];
@@ -170,14 +179,17 @@ export function zeichne(bild: Notenbild): string {
   }
   let n = 0;
   for (const silbe of bild.silben) {
-    const erster = n;
+    const erster = spalteVon[n] ?? 0;
     for (const ton of silbe.toene) {
-      const p = pos(n);
+      const spalte = spalteVon[n] ?? 0;
+      const p = pos(spalte);
       const stueck: string[] = [notenkopf(p.x, stufe(ton), ton, bild.takt !== undefined)];
-      const strichNach = (bild.takt && (n + 1) % bild.takt.proTakt === 0) || trenner.has(n);
+      const letzterDerSpalte = spalteVon[n + 1] !== spalte;
+      const strichNach =
+        letzterDerSpalte && ((bild.takt && (spalte + 1) % bild.takt.proTakt === 0) || trenner.has(spalte));
       if (strichNach) {
         const xt = p.x + (schritt * 3) / 4;
-        const kurz = trenner.has(n) ? 10 : 0;
+        const kurz = trenner.has(spalte) ? 10 : 0;
         stueck.push(
           `<line x1="${xt}" y1="${OBEN + kurz}" x2="${xt}" y2="${UNTEN - kurz}" stroke="${TINTE}" stroke-width="1.5"/>`,
         );
@@ -185,14 +197,26 @@ export function zeichne(bild: Notenbild): string {
       teile.push(`<g transform="translate(0 ${dy(p.zeile)})">${stueck.join("")}</g>`);
       n++;
     }
+    const letzte = spalteVon[n - 1] ?? erster;
     const p0 = pos(erster);
-    const pn = pos(n - 1);
+    const pn = pos(letzte);
     let text = `<text x="${p0.x}" y="${textY}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="${TINTE}">${esc(silbe.text)}</text>`;
-    if (silbe.toene.length > 1) {
+    if (letzte > erster) {
       const breiteText = silbe.text.length * 5 + 5;
       text += `<line x1="${p0.x + breiteText}" y1="${textY + 1}" x2="${pn.x + 4}" y2="${textY + 1}" stroke="${TINTE}" stroke-width="1"/>`;
     }
     teile.push(`<g transform="translate(0 ${dy(p0.zeile)})">${text}</g>`);
+  }
+  for (const k of bild.klammern ?? []) {
+    const a = pos(k.von);
+    const b = pos(k.bis);
+    const x1 = a.x - 8;
+    const x2 = b.x + 8;
+    const y = dy(a.zeile) + 6;
+    teile.push(
+      `<path d="M${x1} ${y + 8} V${y} H${x2} V${y + 8}" fill="none" stroke="${TINTE}" stroke-width="1.3"/>` +
+        `<text x="${(x1 + x2) / 2}" y="${y - 4}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="${TINTE}">${esc(k.text)}</text>`,
+    );
   }
   for (const m of bild.marken ?? []) {
     const p = pos(m);
@@ -240,6 +264,23 @@ export const BILDER: Notenbild[] = [
     datei: "lied-mit-takt.svg",
     silben: silben("la:c'' la:a' la:g' la:a' la:f' la:g' la:a' la:f' la:g' la:e' la:f' la:d'"),
     takt: { proTakt: 4 },
+  },
+  // Aufführungspraxis: vier Stimmen eines Arrangements (eigene Melodie, dorisch)
+  { datei: "stimme-melodie.svg", silben: silben("_:d' _:f' _:g' _:a' _:g' _:f' _:e' _:d'") },
+  {
+    datei: "stimme-umspielt.svg",
+    silben: silben("_:d' _:e' _:f' _:e' _:g' _:a' _:h' _:a' _:g' _:f' _:e' _:f' _:e' _:d'"),
+    schritt: 22,
+  },
+  { datei: "stimme-bordun.svg", silben: silben("_:d',a' _:d',a' _:d',a' _:d',a'"), gleichzeitig: true, schritt: 60 },
+  {
+    datei: "stimme-ostinato.svg",
+    silben: silben("_:d' _:a' _:a' _:d' _:a' _:a' _:d' _:a' _:a'"),
+    klammern: [
+      { von: 0, bis: 2, text: "1" },
+      { von: 3, bis: 5, text: "2" },
+      { von: 6, bis: 8, text: "3" },
+    ],
   },
   // Es-Lydisch, fertig geschrieben (Tonnamen darunter)
   {

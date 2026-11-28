@@ -1,0 +1,141 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Vaganten und Carmina Burana
+description: "Wer die Vaganten waren und was in der Liedersammlung Carmina Burana steht: Fund, Inhalt, Abteilungen und Carl Orffs Vertonung."
+scope: |
+  Die Seite unterscheidet die Vaganten von den übrigen Spielleuten und ordnet die Carmina Burana ein. Vaganten (von
+  lateinisch vagari, umherschweifen) waren im 12. und 13. Jahrhundert fahrende Studenten und Kleriker, also gebildete
+  Leute, die Latein konnten. Sie dichteten sinnenfrohe Trink- und Liebeslieder, Spottgedichte und Parodien auf die
+  Kirche. Die Carmina Burana (mittellateinisch „Lieder aus Beuern“) sind eine Sammlung von rund 250 Texten aus dem
+  12. und 13. Jahrhundert, aufgeschrieben in einer Handschrift um 1230 und 1803 im Kloster Benediktbeuern gefunden. Die
+  Texte sind meist lateinisch, einige mittelhochdeutsch oder französisch; die Verfasser sind unbekannt, viele Lieder
+  gelten als Vagantendichtung. Nur wenige Melodien sind in Neumen überliefert. Die Sammlung ist nach Inhalt geordnet:
+  1. moralisch-satirische Lieder (etwa über das Rad der Fortuna, die Vergänglichkeit des Glücks), 2. Liebes-, Tanz- und
+  Frühlingslieder (die größte Gruppe, etwa „Ecce gratum“), 3. Trink- und Spielerlieder (etwa „In taberna quando sumus“,
+  „Bache, bene venies“), 4. geistliche Spiele. Bekannt wurden sie durch Carl Orffs Vertonung einer Auswahl,
+  komponiert 1935/36 und 1937 uraufgeführt; Orffs Musik ist also aus dem 20. Jahrhundert, nur die Texte sind
+  mittelalterlich. Woran man Vaganten als Autoren erkennt: lateinische Sprache (Bildung, Kleriker) und Inhalte, die der
+  kirchlichen Lehre widersprechen.
+blocks:
+  - type: text
+    text: |
+      Du kennst die Spielleute. Unter den Fahrenden gab es eine besondere Gruppe, die Vaganten. Auf dieser Seite lernst
+      du, wer sie waren und wie ihre Lieder in die berühmte Sammlung Carmina Burana kamen.
+  - type: section
+    id: einstieg
+    title: Wer hat das gedichtet?
+    blocks:
+      - type: text
+        text: |
+          Ein Lied aus dem 13. Jahrhundert ist in **Latein** verfasst, sehr kunstvoll gereimt und feiert das Trinken im
+          Wirtshaus. Es macht sich sogar über kirchliche Gebete lustig.
+      - type: single-choice
+        id: vaganten-carmina-burana-einstieg
+        text: Wer hat so ein Lied vermutlich gedichtet?
+        options:
+          - text: ein fahrender Student oder Kleriker
+            correct: true
+            info: Latein konnten nur Gebildete. Wer studiert hatte und trotzdem umherzog und über die Kirche spottete, war ein Vagant.
+          - text: ein Bauer
+            correct: false
+            info: Bauern konnten meist weder lesen noch Latein. Ein kunstvolles lateinisches Gedicht ist von ihnen kaum zu erwarten.
+          - text: ein Mönch im Gottesdienst
+            correct: false
+            info: Ein Mönch hätte Latein gekonnt, aber kein Trinklied mit Spott über Gebete für den Gottesdienst geschrieben.
+        explanation: Lateinische Sprache plus weltlicher, kirchenkritischer Inhalt sprechen für Vaganten.
+  - type: section
+    id: erklaerung
+    title: Vaganten und ihre Lieder
+    blocks:
+      - type: definition
+        term: Vaganten
+        explanation: Fahrende Studenten und Kleriker des 12. und 13. Jahrhunderts (lateinisch vagari, umherschweifen). Sie dichteten auf Latein Trink- und Liebeslieder, Spottgedichte und Parodien auf die Kirche.
+      - type: timeline
+        events:
+          - date: 1150
+            label: 12. und 13. Jahrhundert
+            title: Die Lieder entstehen
+            text: Viele stammen von unbekannten Vaganten.
+          - date: 1230
+            label: um 1230
+            title: Die Handschrift wird geschrieben
+            text: Rund 250 Texte, meist lateinisch, nur wenige mit Melodien in Neumen.
+          - date: 1803
+            title: Fund im Kloster Benediktbeuern
+            text: Daher der Name Carmina Burana, „Lieder aus Beuern“.
+          - date: 1937
+            title: Uraufführung von Carl Orffs Carmina Burana
+            text: Orff vertonte 1935/36 eine Auswahl der Texte neu, für Chor und großes Orchester.
+      - type: table
+        caption: Die vier Abteilungen der Carmina Burana
+        header: [Abteilung, Beispiel]
+        rowHeaders: true
+        rows:
+          - [moralisch-satirische Lieder, "„O Fortuna“: das Rad des Glücks"]
+          - ["Liebes-, Tanz- und Frühlingslieder", "„Ecce gratum“: der Frühling kommt"]
+          - [Trink- und Spielerlieder, "„In taberna quando sumus“"]
+          - [geistliche Spiele, "Spiele zu Ostern und Weihnachten"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Die Texte der Carmina Burana sind mittelalterlich, die bekannte Musik von Carl Orff stammt aus dem 20. Jahrhundert.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: vaganten-carmina-burana-abteilungen
+        text: Ordne jeden Liedinhalt seiner Abteilung zu.
+        pairs:
+          - left: Das Glück dreht sich wie ein Rad, heute oben, morgen unten.
+            right: moralisch-satirische Lieder
+          - left: Der Winter ist vorbei, die Liebe erwacht.
+            right: Liebes-, Tanz- und Frühlingslieder
+          - left: Im Wirtshaus wird getrunken und gewürfelt.
+            right: Trink- und Spielerlieder
+          - left: Die Ostergeschichte wird gespielt.
+            right: geistliche Spiele
+        explanation: Die Sammlung ist nach Inhalten geordnet. Die Liebeslieder sind die größte Gruppe.
+      - type: ordering
+        id: vaganten-carmina-burana-zeit
+        text: Bringe die Ereignisse in die zeitliche Reihenfolge.
+        items:
+          - Vaganten dichten Lieder.
+          - Die Lieder werden in einer Handschrift gesammelt.
+          - Die Handschrift wird in Benediktbeuern gefunden.
+          - Carl Orffs Carmina Burana werden uraufgeführt.
+        explanation: 12./13. Jahrhundert, um 1230, 1803, 1937.
+      - type: true-false
+        id: vaganten-carmina-burana-orff
+        text: Carl Orff schrieb die Texte der Carmina Burana im Mittelalter.
+        answer: false
+        explanation: Die Texte sind mittelalterlich und meist von unbekannten Verfassern. Orff lebte im 20. Jahrhundert und vertonte eine Auswahl neu.
+        links:
+          - title: Carmina Burana (Wikipedia)
+            url: "https://de.wikipedia.org/wiki/Carmina_Burana"
+      - type: single-choice
+        id: vaganten-carmina-burana-unterschied
+        text: Was unterscheidet die Vaganten von den übrigen Spielleuten?
+        options:
+          - text: Sie waren gebildet und dichteten auf Latein.
+            correct: true
+            info: Vaganten hatten studiert oder waren Kleriker. Darum konnten sie lateinische Lieder schreiben.
+          - text: Sie waren sesshaft und hatten eine Zunft.
+            correct: false
+            info: Vaganten zogen ebenfalls umher. Sesshaft waren sie gerade nicht.
+          - text: Sie waren adlige Ritter.
+            correct: false
+            info: Adlig waren meist die Minnesänger, nicht die Vaganten.
+        explanation: Auch Vaganten waren Fahrende, aber gebildete. Ihre Sprache war Latein.
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: Hör in Orffs „In taberna“ hinein. Achte darauf, dass du einen mittelalterlichen Text hörst, aber Musik aus dem 20. Jahrhundert.
+      - type: video
+        youtube: Dfz89UVbLAA
+        title: "Carmina Burana: In Taberna Quando Sumus [w English subtitles] - Men’s Choir"
+        channel: Male Voice Chorus MVC | Kölner Männer-Gesang-Verein
+  - type: text
+    text: "Als Nächstes: die Minnesänger, die Lieder über die Liebe an den Höfen sangen."
