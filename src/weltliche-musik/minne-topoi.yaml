@@ -91,22 +91,17 @@ blocks:
         text: Walthers Palästinalied über die Ankunft im Heiligen Land ist ein Kreuzlied.
         answer: true
         explanation: Es handelt von der Teilnahme an einem Kreuzzug und vom Heiligen Land. Darum zählt es zu den Kreuzliedern.
-      - type: multiple-choice
+      - type: number
         id: minne-topoi-liebe
-        text: Welche Liedarten handeln von einer Liebesbeziehung? Wähle alle.
-        options:
-          - text: Minnelied
-            correct: true
-            info: Es besingt die unerfüllte Liebe zu einer Dame.
-          - text: Tagelied
-            correct: true
-            info: Es erzählt von zwei Liebenden, die der Morgen trennt.
-          - text: Pastourelle
-            correct: true
-            info: Sie erzählt von der Liebe zwischen Ritter und Hirtin.
-          - text: Spruchlied
-            correct: false
-            info: Spruchlieder behandeln Politik, Moral und Gesellschaft.
-        explanation: Drei der sechs Liedarten handeln von Liebe. Kreuz-, Trauer- und Spruchlied haben andere Themen.
+        text: Wie viele der sechs Liedarten in der Tabelle handeln von einer Liebesbeziehung?
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 2
+            message: Zähl auch das Tagelied mit. Die Trennung im Morgengrauen betrifft ein Liebespaar.
+          - answer: 4
+            message: Kreuz-, Trauer- und Spruchlied haben andere Themen als die Liebe.
+        hint: Geh die Tabelle Zeile für Zeile durch und frag jeweils, ob ein Liebespaar oder eine geliebte Person vorkommt.
+        explanation: Minnelied, Pastourelle und Tagelied handeln von Liebe. Kreuz-, Trauer- und Spruchlied haben andere Themen.
   - type: text
     text: "Als Nächstes: wie eine Strophe des Minnesangs gebaut ist, die Barform."

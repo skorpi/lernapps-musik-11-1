@@ -94,11 +94,14 @@ blocks:
             correct: false
             info: Orchester gab es im Mittelalter nicht. Es spielten nur wenige Musiker zusammen.
         explanation: "Für den feierlichen Einzug im Freien nahm man die lauten Instrumente: Schalmeien und Trompete."
-      - type: true-false
+      - type: ordering
         id: instrumente-ma-bass
-        text: Die Instrumentalmusik des frühen Mittelalters hatte einen kräftigen, tiefen Bass.
-        answer: false
-        explanation: Bassinstrumente fehlten, weil man lange, starke Saiten nicht herstellen konnte. Die Musik klang hoch und hell, tiefe Töne kamen nur von Schlaginstrumenten.
+        text: Bringe die Instrumente in die Reihenfolge, in der sie entstanden sind, das älteste zuerst.
+        items:
+          - Harfe
+          - Fiedel
+          - Klarinette
+        explanation: Die Harfe kannte schon die Antike, die Fiedel entstand im 10. Jahrhundert, die Klarinette erst um 1700.
       - type: multiple-choice
         id: instrumente-ma-merkmale
         text: Welche Merkmale gelten für die Instrumentalmusik des Mittelalters? Wähle alle.

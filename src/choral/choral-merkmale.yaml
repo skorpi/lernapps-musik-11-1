@@ -95,20 +95,17 @@ blocks:
           - In Rom ist die Schola cantorum belegt (Ende des 7. Jahrhunderts).
           - Karl der Große vereinheitlicht die Gesänge im Frankenreich (um 800).
         explanation: Gregor lebte um 600, die Schola cantorum ist rund hundert Jahre später belegt, Karl der Große herrschte um 800.
-      - type: single-choice
+      - type: matching
         id: choral-merkmale-karl
-        text: Warum ließ Karl der Große im Frankenreich überall den römischen Gesang singen?
-        options:
-          - text: Sein Reich sollte auch im Gottesdienst einheitlich sein.
-            correct: true
-            info: Karl vereinheitlichte Politik, Bildung und Liturgie. Überall dieselben Gesänge passten dazu.
-          - text: In den Regionen gab es vorher gar keine Kirchengesänge.
-            correct: false
-            info: Es gab viele Gesänge, aber sie waren je nach Region verschieden. Genau das wollte Karl ändern.
-          - text: Der römische Gesang war mehrstimmig und klang prächtiger.
-            correct: false
-            info: Auch der römische Gesang war einstimmig. Es ging um Einheit, nicht um Klangpracht.
-        explanation: Einheitliche Gesänge stärkten die Einheit von Kirche und Reich.
+        text: Ordne zu, welche Rolle jeder für den Gregorianischen Choral spielte.
+        pairs:
+          - left: Papst Gregor I.
+            right: gab dem Choral seinen Namen
+          - left: Schola cantorum
+            right: pflegte die Gesänge in Rom
+          - left: Karl der Große
+            right: ließ im Frankenreich überall römisch singen
+        explanation: Gregor ist der Namensgeber, die Schola cantorum die Sängerschule in Rom, Karl der Große vereinheitlichte die Gesänge, um sein Reich auch im Gottesdienst einheitlich zu machen.
       - type: multiple-choice
         id: choral-merkmale-erkennen
         text: "Eine Mitschülerin beschreibt eine Aufnahme: „Ein Männerchor singt auf Latein, alle singen dieselbe Melodie, ohne Begleitung, der Rhythmus fließt frei.“ Welche Merkmale des Chorals hat sie gehört?"

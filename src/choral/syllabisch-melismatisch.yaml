@@ -39,7 +39,7 @@ blocks:
         tolerance: 0
         mistakes:
           - answer: 7
-            message: Zähl noch einmal von links nach rechts. Auch die beiden gleichen Töne am Ende auf „il-la“ zählen einzeln.
+            message: Auch die beiden gleichen Töne auf „il-la“ zählen einzeln.
           - answer: 9
             message: "Ein Ton zu viel: Der kurze Strich beim sechsten Ton ist eine Hilfslinie, kein eigener Ton."
         hint: Zähl nur die schwarzen Notenköpfe. Vergleiche danach mit der Zahl der Silben.
@@ -57,11 +57,11 @@ blocks:
         tolerance: 0
         mistakes:
           - answer: 17
-            message: Das sind alle Töne des Ausschnitts. Gefragt sind nur die Töne auf „ia“, vom Ton direkt über der Silbe bis zum Ende des Strichs.
+            message: Das sind alle Töne. Zähl nur die auf „ia“, vom Ton über der Silbe bis zum Ende des Strichs.
           - answer: 15
             message: Du hast die zwei Töne auf „lu“ mitgezählt. Die Silbe „ia“ beginnt erst beim fünften Ton.
           - answer: 12
-            message: Der Ton direkt über „ia“ gehört schon dazu. Zähl ihn mit und dann alle Töne über dem Strich.
+            message: Der Ton direkt über „ia“ gehört schon dazu.
         hint: Die Silbe „ia“ beginnt beim Ton direkt über ihr. Der Strich danach zeigt, wie weit sie reicht.
         explanation: "Auf „ia“ stehen 13 Töne. Eine so lange Tonfolge auf dem letzten Vokal des Alleluia heißt Jubilus, Jubelgesang."
   - type: section
@@ -110,7 +110,7 @@ blocks:
             right: ausgebildeter Sängerchor für schwierige Gesänge
         distractors:
           - zwei Stimmen singen gleichzeitig verschiedene Töne
-        explanation: "Die übrige Bedeutung beschreibt Mehrstimmigkeit. Sie gehört zu keinem der Begriffe: Der Choral ist einstimmig, ob syllabisch oder melismatisch."
+        explanation: Übrig bleibt die Mehrstimmigkeit. Der Choral ist einstimmig, ob syllabisch oder melismatisch.
       - type: single-choice
         id: syllabisch-melismatisch-kyrie
         text: In welchem Stil ist dieser Ausschnitt aus einem Kyrie vertont?
@@ -130,7 +130,7 @@ blocks:
             info: Syllabisch wäre ein Ton pro Silbe. Hier tragen „ri“ und „e“ jeweils mehrere Töne.
           - text: mehrstimmig
             correct: false
-            info: Mehrstimmig hieße, dass zwei Stimmen gleichzeitig verschiedene Töne singen. Hier steht immer nur ein Ton, die Töne kommen nacheinander.
+            info: "Mehrstimmig hieße: zwei Töne gleichzeitig. Hier kommen die Töne nacheinander."
         explanation: "Das Kyrie ist hier melismatisch: Die Silbe „e“ trägt ein langes Melisma."
       - type: single-choice
         id: syllabisch-melismatisch-psalm
@@ -141,14 +141,14 @@ blocks:
             info: Bei einem Ton pro Silbe bleibt der Text deutlich, und die Melodie ist einfach genug für alle.
           - text: melismatisch, damit die vielen Verse feierlicher klingen
             correct: false
-            info: Lange Melismen auf zwanzig Verse würden den Psalm sehr lang machen. Den Text verstünde man kaum noch, und mitsingen könnten nur geübte Sänger.
+            info: Lange Melismen auf zwanzig Verse machten den Text unverständlich, und nur Geübte könnten mitsingen.
           - text: melismatisch, weil Psalmen immer der Schola gehörten
             correct: false
-            info: Psalmen sangen oft alle gemeinsam. Der Schola gehörten die schwierigen melismatischen Gesänge wie das Alleluia.
+            info: Psalmen sangen oft alle. Der Schola gehörten die schwierigen Gesänge wie das Alleluia.
           - text: mehrstimmig, damit alle Mönche eine eigene Stimme haben
             correct: false
             info: Der Gregorianische Choral ist einstimmig. Alle singen dieselbe Melodie.
-        explanation: Der Stil folgt der Aufgabe des Gesangs. Wo der Text zählt und alle mitsingen, passt die syllabische Vertonung.
+        explanation: Wo der Text zählt und alle mitsingen, passt die syllabische Vertonung.
       - type: true-false
         id: syllabisch-melismatisch-wer-singt
         text: Die melismatischen Gesänge wie das Alleluia sangen meist alle Gläubigen mit.

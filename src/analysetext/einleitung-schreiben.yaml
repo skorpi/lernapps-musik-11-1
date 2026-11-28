@@ -22,8 +22,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Eine Einleitung lautet: „Das Stück ‚Ecce gratum‘ ist ein Satz aus Carl Orffs Carmina Burana für Chor und
-          großes Orchester. Der lateinische Text feiert den Frühling und die Liebe.“
+          Eine Einleitung lautet: „Carl Orff schrieb ‚Ecce gratum‘ für Chor und großes Orchester, es gehört zu seinen
+          Carmina Burana. Gesungen wird ein lateinischer Text über Frühling und Liebe.“
       - type: multiple-choice
         id: einleitung-schreiben-fehlt
         text: Welche Angaben fehlen dieser Einleitung noch? Wähle alle.
@@ -73,7 +73,7 @@ blocks:
             text: |
               „Ecce gratum“ ist ein Satz aus Carl Orffs Carmina Burana für Chor und großes Orchester, komponiert 1935/36
               und 1937 uraufgeführt. Er steht in F-Dur. Der lateinische Text stammt aus der gleichnamigen Sammlung
-              mittelalterlicher Lieder des 12. und 13. Jahrhunderts und feiert den Frühling und die Liebe. Damit gehört
+              mittelalterlicher Lieder des 12. und 13. Jahrhunderts und besingt das Erwachen des Frühlings. Damit gehört
               er zu den Liebes-, Tanz- und Frühlingsliedern. Sprache und Inhalt sprechen für Vaganten als Verfasser. Im
               Folgenden wird untersucht, ob Orff auch musikalisch an die mittelalterliche Aufführungspraxis anknüpft.
       - type: example

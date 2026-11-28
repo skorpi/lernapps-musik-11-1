@@ -96,20 +96,17 @@ blocks:
         links:
           - title: Minnesang (Wikipedia)
             url: "https://de.wikipedia.org/wiki/Minnesang"
-      - type: single-choice
+      - type: matching
         id: minnesang-art
-        text: "„Ich diene ihr seit Jahren, doch sie sieht mich nicht an. Ihr Lob zu singen ist mein ganzer Lohn.“ Welche Art der Minne ist das?"
-        options:
-          - text: hohe Minne
-            correct: true
-            info: Der Sänger dient einer unerreichbaren Dame und bleibt ohne Erfüllung.
-          - text: niedere Minne
-            correct: false
-            info: Niedere Minne ist erfüllte, gegenseitige Liebe. Hier bleibt die Dame fern.
-          - text: Vagantendichtung
-            correct: false
-            info: Vagantenlieder sind lateinische Trink- und Liebeslieder voller Lebensfreude, kein ehrfürchtiger Frauendienst.
-        explanation: Dienst und Verzicht sind typisch für die hohe Minne.
+        text: Ordne jeder Liedstelle die Art der Minne zu.
+        pairs:
+          - left: "„Ich diene ihr seit Jahren, doch sie sieht mich nicht an. Ihr Lob zu singen ist mein ganzer Lohn.“"
+            right: hohe Minne
+          - left: "„Unter der Linde trafen wir uns heimlich, nur ein Vogel hat uns gesehen.“"
+            right: niedere Minne
+        distractors:
+          - Vagantendichtung
+        explanation: Dienst und Verzicht sind typisch für die hohe Minne, erfüllte gegenseitige Liebe für die niedere Minne. Vagantenlieder sind lateinische Trink- und Liebeslieder voller Lebensfreude.
       - type: multiple-choice
         id: minnesang-merkmale
         text: Was gilt für den Minnesang? Wähle alle.

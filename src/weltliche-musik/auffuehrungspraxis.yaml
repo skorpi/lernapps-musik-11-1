@@ -64,9 +64,14 @@ blocks:
     id: erklaerung
     title: Die Bausteine der Begleitung
     blocks:
-      - type: definition
-        term: Improvisation
-        explanation: Spontane, freie Ausgestaltung einer musikalischen Vorlage. Aufgeschrieben war meist nur die Melodie.
+      - type: text
+        text: Aufgeschrieben war meist nur die Melodie. Die Begleitung wurde **improvisiert**, also spontan und frei zur Melodie gestaltet.
+      - type: figure
+        image: images/stimme-bordun.svg
+        alt: "Stimme C noch einmal: viermal derselbe Zweiklang aus d' und a'."
+        caption: "Ein Bordun: Grundton d und Quinte a klingen die ganze Zeit."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
       - type: definition
         term: Heterophonie
         explanation: Eine Melodie erklingt gleichzeitig in verschiedenen Varianten, etwa Stimme A mit Stimme B. So entsteht eine zufällige Mehrstimmigkeit.
@@ -100,20 +105,21 @@ blocks:
         distractors:
           - akkordische Begleitung
         explanation: Eine akkordische Begleitung wie in heutiger Popmusik gab es im Mittelalter nicht. Begleitet wurde mit Bordun, Ostinato und umspielter Melodie.
-      - type: single-choice
+      - type: matching
         id: auffuehrungspraxis-bordun-g
-        text: Ein Lied steht auf g. Aus welchen Tönen besteht ein passender Bordun?
-        options:
-          - text: g und d
-            correct: true
-            info: Der Bordun nimmt den Grundton und seine Quinte. Fünf Stufen über g liegt d.
-          - text: g und c
-            correct: false
-            info: Von g nach c ist es eine Quarte, nicht die Quinte.
-          - text: g und h
-            correct: false
-            info: g und h bilden eine Terz. Ein Bordun besteht aus Grundton und Quinte.
-        explanation: "Bordun = Grundton + Quinte: zu g gehört d, so wie zu d das a."
+        text: Ein Bordun besteht aus Grundton und Quinte. Ordne jedem Lied den passenden Bordun zu.
+        pairs:
+          - left: Lied auf d
+            right: d und a
+          - left: Lied auf g
+            right: g und d
+          - left: Lied auf f
+            right: f und c
+          - left: Lied auf e
+            right: e und h
+        distractors:
+          - g und c
+        explanation: Fünf Stufen über dem Grundton liegt die Quinte. g und c bilden dagegen eine Quarte.
       - type: true-false
         id: auffuehrungspraxis-heterophonie
         text: Heterophonie ist eine sorgfältig komponierte Mehrstimmigkeit mit festgelegten Stimmen.

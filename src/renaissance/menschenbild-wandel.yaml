@@ -78,14 +78,19 @@ blocks:
             correct: false
             info: Die feste, gottgegebene Ordnung gehört zum Theozentrismus, etwa die Ordnung der drei Stände.
         explanation: Diesseits und freie Selbstgestaltung gehören zum Anthropozentrismus, Jenseits und feste Ordnung zum Theozentrismus.
-      - type: true-false
+      - type: matching
         id: menschenbild-wandel-gottlos
-        text: In der Renaissance spielte der Glaube an Gott keine Rolle mehr.
-        answer: false
-        explanation: Der Glaube blieb wichtig. Neu war, dass der Mensch, seine Vernunft und sein Handeln stärker in den Mittelpunkt rückten.
-        links:
-          - title: Anthropozentrismus (Wikipedia)
-            url: "https://de.wikipedia.org/wiki/Anthropozentrismus"
+        text: Ordne jedem Begriff seine Bedeutung zu.
+        pairs:
+          - left: theos
+            right: griechisch für Gott
+          - left: anthropos
+            right: griechisch für Mensch
+          - left: Diesseits
+            right: das Leben auf der Erde
+          - left: Jenseits
+            right: das Leben nach dem Tod
+        explanation: "Aus den Wörtern erschließt du die Begriffe: Theozentrismus stellt Gott in die Mitte, Anthropozentrismus den Menschen."
       - type: single-choice
         id: menschenbild-wandel-musik
         text: Welche Musik passt am besten zum theozentrischen Denken des Mittelalters?

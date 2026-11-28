@@ -100,19 +100,20 @@ blocks:
         text: "„Die Melodie hat einen großen Ambitus“ ist ohne weitere Angabe eine vollständige Beobachtung."
         answer: false
         explanation: Zum Ambitus gehören die Töne, zum Beispiel „von d bis a''“. Erst dann kann der Leser die Beobachtung prüfen.
-      - type: single-choice
+      - type: matching
         id: fachsprache-tonrepetition
-        text: Eine Melodie singt fünf Silben lang denselben Ton. Wie heißt das?
-        options:
-          - text: Tonrepetition
-            correct: true
-            info: Ein Ton wird wiederholt. Bei der Psalmodie hast du das als Rezitationston kennengelernt.
-          - text: Tonschritt
-            correct: false
-            info: Ein Tonschritt geht zum benachbarten Ton. Hier bleibt der Ton gleich.
-          - text: Akkordbrechung
-            correct: false
-            info: Bei einer Akkordbrechung erklingen die Töne eines Akkords nacheinander. Hier ist es immer derselbe Ton.
-        explanation: Tonrepetition heißt Tonwiederholung.
+        text: Ordne jedem Fachbegriff der Melodik seine Bedeutung zu.
+        pairs:
+          - left: Tonrepetition
+            right: derselbe Ton wird wiederholt
+          - left: Tonschritt
+            right: Weg zum benachbarten Ton
+          - left: Tonsprung
+            right: Weg über mindestens einen Ton hinweg
+          - left: Ambitus
+            right: Tonumfang vom tiefsten bis zum höchsten Ton
+        distractors:
+          - Töne eines Akkords gleichzeitig
+        explanation: Bei der Psalmodie hast du die Tonrepetition als Rezitationston kennengelernt. Die übrige Bedeutung beschreibt einen Akkord, keinen Begriff der Melodik.
   - type: text
     text: "Als Nächstes: wie ein ganzer Analysetext aufgebaut ist."

@@ -59,20 +59,18 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: single-choice
+      - type: number
         id: kirchentonart-bestimmen-a
-        text: "Eine Kirchentonleiter geht von A bis A und hat ein Kreuz (fis). Die Vorzeichen gehören zu G-Dur. Welche Stufe von G-Dur ist A?"
-        options:
-          - text: die 2. Stufe, also Dorisch
-            correct: true
-            info: G (1), A (2). Die II. Kirchentonleiter ist Dorisch, also A-Dorisch.
-          - text: die 1. Stufe, also Ionisch
-            correct: false
-            info: Die 1. Stufe von G-Dur ist G selbst. A liegt einen Schritt darüber.
-          - text: die 3. Stufe, also Phrygisch
-            correct: false
-            info: Du hast eine Stufe zu viel gezählt. G ist schon die 1. Stufe.
-        explanation: Beim Abzählen ist der Grundton der Dur-Tonart die 1. Stufe.
+        text: "Eine Kirchentonleiter geht von A bis A und hat ein Kreuz (fis). Die Vorzeichen gehören zu G-Dur. Die wievielte Stufe von G-Dur ist A?"
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message: Die 1. Stufe von G-Dur ist G selbst. A liegt einen Schritt darüber.
+          - answer: 3
+            message: Du hast eine Stufe zu viel gezählt. G ist schon die 1. Stufe.
+        hint: Zähl in G-Dur von G aus, G ist die 1. Stufe.
+        explanation: "G (1), A (2). Die II. Kirchentonleiter ist Dorisch, also A-Dorisch."
       - type: generated
         id: kirchentonart-bestimmen-ueben
         given:

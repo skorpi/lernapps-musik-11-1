@@ -68,23 +68,19 @@ blocks:
     id: uebung
     title: Übung
     blocks:
-      - type: multiple-choice
+      - type: matching
         id: spielleute-aufgaben
-        text: Womit verdienten Spielleute ihr Geld? Wähle alle.
-        options:
-          - text: Musik und Gesang
-            correct: true
-            info: Je mehr Instrumente einer beherrschte, desto gefragter war er.
-          - text: Kunststücke wie Jonglieren
-            correct: true
-            info: Spielleute waren Gaukler und Artisten zugleich.
-          - text: Nachrichten überbringen
-            correct: true
-            info: Weil sie herumkamen, trugen sie Neuigkeiten und Botschaften weiter.
-          - text: Messen in der Kirche singen
-            correct: false
-            info: Die Gesänge der Messe sangen Geistliche und die Schola. Die Kirche hielt Spielleute eher fern.
-        explanation: Spielleute waren vielseitige Unterhalter. Je mehr sie konnten, desto besser wurden sie bezahlt.
+        text: Wo traten Spielleute auf, und was taten sie dort? Ordne zu.
+        pairs:
+          - left: auf dem Markt
+            right: Kunststücke vor Publikum
+          - left: am Hof
+            right: Musik beim Festmahl
+          - left: bei einem Pilgerzug
+            right: Begleitung der Pilger
+          - left: im Gasthaus
+            right: Unterhaltung der Gäste
+        explanation: Spielleute waren vielseitige Unterhalter und traten überall auf, wo es Publikum gab.
       - type: true-false
         id: spielleute-kleidung
         text: Spielleute mussten bunte, auffällige Kleidung tragen, damit man sie erkannte.
