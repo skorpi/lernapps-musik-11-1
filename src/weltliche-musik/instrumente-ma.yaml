@@ -48,10 +48,10 @@ blocks:
         header: [Gruppe, Instrumente]
         rowHeaders: true
         rows:
-          - [Streichinstrumente, "Fiedel (Vorläufer der Geige)"]
-          - [Blasinstrumente, "Blockflöte, Querflöte aus Holz, Schalmei, Trompete"]
-          - [Zupfinstrumente, "Harfe, Leier, Laute, Psalterium"]
-          - [Schlaginstrumente, "Handtrommeln, Schellentrommel, Triangel, Pauken"]
+          - [Streich­instrumente, "Fiedel (Vorläufer der Geige)"]
+          - [Blas­instrumente, "Blockflöte, Querflöte aus Holz, Schalmei, Trompete"]
+          - [Zupf­instrumente, "Harfe, Leier, Laute, Psalterium"]
+          - [Schlag­instrumente, "Handtrommeln, Schellentrommel, Triangel, Pauken"]
       - type: text
         text: |
           Im frühen Mittelalter gab es **keine Bassinstrumente**: Lange, starke Saiten konnte man noch nicht herstellen.

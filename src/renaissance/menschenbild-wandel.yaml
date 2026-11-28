@@ -45,7 +45,7 @@ blocks:
     blocks:
       - type: table
         caption: Zwei Menschenbilder
-        header: [Theozentrismus, Anthropozentrismus]
+        header: [Theo­zentrismus, Anthropo­zentrismus]
         rows:
           - ["griechisch theos, Gott", "griechisch anthropos, Mensch"]
           - [Gott im Zentrum der Welt, Der Mensch im Zentrum der Welt]

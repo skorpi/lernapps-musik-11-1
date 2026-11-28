@@ -203,3 +203,4 @@ Beispiel (Musterseite): `src/choral/syllabisch-melismatisch.yaml`.
 - Ein Zitat nur mit geprüftem Wortlaut; sonst Umschreibung oder nur einzelne belegte Wörter (Palästinalied).
 - `generated` mit nur drei Datensätzen und strenger `where`-Bedingung baut nicht: festes `ordering` nehmen.
 - Nach `lernapps create` oder `lernapps update` prüfen, ob `.gitignore` noch `material/` enthält: `create` hatte die Datei überschrieben.
+- Lange Wörter in Tabellenköpfen und Zeilenköpfen (Anthropozentrismus, Streichinstrumente) mit weichem Trennstrich (U+00AD) schreiben, Tabellen höchstens zwei Spalten mit langem Text: sonst zu breit bei 360 px (Durchsicht vor dem Commit).

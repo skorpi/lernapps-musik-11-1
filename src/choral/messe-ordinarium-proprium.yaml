@@ -20,11 +20,11 @@ blocks:
     blocks:
       - type: table
         caption: Der Anfang der Messe an zwei Festtagen
-        header: [Gesang, Weihnachten, Ostern]
+        header: [Gesang, "Weihnachten / Ostern"]
         rowHeaders: true
         rows:
-          - [Introitus, „Puer natus est nobis“, „Resurrexi“]
-          - [Kyrie, „Kyrie eleison“, „Kyrie eleison“]
+          - [Introitus, "„Puer natus est nobis“ / „Resurrexi“"]
+          - [Kyrie, "„Kyrie eleison“ / „Kyrie eleison“"]
       - type: single-choice
         id: messe-ordinarium-proprium-einstieg
         text: Welcher der beiden Gesänge hat an jedem Tag denselben Text?
