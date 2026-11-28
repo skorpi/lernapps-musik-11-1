@@ -424,7 +424,7 @@ page, which a link. -->
 - [x] Komponente Kirchentonleiter (bestimmen/schreiben, Logik, Test, Beispiele), Seiten kirchentonart-schreiben und choral-tonart-vermuten, Selbsteinschätzung Kapitel kirchentonarten
 - [x] Kapitel weltliche-musik Teil 1: auffuehrungspraxis, instrumente-ma (gemeinfreie Bilder geprüft oder Tabelle), spielleute, vaganten-carmina-burana
 - [x] Kapitel weltliche-musik Teil 2: minnesang, minne-topoi, barform (Palästinalied neu gesetzt), mehrstimmigkeit (mehrstimmigkeit.yaml, Organum-Notenbilder), Selbsteinschätzung
-- [ ] Kapitel renaissance: weltbild-wandel, menschenbild-wandel (Umschreibungen, keine Übersetzungen aus dem Material)
+- [x] Kapitel renaissance: weltbild-wandel, menschenbild-wandel (Umschreibungen, keine Übersetzungen aus dem Material)
 - [ ] Kapitel analysetext: fachsprache, analysetext-aufbau, einleitung-schreiben (mit open-task), Selbsteinschätzung
 - [ ] Hörbeispiele: passende YouTube-Videos suchen, jede ID über oEmbed prüfen (Titel, Kanal), als video-Block in Abschnitt hoeren einfügen; keine Aufgabe hängt daran
 - [ ] Selbsteinschätzungen aller Kapitel außer grundlagen (Skill lernapps-explainer-self-assessment), wenn alle Seiten stehen

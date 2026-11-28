@@ -608,7 +608,33 @@ export function barform(): string {
   return rahmen(394, 170, z);
 }
 
+/** Ein Weltbild als Schema: ein Körper in der Mitte, die anderen auf Kreisbahnen darum. */
+export function weltbild(mitte: string, bahnen: string[]): string {
+  const cx = 160;
+  const cy = 150;
+  let z = "";
+  bahnen.forEach((name, i) => {
+    const r = 42 + i * 26;
+    const winkel = (-40 + i * 47) * (Math.PI / 180);
+    const x = cx + r * Math.cos(winkel);
+    const y = cy + r * Math.sin(winkel);
+    z +=
+      `<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${TINTE}" stroke-width="1" stroke-dasharray="3 4"/>` +
+      `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="7" fill="${TINTE}"/>` +
+      `<text x="${(x + 10).toFixed(1)}" y="${(y - 9).toFixed(1)}" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="${TINTE}">${name}</text>`;
+  });
+  z +=
+    `<circle cx="${cx}" cy="${cy}" r="18" fill="${mitte === "Sonne" ? "#f2c94c" : "#8fbce6"}" stroke="${TINTE}" stroke-width="1.6"/>` +
+    `<text x="${cx}" y="${cy + 40}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="15" fill="${TINTE}">${mitte}</text>`;
+  return rahmen(320, 330, z);
+}
+
 const ziel = new URL("../src/images/", import.meta.url);
+writeFileSync(
+  new URL("weltbild-geozentrisch.svg", ziel),
+  weltbild("Erde", ["Mond", "Merkur", "Venus", "Sonne", "Mars"]),
+);
+writeFileSync(new URL("weltbild-heliozentrisch.svg", ziel), weltbild("Sonne", ["Merkur", "Venus", "Erde", "Mars"]));
 writeFileSync(new URL("barform-schema.svg", ziel), barform());
 writeFileSync(new URL("notation-neumen.svg", ziel), notationNeumen());
 writeFileSync(new URL("notation-linien.svg", ziel), notationLinien());
