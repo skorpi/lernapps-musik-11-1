@@ -629,7 +629,36 @@ export function weltbild(mitte: string, bahnen: string[]): string {
   return rahmen(320, 330, z);
 }
 
+/** Aufbau eines Analysetextes: drei Kästen untereinander mit Stichworten. */
+export function analysetext(): string {
+  const teile: [string, string[]][] = [
+    [
+      "Einleitung",
+      ["Komponist, Titel, Entstehung", "Gattung, Besetzung, Tonart", "bei Textvorlage: Autor, Sprache, Inhalt"],
+    ],
+    ["Hauptteil", ["Analysefragen beantworten", "Beobachtung + Deutung", "Taktangaben als Beleg"]],
+    ["Schluss", ["wichtigste Ergebnisse", "kurz zusammengefasst"]],
+  ];
+  let y = 14;
+  let z = "";
+  for (const [titel, punkte] of teile) {
+    const h = 34 + punkte.length * 22;
+    z +=
+      `<rect x="14" y="${y}" width="332" height="${h}" rx="6" fill="#ffffff" stroke="${TINTE}" stroke-width="1.6"/>` +
+      `<text x="28" y="${y + 24}" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="16" fill="${TINTE}">${titel}</text>` +
+      punkte
+        .map(
+          (t, i) =>
+            `<text x="40" y="${y + 48 + i * 22}" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="${TINTE}">• ${esc(t)}</text>`,
+        )
+        .join("");
+    y += h + 14;
+  }
+  return rahmen(360, y + 40, z);
+}
+
 const ziel = new URL("../src/images/", import.meta.url);
+writeFileSync(new URL("analysetext-aufbau.svg", ziel), analysetext());
 writeFileSync(
   new URL("weltbild-geozentrisch.svg", ziel),
   weltbild("Erde", ["Mond", "Merkur", "Venus", "Sonne", "Mars"]),

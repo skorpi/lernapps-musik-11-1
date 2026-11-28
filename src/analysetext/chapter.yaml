@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Über Musik schreiben
+summary: Fachlich korrekt formulieren, einen Analysetext gliedern und eine gute Einleitung schreiben.
+pages: [fachsprache, analysetext-aufbau, einleitung-schreiben]
