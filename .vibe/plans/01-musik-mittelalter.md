@@ -411,10 +411,11 @@ page, which a link. -->
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Musterseite choral/syllabisch-melismatisch: alle vier Abschnitte (einstieg, erklaerung, uebung, hoeren), zwei eigene SVG-Notenbilder (syllabischer Psalmvers, melismatisches Alleluia), Übungen: Zählen (number), Zuordnen (matching), Merkmal wählen, Am Notenbild erkennen; zeigt Aussehen, Länge und Übungsmix aller Seiten
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
+- [x] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-- [ ] Kapitel grundlagen: Wiederholungsseite das-brauchst-du (Ganz-/Halbton, Dur-Tonleiter, Vorzeichen) mit 2 Kontrollfragen und Link zu musik-tonhoehe-harmonik
+      Creator: videotitel auf englisch ist total ok. passt so, sieht gut aus
+- [x] Kapitel grundlagen: Wiederholungsseite das-brauchst-du (Ganz-/Halbton, Dur-Tonleiter, Vorzeichen) mit 2 Kontrollfragen und Link zu musik-tonhoehe-harmonik
 - [ ] Kapitel choral: Seiten choral-merkmale, messe-ordinarium-proprium (Datendatei messe.yaml), psalmodie (labelled-figure Psalmformel) nach der Musterseite, mit Selbsteinschätzung
 - [ ] Kapitel notation: notation-entwicklung (notation.yaml, Zeitleiste, generated-Ordnen) und quadratnotation-lesen mit Komponente NeumenLesen (Logik, Test, Beispiele)
 - [ ] Komponente Klaviatur und Seite kirchentonarten/kirchentonarten-stufen (kirchentonarten.yaml)

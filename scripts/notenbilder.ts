@@ -151,6 +151,51 @@ export const BILDER: Notenbild[] = [
   },
 ];
 
+/**
+ * Eine Klaviatur von c' bis c'' mit beschrifteten weißen Tasten. Zwischen den Tasten unten steht der Schritt
+ * („1“ = Ganzton, „½“ = Halbton); Halbtonschritte sind zusätzlich grau hinterlegt.
+ */
+export function klaviatur(): string {
+  const weiss = ["c", "d", "e", "f", "g", "a", "h", "c"];
+  const halbtonNach = new Set([2, 6]); // e–f und h–c
+  const tb = 40; // Breite einer weißen Taste
+  const th = 120; // Höhe einer weißen Taste
+  const x0 = 10;
+  const y0 = 10;
+  const breite = x0 * 2 + weiss.length * tb;
+  const hoehe = y0 + th + 64;
+  const teile: string[] = [`<rect x="0" y="0" width="${breite}" height="${hoehe}" rx="6" fill="${PAPIER}"/>`];
+  weiss.forEach((name, i) => {
+    const x = x0 + i * tb;
+    teile.push(
+      `<rect x="${x}" y="${y0}" width="${tb}" height="${th}" fill="#ffffff" stroke="${TINTE}" stroke-width="1.5"/>`,
+    );
+    teile.push(
+      `<text x="${x + tb / 2}" y="${y0 + th - 10}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" fill="${TINTE}">${name}</text>`,
+    );
+  });
+  // schwarze Tasten nach c, d, f, g, a
+  for (const i of [0, 1, 3, 4, 5]) {
+    const x = x0 + (i + 1) * tb - 12;
+    teile.push(`<rect x="${x}" y="${y0}" width="24" height="${th * 0.6}" fill="${TINTE}"/>`);
+  }
+  for (let i = 0; i < weiss.length - 1; i++) {
+    const x = x0 + (i + 1) * tb;
+    const y = y0 + th + 22;
+    const halb = halbtonNach.has(i);
+    if (halb) teile.push(`<rect x="${x - 16}" y="${y - 16}" width="32" height="24" rx="4" fill="#d9d9d9"/>`);
+    teile.push(
+      `<text x="${x}" y="${y}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="${halb ? "bold" : "normal"}" fill="${TINTE}">${halb ? "½" : "1"}</text>`,
+    );
+  }
+  return (
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${breite * GROESSE}" height="${hoehe * GROESSE}" viewBox="0 0 ${breite} ${hoehe}">` +
+    teile.join("") +
+    `</svg>\n`
+  );
+}
+
 const ziel = new URL("../src/images/", import.meta.url);
 for (const bild of BILDER) writeFileSync(new URL(bild.datei, ziel), zeichne(bild));
-console.log(`${BILDER.length} Notenbilder geschrieben.`);
+writeFileSync(new URL("klaviatur-c-dur.svg", ziel), klaviatur());
+console.log(`${BILDER.length + 1} Bilder geschrieben.`);

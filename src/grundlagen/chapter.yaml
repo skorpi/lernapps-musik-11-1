@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Grundlagen
+summary: Was du aus der Musiktheorie für diese App brauchst, kurz wiederholt.
+pages: [das-brauchst-du]
