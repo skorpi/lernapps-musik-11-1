@@ -1,10 +1,35 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
+# Musik des Mittelalters ist nicht auf der Lernkarte Musik (sie reicht bis Klasse 10): keine Kompetenzen der Karte.
 strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+title: Musik des Mittelalters
+intro: |
+  Gregorianischer Choral, Notation, Kirchentonarten, Spielleute, Minnesang und die ersten mehrstimmigen Gesänge, dazu
+  der Wandel zur Renaissance und die Einleitung eines Analysetextes. In kurzen Einheiten mit vielen Übungen, für den
+  Grundkurs Musik in der Oberstufe.
 languages: [de]
-chapters: [thema]
+chapters: [choral]
+tutor:
+  rules: |
+    Die App ist für den Grundkurs Musik der Jahrgangsstufe 11 und dient zur Vorbereitung auf eine Kursarbeit. Nutze
+    die Fachbegriffe genau so, wie die App sie nutzt (zum Beispiel Kirchentonarten mit den Stufen I bis VI von Ionisch
+    bis Äolisch). Begriffe wie authentisch, plagal oder Repercussa gehören nicht zum Unterricht: Führe sie nicht ein.
+scope:
+  text: |
+    Die App behandelt die Musik des europäischen Mittelalters und den Übergang zur Renaissance, so wie sie in einem
+    Grundkurs Musik der Oberstufe vor einer Kursarbeit wiederholt wird. Zur geistlichen Musik gehören der
+    Gregorianische Choral (Merkmale, Herkunft, syllabische und melismatische Gesänge, die Gesänge der Messe, die
+    Psalmodie), die Entwicklung der Notation mit dem Lesen der Quadratnotation und die Kirchentonarten: die sechs
+    Kirchentonleitern Ionisch, Dorisch, Phrygisch, Lydisch, Mixolydisch und Äolisch als Stufen I bis VI einer
+    Dur-Tonleiter, bestimmen, schreiben und an einem Choral vermuten. Zur weltlichen Musik gehören die
+    Aufführungspraxis (Bordun, Ostinato, umspielte Melodie, Heterophonie, Improvisation), die Instrumente, die
+    Spielleute und Vaganten, die Carmina Burana, der Minnesang mit seinen Liedarten, Kanzonenstrophe und Barform und
+    die Entwicklung der Mehrstimmigkeit im Organum. Dazu kommen der Wandel vom geozentrischen zum heliozentrischen
+    Weltbild und vom Theozentrismus zum Anthropozentrismus sowie das Schreiben eines Analysetextes mit Fachsprache,
+    Aufbau und Einleitung.
+  out:
+    - "Grundwissen Musiktheorie (Notenlesen in allen Schlüsseln, Intervalle, Dur und Moll): nur kurz wiederholt"
+    - "authentische und plagale Kirchentöne, Hypo-Modi, Repercussa, Lokrisch"
+    - "Notre-Dame-Schule (Leonin, Perotin), Ars nova und die Musik der Renaissance selbst"
+    - "Vertonungen des Dies irae aus späteren Epochen (Berlioz, Liszt)"
+    - "eigenes Musizieren und Arrangieren"

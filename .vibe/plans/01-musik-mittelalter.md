@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: musik-mittelalter, first version
@@ -30,6 +30,9 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 ## Key decisions
 
 - Archetyp `explainer`: Die Themen der Kursarbeit brauchen Erklärungen, Notenbilder, Zeitleisten und Zitate, bevor die Lernenden üben. Der `explainer` bietet genau das, mit Übungen auf jeder Seite und eigenen Komponenten für Notenbild und Klaviatur. Ein `quiz` hätte keine erklärenden Seiten, und ein `interactive` (Spiel oder Trainer) passt nicht zu dieser Menge an Wissensstoff.
+
+- `scope` ja: Die App hat eine offene Aufgabe (`open-task` auf `einleitung-schreiben`) und folgt dem Material der Erstellerin; jede Seite bekommt einen `scope` in eigenen Worten, `src/app.yaml` nennt, was nicht dazugehört.
+- Musterseite `choral/syllabisch-melismatisch` (guess): typische Seite mit Notenbildern und gemischten Übungen, ohne Komponente.
 
 ## Notes
 
@@ -386,14 +389,14 @@ page, which a link. -->
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite choral/syllabisch-melismatisch: alle vier Abschnitte (einstieg, erklaerung, uebung, hoeren), zwei eigene SVG-Notenbilder (syllabischer Psalmvers, melismatisches Alleluia), Übungen: Zählen (number), Zuordnen (matching), Merkmal wählen, Am Notenbild erkennen; zeigt Aussehen, Länge und Übungsmix aller Seiten
+- [x] Musterseite choral/syllabisch-melismatisch: alle vier Abschnitte (einstieg, erklaerung, uebung, hoeren), zwei eigene SVG-Notenbilder (syllabischer Psalmvers, melismatisches Alleluia), Übungen: Zählen (number), Zuordnen (matching), Merkmal wählen, Am Notenbild erkennen; zeigt Aussehen, Länge und Übungsmix aller Seiten
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
