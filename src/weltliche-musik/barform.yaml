@@ -123,5 +123,15 @@ blocks:
           - left: Kanzone
             right: Liedform aus mehreren gleich gebauten Strophen
         explanation: Kanzonenstrophe ist die Textform, Barform die Form der Melodie dazu.
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: "Hör das Palästinalied und achte auf die Melodie: Die ersten beiden Zeilenpaare klingen gleich (Stollen und Gegenstollen), danach kommt eine neue Melodie (Abgesang). Im Video läuft der mittelhochdeutsche Text mit."
+      - type: video
+        youtube: MO_Y0o3cWkE
+        title: "Palästinalied - W.v.d.Vogelweide - mit Text - von Hatz von Hatzenstein"
+        channel: "Hatz von Hatzenstein"
   - type: text
     text: "Als Nächstes: wie aus einstimmigem Gesang Mehrstimmigkeit wurde."

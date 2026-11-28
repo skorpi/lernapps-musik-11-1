@@ -118,5 +118,15 @@ blocks:
         links:
           - title: Organum (Wikipedia)
             url: "https://de.wikipedia.org/wiki/Organum"
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: "Hör ein Parallelorganum aus der Musica enchiriadis: Die zweite Stimme läuft im festen Abstand mit. Klingt das für dich eher wie eine Verstärkung oder wie zwei selbstständige Stimmen?"
+      - type: video
+        youtube: kGnCQKRwMfc
+        title: 'Musica enchiriadis - Secuencia "Rex caeli, Domine maris" (organum paralelo)'
+        channel: "Rafael Fernández de Larrinoa"
   - type: text
     text: "Als Nächstes: der Übergang vom Mittelalter zur Renaissance und ein neues Bild von Welt und Mensch."

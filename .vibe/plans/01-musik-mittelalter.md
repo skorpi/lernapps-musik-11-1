@@ -426,7 +426,7 @@ page, which a link. -->
 - [x] Kapitel weltliche-musik Teil 2: minnesang, minne-topoi, barform (Palästinalied neu gesetzt), mehrstimmigkeit (mehrstimmigkeit.yaml, Organum-Notenbilder), Selbsteinschätzung
 - [x] Kapitel renaissance: weltbild-wandel, menschenbild-wandel (Umschreibungen, keine Übersetzungen aus dem Material)
 - [x] Kapitel analysetext: fachsprache, analysetext-aufbau, einleitung-schreiben (mit open-task), Selbsteinschätzung
-- [ ] Hörbeispiele: passende YouTube-Videos suchen, jede ID über oEmbed prüfen (Titel, Kanal), als video-Block in Abschnitt hoeren einfügen; keine Aufgabe hängt daran
+- [x] Hörbeispiele: passende YouTube-Videos suchen, jede ID über oEmbed prüfen (Titel, Kanal), als video-Block in Abschnitt hoeren einfügen; keine Aufgabe hängt daran
 - [ ] Selbsteinschätzungen aller Kapitel außer grundlagen (Skill lernapps-explainer-self-assessment), wenn alle Seiten stehen
 <!-- tasks: pages (12 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

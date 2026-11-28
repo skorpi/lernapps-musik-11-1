@@ -136,5 +136,15 @@ blocks:
             correct: false
             info: Akkordische Begleitung gab es nicht. Dafür klangen Bordun und Ostinato.
         explanation: Aufgeschrieben war die Melodie, der Rest entstand beim Spielen. Darum klingt jede heutige Aufführung etwas anders.
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: "Hör „Bache, bene venies“ aus den Carmina Burana, gespielt von einem Ensemble für mittelalterliche Musik. Welche Begleitformen erkennst du: Bordun, Ostinato, umspielte Melodie? Bedenke: Jede Aufführung ist eine Rekonstruktion."
+      - type: video
+        youtube: _0tpwzFdum4
+        title: "ENSEMBLE ONI WYTARS 18/19  Bache bene venies Concerto di musica medievale - Ravenna"
+        channel: "demiranis"
   - type: text
     text: "Als Nächstes: die Instrumente, auf denen diese Musik gespielt wurde."

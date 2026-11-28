@@ -109,5 +109,15 @@ blocks:
         text: Die Finalis ist der höchste Ton der Psalmformel.
         answer: false
         explanation: "Die Finalis ist der Schlusston, der letzte Ton des Verses. Im Beispiel ist es das g' auf „mis“, sogar der tiefste Ton."
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: "Das Video stellt die Psalmtöne vor (auf Englisch). Achte darauf, wie lange die Stimme jeweils auf dem Rezitationston bleibt und wie Mediatio und Terminatio den Vers gliedern."
+      - type: video
+        youtube: ohvLdK_lPFI
+        title: "Gregorian Psalm Tones"
+        channel: "Fr. Christopher Gray"
   - type: text
     text: "Als Nächstes: Wie man solche Melodien im Mittelalter aufgeschrieben hat."
