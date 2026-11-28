@@ -1,0 +1,125 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kirchentonarten schreiben
+description: "Eine verlangte Kirchentonleiter wie Es-Lydisch selbst schreiben: die passende Dur-Tonart finden und ihre Vorzeichen setzen."
+scope: |
+  Die Seite zeigt den umgekehrten Weg zum Bestimmen: eine verlangte Kirchentonleiter schreiben. 1. Acht Töne vom
+  Grundton bis zu seiner Oktave aufschreiben, zum Beispiel für Es-Lydisch es bis es. 2. Die Stufe des Modus nennen:
+  Lydisch ist die IV. 3. Die Dur-Tonart suchen, deren 4. Stufe Es ist: vom Es vier Stufen abwärts zählen (Es, D, C, B),
+  also B-Dur. Wer nur Stammtöne zählt, kommt auf H; H-Dur hat aber fünf Kreuze und gar kein Es, deshalb muss es B sein,
+  denn auch der Grundton Es trägt ein b. 4. Die Vorzeichen dieser Dur-Tonart setzen: B-Dur hat b und es. Ergebnis:
+  es – f – g – a – b – c – d – es. Kontrolle: Halbtonschritte nach dem 4. und 7. Ton (a–b, d–es). Typische Fehler: keine
+  Vorzeichen setzen, die Vorzeichen der Dur-Tonart ohne Vorzeichen am Grundton nehmen (H-Dur statt B-Dur), erster und
+  letzter Ton mit verschiedenem Vorzeichen.
+blocks:
+  - type: text
+    text: |
+      Du kannst Kirchentonleitern bestimmen. Auf dieser Seite gehst du den Weg rückwärts: Du sollst eine verlangte
+      Kirchentonleiter wie Es-Lydisch selbst schreiben.
+  - type: section
+    id: einstieg
+    title: Welche Dur-Tonart passt?
+    blocks:
+      - type: text
+        text: Du sollst Es-Lydisch schreiben. Lydisch ist die IV. Kirchentonleiter. Du brauchst also eine Dur-Tonart, deren 4. Stufe Es ist.
+      - type: single-choice
+        id: kirchentonart-schreiben-dur
+        text: Von welcher Dur-Tonart ist Es die 4. Stufe?
+        options:
+          - text: B-Dur
+            correct: true
+            info: B (1), C (2), D (3), Es (4). B-Dur hat die Vorzeichen b und es, also gibt es den Ton Es darin.
+          - text: H-Dur
+            correct: false
+            info: Beim Zählen der Stammtöne kommt man auf H. H-Dur hat aber fünf Kreuze und gar kein Es. Weil Es ein b trägt, muss auch der Grundton ein b tragen.
+          - text: As-Dur
+            correct: false
+            info: In As-Dur ist Es die 5. Stufe (As, B, C, Des, Es). Das ergäbe Es-Mixolydisch.
+        explanation: Von Es vier Stufen abwärts zählen (Es, D, C, B) und prüfen, ob die Dur-Tonart den Ton Es überhaupt enthält.
+  - type: section
+    id: beispiel
+    title: Schritt für Schritt
+    blocks:
+      - type: example
+        title: Schreibe Es-Lydisch
+        blocks:
+          - type: text
+            text: |
+              1. Acht Töne von es bis es aufschreiben.
+              2. Lydisch ist die **IV.** Kirchentonleiter.
+              3. Es ist die 4. Stufe von **B-Dur** (nicht H-Dur: H-Dur enthält kein Es).
+              4. Die Vorzeichen von B-Dur setzen: **b** und **es**.
+          - type: figure
+            image: images/es-lydisch.svg
+            alt: Die Tonleiter es, f, g, a, b, c, d, es im Violinschlüssel, mit b vor dem ersten, fünften und letzten Ton.
+            caption: "Es-Lydisch. Kontrolle: Halbtöne nach dem 4. Ton (a–b) und nach dem 7. Ton (d–es)."
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Trägt der Grundton ein Vorzeichen, trägt meist auch der Grundton der passenden Dur-Tonart eins. Prüfe immer, ob dein Ton in der Dur-Tonart vorkommt.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: generated
+        id: kirchentonart-schreiben-dur-finden
+        given:
+          r: { pick: 1, from: { data: kirchentonleitern } }
+        task:
+          text: "Du sollst {{r.finalis}}-{{r.name}} schreiben. Welche Dur-Tonart liefert die Vorzeichen?"
+        answer:
+          value: "r.dur"
+          compare: { choice: [C-Dur, G-Dur, D-Dur, A-Dur, E-Dur, H-Dur, F-Dur, B-Dur, Es-Dur, As-Dur, Des-Dur] }
+        hint: "{{r.name}} ist eine Stufe von I bis VI. Zähl von {{r.finalis}} so viele Stufen abwärts, bis du bei der 1. Stufe bist."
+        steps:
+          - "{{r.name}} ist die {{r.stufe}}. Kirchentonleiter."
+          - "{{r.finalis}} ist die {{r.stufe}}. Stufe von {{r.dur}}."
+          - "Also bekommt die Leiter die Vorzeichen von {{r.dur}}: {{r.vorzeichen}}."
+      - type: vue-component
+        id: kirchentonart-schreiben-leiter
+        component: Kirchentonleiter
+        props:
+          modus: schreiben
+          task: "Schreibe {finalis}-{name}: Tippe auf die Tonnamen unter den Noten, bis jede Note das richtige Vorzeichen hat (kein, ♯, ♭)."
+          grundton: Grundton
+          kirchentonart: Kirchentonart
+          leer: "–"
+          note: "{n}. Note, jetzt {ton}"
+          bild: Acht Noten im Violinschlüssel vom Grundton bis zu seiner Oktave.
+          namen: [Ionisch, Dorisch, Phrygisch, Lydisch, Mixolydisch, Äolisch]
+          grundtoene: [C, Cis, Des, D, Dis, Es, E, F, Fis, Ges, G, Gis, As, A, B, H]
+          mistakes:
+            - Du hast noch keine Vorzeichen gesetzt. Such die Dur-Tonart, in der der Grundton die verlangte Stufe ist, und übernimm ihre Vorzeichen.
+            - Du hast die Vorzeichen einer Dur-Tonart genommen, deren Grundton kein Vorzeichen hat. Prüfe, ob der verlangte Grundton in dieser Dur-Tonart überhaupt vorkommt.
+            - Erster und letzter Ton sind derselbe Ton und brauchen dasselbe Vorzeichen.
+        examples:
+          accepted:
+            - { answer: [-1, 0, 0, 0, 0, 0, 0, -1], seed: 1 }
+            - { answer: [1, 1, 0, 1, 1, 0, 0, 1], seed: 2 }
+          rejected:
+            - { answer: [0, 0, 0, 0, 0, 0, 0, 0], seed: 1 }
+            - { answer: [-1, 0, 0, 0, -1, 0, 0, -1], seed: 1 }
+            - { answer: [-1, 0, 0, 0, 0, 0, 0, 0], seed: 1 }
+      - type: single-choice
+        id: kirchentonart-schreiben-d-dorisch
+        text: Welche Vorzeichen braucht D-Dorisch?
+        options:
+          - text: keine
+            correct: true
+            info: D ist die 2. Stufe von C-Dur. C-Dur hat keine Vorzeichen, also D-Dorisch auch nicht.
+          - text: zwei Kreuze (fis, cis) wie D-Dur
+            correct: false
+            info: D-Dur ist die Dur-Tonart auf D. Dorisch ist aber die II. Stufe, gesucht ist die Dur-Tonart, deren 2. Stufe D ist.
+          - text: ein b
+            correct: false
+            info: Ein b hat F-Dur. Dort ist D die 6. Stufe, das ergäbe D-Äolisch.
+        explanation: Für D-Dorisch zählst du von D eine Stufe abwärts zu C. C-Dur hat keine Vorzeichen.
+      - type: true-false
+        id: kirchentonart-schreiben-a-mixo
+        text: A-Mixolydisch hat dieselben Vorzeichen wie D-Dur, also fis und cis.
+        answer: true
+        explanation: Mixolydisch ist die V. Stufe. A ist die 5. Stufe von D-Dur (D, E, Fis, G, A), also gelten die Vorzeichen von D-Dur.
+  - type: text
+    text: "Als Nächstes: Du vermutest an einem echten Choral, in welcher Kirchentonart er steht."

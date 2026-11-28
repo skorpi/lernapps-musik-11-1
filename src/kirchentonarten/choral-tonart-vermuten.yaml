@@ -1,0 +1,144 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Tonart eines Chorals vermuten
+description: "An Schlusston und Vorzeichen eines Choralausschnitts begründet vermuten, in welcher Kirchentonart er steht."
+scope: |
+  Die Seite wendet das Bestimmen auf echte Melodien an. Ein Choral steht nicht als Tonleiter da, sondern als Melodie.
+  Man vermutet seine Kirchentonart so: 1. Den Schlusston (Finalis) suchen, den letzten Ton; er ist meist der Grundton
+  und damit der Vorname. 2. Die Vorzeichen ansehen; ohne Vorzeichen gilt C-Dur. 3. Die Stufe der Finalis in dieser
+  Dur-Tonart bestimmen; sie gibt den Nachnamen. 4. Prüfen, ob die Töne der Melodie dazu passen. Beispiel: Der Anfang
+  des Dies irae endet auf d und hat keine Vorzeichen: D ist die 2. Stufe von C-Dur, also D-Dorisch. Es heißt
+  „vermuten“, weil ein kurzer Ausschnitt nicht alle Töne zeigt und Melodien manchmal mitten in der Zeile einen anderen
+  Schlusston haben; man begründet die Vermutung mit Finalis und Vorzeichen. Typischer Fehler: vom ersten statt vom
+  letzten Ton ausgehen oder „Moll“ oder „Dur“ sagen statt eine Kirchentonart zu nennen.
+blocks:
+  - type: text
+    text: |
+      Du kannst Kirchentonleitern bestimmen und schreiben. Echte Choräle stehen aber nicht als Tonleiter da, sondern als
+      Melodie. Auf dieser Seite vermutest du ihre Kirchentonart und begründest die Vermutung.
+  - type: section
+    id: einstieg
+    title: Wo endet die Melodie?
+    blocks:
+      - type: figure
+        image: images/dies-irae-anfang.svg
+        alt: Der Anfang des Dies irae im Violinschlüssel ohne Vorzeichen, acht Töne über den Silben Di-es i-rae, di-es il-la.
+        caption: Der Anfang des Dies irae. Achte auf den letzten Ton und auf die Vorzeichen.
+        source: eigene Zeichnung nach der gemeinfreien Choralmelodie
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: choral-tonart-vermuten-schluss
+        text: Auf welchem Ton endet der Ausschnitt?
+        options:
+          - text: d
+            correct: true
+            info: Die letzten beiden Töne auf „il-la“ liegen beide auf d, unter der untersten Linie.
+          - text: f
+            correct: false
+            info: Mit f beginnt der Ausschnitt. Für die Tonart zählt der Schlusston.
+          - text: c
+            correct: false
+            info: c ist der tiefste Ton (mit Hilfslinie), aber nicht der letzte.
+        explanation: "Der Schlusston ist d. Er ist die Finalis und damit der Vorname: D-…"
+  - type: section
+    id: erklaerung
+    title: So begründest du deine Vermutung
+    blocks:
+      - type: text
+        text: |
+          1. **Schlusston** suchen: Er ist die Finalis, der Vorname.
+          2. **Vorzeichen** ansehen: Ohne Vorzeichen gilt C-Dur.
+          3. **Stufe** der Finalis in dieser Dur-Tonart bestimmen: Sie gibt den Nachnamen.
+          4. **Prüfen**, ob die Töne der Melodie zur Kirchentonleiter passen.
+
+          Beim Dies irae: Schlusston d, keine Vorzeichen, d ist die 2. Stufe von C-Dur. Vermutung: **D-Dorisch**.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Es heißt „vermuten“, weil ein kurzer Ausschnitt nicht alle Töne zeigt. Begründe deshalb immer mit Schlusston und Vorzeichen.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: choral-tonart-vermuten-schritte
+        text: Bringe die Schritte in die richtige Reihenfolge.
+        items:
+          - den Schlusston der Melodie suchen
+          - die Vorzeichen ansehen und die Dur-Tonart nennen
+          - die Stufe des Schlusstons in dieser Dur-Tonart bestimmen
+          - prüfen, ob die übrigen Töne dazu passen
+        explanation: Erst Vorname (Schlusston), dann Dur-Tonart und Stufe für den Nachnamen, zuletzt die Probe.
+      - type: single-choice
+        id: choral-tonart-vermuten-kyrie
+        text: In welcher Kirchentonart steht dieses Kyrie vermutlich?
+        material:
+          - type: figure
+            image: images/kyrie-auf-g.svg
+            alt: Ein Kyrie im Violinschlüssel ohne Vorzeichen, sieben Töne über den Silben Ky-ri-e e-le-i-son.
+            caption: Ein Kyrie im Stil der Gregorianik (Melodie für diese App geschrieben). Achte auf den letzten Ton.
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+        options:
+          - text: G-Mixolydisch
+            correct: true
+            info: Die Melodie endet auf g, Vorzeichen gibt es keine. G ist die 5. Stufe von C-Dur, also Mixolydisch.
+          - text: G-Dur
+            correct: false
+            info: G-Dur bräuchte ein fis. Die Melodie hat aber ein f ohne Vorzeichen, auf „i-“.
+          - text: G-Lydisch
+            correct: false
+            info: Lydisch auf G bräuchte zwei Kreuze. Ohne Vorzeichen ist G die 5. Stufe, nicht die 4.
+        explanation: Schlusston g, keine Vorzeichen, 5. Stufe von C-Dur. Das f ohne Kreuz bestätigt Mixolydisch.
+      - type: single-choice
+        id: choral-tonart-vermuten-sanctus
+        text: Und dieses Sanctus?
+        material:
+          - type: figure
+            image: images/sanctus-auf-e.svg
+            alt: Ein Sanctus im Violinschlüssel ohne Vorzeichen, sieben Töne über den Silben San-ctus Do-mi-nus De-us.
+            caption: Ein Sanctus im Stil der Gregorianik (Melodie für diese App geschrieben).
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+        options:
+          - text: E-Phrygisch
+            correct: true
+            info: Die Melodie endet auf e, ohne Vorzeichen. E ist die 3. Stufe von C-Dur, also Phrygisch. Der Halbton e–f am Anfang passt dazu.
+          - text: E-Moll
+            correct: false
+            info: Moll ist keine Kirchentonart. Gesucht ist der Name der Stufe, und e-Moll hätte außerdem ein fis.
+          - text: F-Lydisch
+            correct: false
+            info: F ist hier nicht der Schlusston. Der Vorname kommt immer vom letzten Ton.
+        explanation: "Schlusston e, keine Vorzeichen: 3. Stufe von C-Dur, also E-Phrygisch."
+      - type: true-false
+        id: choral-tonart-vermuten-anfang
+        text: Der erste Ton eines Chorals verrät sicher, in welcher Kirchentonart er steht.
+        answer: false
+        explanation: Der Anfangston kann ein anderer sein, wie beim Dies irae, das auf f beginnt und auf d endet. Entscheidend ist der Schlusston.
+      - type: vue-component
+        id: choral-tonart-vermuten-leiter
+        component: Kirchentonleiter
+        props:
+          modus: bestimmen
+          task: "Zur Wiederholung: Bestimme diese Kirchentonleiter."
+          grundton: Grundton
+          kirchentonart: Kirchentonart
+          leer: "–"
+          note: "{n}. Note, jetzt {ton}"
+          bild: Acht Noten im Violinschlüssel vom Grundton bis zu seiner Oktave, mit Vorzeichen vor einzelnen Noten.
+          namen: [Ionisch, Dorisch, Phrygisch, Lydisch, Mixolydisch, Äolisch]
+          grundtoene: [C, Cis, Des, D, Dis, Es, E, F, Fis, Ges, G, Gis, As, A, B, H]
+          mistakes:
+            - Du hast eine Stufe zu viel gezählt. Der Grundton der Dur-Tonart ist schon die 1. Stufe.
+            - Du hast eine Stufe zu wenig gezählt. Zähl vom Grundton der Dur-Tonart bis einschließlich zum Anfangston.
+            - Das ist der Grundton der Dur-Tonart der Vorzeichen. Der Vorname ist aber der Anfangs- und Schlusston der Leiter.
+        examples:
+          accepted:
+            - { answer: { finalis: B, name: Lydisch }, seed: 1 }
+            - { answer: { finalis: Cis, name: Äolisch }, seed: 2 }
+          rejected:
+            - { answer: { finalis: B, name: Mixolydisch }, seed: 1 }
+            - { answer: { finalis: F, name: Lydisch }, seed: 1 }
+  - type: text
+    text: "Als Nächstes: die weltliche Musik des Mittelalters, gespielt von Spielleuten und gesungen von Minnesängern."

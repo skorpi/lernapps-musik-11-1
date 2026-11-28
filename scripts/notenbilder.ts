@@ -129,7 +129,8 @@ export function zeichne(bild: Notenbild): string {
   const schritt = bild.schritt ?? SCHRITT;
   const trenner = new Set(bild.trenner ?? []);
   const umbruch = new Set(bild.umbruch ?? []);
-  const links = LINKS + (bild.takt ? 22 : 0);
+  const ersterTon = bild.silben[0]?.toene[0] ?? "";
+  const links = LINKS + (bild.takt ? 22 : 0) + (vorzeichen(ersterTon) !== 0 ? 12 : 0);
   const zeilenHoehe = UNTEN + 50; // Notensystem mit Text darunter
   // Lage jedes Tons: Zeile und x; nach einem Trenner oder Taktstrich etwas mehr Platz, nach einem Umbruch neue Zeile
   const lage: { zeile: number; x: number }[] = [];
@@ -239,6 +240,22 @@ export const BILDER: Notenbild[] = [
     datei: "lied-mit-takt.svg",
     silben: silben("la:c'' la:a' la:g' la:a' la:f' la:g' la:a' la:f' la:g' la:e' la:f' la:d'"),
     takt: { proTakt: 4 },
+  },
+  // Es-Lydisch, fertig geschrieben (Tonnamen darunter)
+  {
+    datei: "es-lydisch.svg",
+    silben: silben("es:es' f:f' g:g' a:a' b:b' c:c'' d:d'' es:es''"),
+    schritt: 36,
+  },
+  // Kyrie (eigene Melodie), endet auf g, ohne Vorzeichen
+  {
+    datei: "kyrie-auf-g.svg",
+    silben: silben("Ky-:g' ri-:a' e:c'' e-:h' le-:a' i-:f' son.:g'"),
+  },
+  // Sanctus (eigene Melodie), endet auf e, ohne Vorzeichen
+  {
+    datei: "sanctus-auf-e.svg",
+    silben: silben("San-:e' ctus:f' Do-:g' mi-:a' nus:g' De-:f' us.:e'"),
   },
   // Psalmton (vereinfacht, 8. Ton) auf den Anfang von Psalm 112 (111) „Beatus vir“
   {
