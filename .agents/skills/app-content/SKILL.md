@@ -101,41 +101,88 @@ Eigene Kompetenzen (keine Karten-ids). Seite = Datei `src/<kapitel>/<id>.yaml`.
 
 ## Exercise patterns
 
-1. **Begriff zuordnen** – `matching`, 4–6 Paare Begriff ↔ Merkmal.
-2. **Merkmal wählen** – `single-choice`/`multiple-choice`; falsche Optionen = echte Merkmale anderer Gattungen, jede `info` sagt, wozu sie gehört.
-3. **Stimmt das?** – `true-false`, Begründung in `explanation`.
-4. **Zeitlich ordnen** – `timeline` mit `data:` + `generated` (`pick: 3, distinct: true`, `compare: order`, Fehler = umgekehrt). Daten: `notation.yaml`, `mehrstimmigkeit.yaml`.
-5. **Teile ordnen** – `ordering` nur bei fester Reihenfolge (Messe, Psalmodie, Barform, Analysetext).
+1. **Begriff zuordnen** – `matching`, 3–5 Paare Begriff ↔ Merkmal, oft mit einem `distractors`-Eintrag, damit das
+   letzte Paar nicht durch Ausschluss gelöst wird. Beispiel: `src/weltliche-musik/auffuehrungspraxis.yaml`,
+   `auffuehrungspraxis-stimmen`.
+2. **Merkmal wählen** – `single-choice`/`multiple-choice`; falsche Optionen = echte Merkmale anderer Gattungen oder
+   Epochen, jede `info` sagt, wozu sie gehört. Höchstens die Hälfte der Übungen einer Seite.
+3. **Stimmt das?** – `true-false`, Begründung in `explanation`, oft mit `links` auf den Wikipedia-Artikel.
+4. **Zeitlich ordnen** – `timeline` (mit `data:` oder `events:`) und eine Ordnungsaufgabe. Erzeugt (`generated` mit drei
+   einzeln gezogenen Datensätzen `a`, `b`, `c` und `where: ["a.date < b.date", "b.date < c.date"]`, Antwort
+   `[a.title, b.title, c.title]`, `compare: order`, Fehler = umgekehrt) nur bei mindestens sechs Datensätzen
+   (`notation.yaml`, `messe.yaml` mit `position`); bei drei Datensätzen (`mehrstimmigkeit.yaml`) ein festes `ordering`.
+5. **Teile ordnen** – `ordering` nur bei fester Reihenfolge (Messe, Psalmodie, Barform, Analysetext, Arbeitsschritte).
 6. **Am Notenbild erkennen** – `single-choice` mit `material` = `figure` (eigenes SVG, zeigt nur das Gegebene).
-7. **Zählen am Notenbild** – `number` (ganzzahlig) mit `mistakes`.
-8. **Kirchentonart bestimmen (erzeugt)** – `generated`, `pick: 1` aus `kirchentonleitern.yaml`, Antwort `choice` aus den sechs Namen, `mistakes` Nachbarstufen, `steps` mit Feldern des Datensatzes.
-9. **Kirchentonleiter am Notenbild** – Komponente `Kirchentonleiter` (`modus: bestimmen | schreiben`).
-10. **Neumen lesen** – Komponente `NeumenLesen` + `matching` Neume ↔ Name.
-11. **Quelle deuten** – `quote` (gemeinfreies Original) oder als eigene Umschreibung gekennzeichneter Text + `single-choice`.
-12. **Bessere Formulierung wählen** – `single-choice` aus vier Sätzen, `info` nennt den Fehler.
-13. **Eigene Einleitung** – `open-task` (nur `einleitung-schreiben`).
+   Beispiel: `syllabisch-melismatisch-kyrie`, `mehrstimmigkeit-erkennen`.
+7. **Zählen am Notenbild** – `number` (ganzzahlig, `tolerance: 0`) mit `mistakes` und `hint`. Beispiel:
+   `syllabisch-melismatisch-zaehlen-b`, `psalmodie-zaehlen`.
+8. **Kirchentonart bestimmen (erzeugt)** – `generated`, `r: { pick: 1, from: { data: kirchentonleitern } }`, Antwort
+   `r.name` mit `compare: { choice: [die sechs Namen] }`, `mistakes` `r.oben`/`r.unten` (verzählt), `steps` mit
+   `{{r.vorzeichen}}`, `{{r.dur}}`, `{{r.stufe}}`. Gleiche Daten für „Welche Dur-Tonart liefert die Vorzeichen?“
+   (`kirchentonart-schreiben-dur-finden`, Antwort `r.dur`).
+9. **Kirchentonleiter am Notenbild** – Komponente `Kirchentonleiter`, Prop `modus: bestimmen` (Grundton und Name wählen,
+   `choral-tonart-vermuten-leiter`) oder `schreiben` (Vorzeichen pro Note antippen, `kirchentonart-schreiben-leiter`).
+   Drei Fehlermeldungen in `mistakes`, Reihenfolge wie `about.mistakes` in `src/components/Kirchentonleiter.ts`.
+10. **Neumen lesen** – Komponente `NeumenLesen` (`quadratnotation-lesen-neume`) + `matching` Neume ↔ Tonfolge.
+11. **Quelle deuten** – nur gemeinfreie Originale mit geprüftem Wortlaut als `quote`; sonst eine als „umschrieben
+    nach …“ gekennzeichnete eigene Umschreibung im `text` (Augustinus, Pico, Adalbero). + `single-choice`.
+12. **Bessere Formulierung wählen** – `single-choice` aus drei Sätzen zur selben Beobachtung, `info` nennt den Fehler.
+13. **Eigene Antwort** – `open-task` mit 3–5 Punkten (Quelle: Abschnitt der App) und Musterlösung:
+    `menschenbild-wandel-erklaeren`, `einleitung-schreiben-eigene`.
+
+Komponenten (`src/components/`):
+- `Klaviatur.vue` – Anzeige, keine Übung: Stufe I–VI wählen, die acht weißen Tasten und die Halbtöne (½) werden markiert.
+  Props aus `src/data/kirchentonarten.yaml`. Test prüft die Halbtonlagen in `Tonarten.ts`.
+- `Kirchentonleiter.vue/.ts` – Übung (siehe Muster 9). Dur-Tonarten bis fünf Vorzeichen; Violinschlüssel, Finalis
+  zwischen c' und h'. Kann keine Notenköpfe setzen und keine anderen Schlüssel.
+- `NeumenLesen.vue/.ts` – Übung: vier Linien, C-Schlüssel (2.–4. Linie) oder F-Schlüssel (3./4. Linie), eine der acht
+  Neumen, Töne zwischen einem Platz unter der 1. und über der 4. Linie; Antwort: Tonnamen ohne Oktave. Aufgaben 1–8
+  zeigen jede Neume einmal.
+- `Tonarten.ts` – gemeinsame Theorie (Dur-Tonarten, Tonnamen, Modi), genutzt von `Kirchentonleiter.ts` und dem Skript.
 
 Beispiel (Musterseite): `src/choral/syllabisch-melismatisch.yaml`.
 
 ## Figures
 
-- Notenbilder: eigene SVG in `src/images/`, mit Skript gezeichnet; `source: eigene Zeichnung`, `licence: CC-BY-4.0`.
-  Choralnoten als schwarze Notenköpfe ohne Hals (wie in Schulbüchern für Choral in heutiger Notation), Violinschlüssel,
-  Silben darunter. Farbe nur `currentColor`, damit Dunkelmodus funktioniert. Breite ≤ 640, lesbar bei 360 px.
-- Melodien nur gemeinfrei (mittelalterlich), neu gesetzt; nie Scans aus dem Material.
+- Alle Notenbilder und Schemata zeichnet `scripts/notenbilder.ts` (Aufruf `node scripts/notenbilder.ts`), Liste
+  `BILDER` und Funktionen für Klaviatur, Notationsarten, Neumen-Übersicht, Barform, Weltbilder, Analysetext.
+  `source: eigene Zeichnung`, `licence: CC-BY-4.0`.
+- Stil: heller Papierhintergrund (`#fffdf7`), schwarze Tinte, weil Bilder als `<img>` eingebunden werden und dem
+  Dunkelmodus nicht folgen. Anzeigegröße 1,5 × Zeichenkoordinaten. Unten ein freier Rand von gut 40 Einheiten: Dort legt
+  die Seite das Lizenz-Schildchen über das Bild. Liedtext 18 px, Abstand der Töne mindestens 30 (bei langen Silben
+  `schritt` erhöhen), lange Verse mit `umbruch` auf zwei Zeilen.
+- Choralnoten: schwarze Notenköpfe ohne Hals; ein Strich nach einer Silbe heißt „weitersingen“ (wird auf der
+  Musterseite erklärt). Zwei Stimmen: `gleichzeitig: true`; ausgehaltener Ton: `halten`; Bausteine: `klammern`;
+  Marker-Lage für `labelled-figure`: `marken` (Skript gibt Prozentwerte aus).
+- Melodien: echte nur, wenn gemeinfrei und sicher (Anfang des Dies irae); sonst „Melodie für diese App geschrieben“ in
+  der `caption`. Notationsarten sind schematisch gezeichnet, keine Handschriften.
+- Keine Fotos oder Scans; Instrumente als Tabelle (keine geprüften gemeinfreien Bilder eingebunden).
 - Jede Abbildung: `alt` sagt, was zu sehen ist (nie die Lösung einer Aufgabe), `caption` sagt, worauf man achten soll.
-- Bilder von Instrumenten/Handschriften: nur gemeinfrei von Wikimedia Commons, Quelle (URL) und `licence: gemeinfrei`
-  geprüft; sonst Tabelle.
 
 ## Sources
 
-- Material der Erstellerin: nur Richtschnur, lokal, nie committen, nichts wörtlich.
+- Material der Erstellerin: nur Richtschnur, lokal in `material/` (gitignored), nie committen, nichts wörtlich.
+  Daraus u. a.: Methode „Vorname/Nachname“, sechs Kirchentonleitern nach Stufen, Ecce gratum in F-Dur, Merkmale der
+  Instrumentalmusik, Liedarten der Minne.
 - Deutsche Wikipedia (CC BY-SA 4.0, nur Fakten, keine Sätze), geöffnet 2026-11-28: Gregorianischer Choral, Psalmodie,
-  Neume, Quadratnotation, Kirchentonart, Heterophonie, Bordun, Spielmann, Carmina Burana, Minnesang, Barform, Organum,
-  Anthropozentrismus, Theozentrismus, Dies irae.
-- Nicht geprüft: Kanzone (Literatur), Musik des Mittelalters, Notre-Dame-Schule, Mensuralnotation (HTTP 429).
-- Videos: jede YouTube-ID über oEmbed geprüft (Titel und Kanal wie dort).
+  Neume, Quadratnotation, Mensuralnotation, Kirchentonart, Heterophonie, Bordun, Spielmann, Carmina Burana, Minnesang,
+  Barform, Organum, Anthropozentrismus, Theozentrismus, Dies irae, Palästinalied (Strophentext dort nicht als Fließtext;
+  deshalb nur die Reimwörter).
+- Nicht geprüft: Kanzone (Literatur), Musik des Mittelalters; Kopernikus 1543 und Pico 1486 (Allgemeinwissen, keine
+  Quelle geöffnet); „heutige Notation ab dem 17. Jahrhundert“ (abgeleitet aus dem Ende der Mensuralnotation um 1600).
+- Videos (YouTube, nach zwei Klicks; jede ID über oEmbed geprüft, Titel und Kanal wie dort): `0LUSgVbAnG0` (Dies irae),
+  `-mC3WQrPkX4` (Alleluia Dies sanctificatus), `ohvLdK_lPFI` (Psalmtöne), `_0tpwzFdum4` (Bache, bene venies),
+  `Dfz89UVbLAA` (Orff, In taberna), `MO_Y0o3cWkE` (Palästinalied), `kGnCQKRwMfc` (Rex caeli, Parallelorganum).
 - Draußen: Notre-Dame-Schule, Dies-Irae-Vertonungen des 19. Jh., Kursarrangements, authentisch/plagal.
+
+## Data files
+
+- `messe.yaml` – zehn Gesänge der Messe (`name`, `teil`, `position`), für die erzeugte Ordnungsaufgabe.
+- `notation.yaml` – sechs Notationsarten (`date`, `label`, `title`, `text`), Zeitleiste und erzeugte Ordnungsaufgabe.
+- `mehrstimmigkeit.yaml` – drei Arten des Organums, nur Zeitleiste.
+- `kirchentonarten.yaml` und `kirchentonleitern.yaml` – erzeugt von `scripts/kirchentonleitern.ts` (nicht von Hand
+  ändern): die sechs Modi für die Klaviatur; 66 Kirchentonleitern (elf Dur-Tonarten bis fünf Vorzeichen × sechs Stufen)
+  mit `finalis`, `vorzeichen`, `dur`, `stufe`, `name`, `oben`, `unten`.
 
 ## Adding a chapter or round
 
@@ -148,4 +195,11 @@ Beispiel (Musterseite): `src/choral/syllabisch-melismatisch.yaml`.
 
 ## Rules learned from mistakes
 
-None yet.
+- Das Lizenz-Schildchen der Seite verdeckt die rechte untere Ecke eines Bildes: unten Rand lassen (Lerner-Check der Musterseite).
+- Jedes Zeichen im Notenbild erklären, das Lernende brauchen (der Melisma-Strich war unerklärt).
+- Rückmeldungen zu einer Aufgabe dürfen sich nicht widersprechen; jede Meldung sagt dieselbe Zählregel.
+- Eine Aufgabe nennt nicht den halben Weg zur Lösung („acht Silben … wie viele Töne?“).
+- Fragen der Selbsteinschätzung beziehen sich nie auf eine vorige Aufgabe („Und dieses Sanctus?“).
+- Ein Zitat nur mit geprüftem Wortlaut; sonst Umschreibung oder nur einzelne belegte Wörter (Palästinalied).
+- `generated` mit nur drei Datensätzen und strenger `where`-Bedingung baut nicht: festes `ordering` nehmen.
+- Nach `lernapps create` oder `lernapps update` prüfen, ob `.gitignore` noch `material/` enthält: `create` hatte die Datei überschrieben.

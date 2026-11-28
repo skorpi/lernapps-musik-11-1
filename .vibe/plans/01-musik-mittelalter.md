@@ -164,7 +164,7 @@ Die Hürden sind noch offen (Antwort „weiß ich noch nicht“). Die Fehler unt
   - Dies-Irae-Vertonungen des 19. Jh. (Berlioz, Liszt), Kursarrangements (Bache, bene venies; In taberna): Höraufgaben und Musizieren, das die App nicht prüfen kann.
   - Frei geschriebene Analysetexte: kann die App nicht bewerten.
 - **Datenbereich:**
-  - Kirchentonleitern: die sechs Modi Ionisch bis Äolisch, auf allen Grundtönen, deren Dur-Tonart höchstens 6 Vorzeichen hat (Finalis und Modus werden daraus erzeugt; keine Doppelkreuze/Doppel-b).
+  - Kirchentonleitern: die sechs Modi Ionisch bis Äolisch, auf allen Grundtönen, deren Dur-Tonart höchstens 5 Vorzeichen hat (im Bau von 6 auf 5 verringert, damit keine Grundtöne wie Ces oder Ais vorkommen) (Finalis und Modus werden daraus erzeugt; keine Doppelkreuze/Doppel-b).
   - Quadratnotation: 4-Linien-System, C-Schlüssel auf jeder Linie und F-Schlüssel auf der 3. oder 4. Linie (guess), die acht Neumen aus der Kompetenz; Bistropha, Quilisma, Liqueszenz usw. nur in der Übersicht, nicht geübt.
   - Messe: die zehn Gesänge aus dem Material (5 Ordinarium, 5 Proprium).
   - Notenbilder: selbst gezeichnete SVG, keine Scans aus dem Material.
@@ -429,7 +429,7 @@ page, which a link. -->
 - [x] Hörbeispiele: passende YouTube-Videos suchen, jede ID über oEmbed prüfen (Titel, Kanal), als video-Block in Abschnitt hoeren einfügen; keine Aufgabe hängt daran
 - [x] Selbsteinschätzungen aller Kapitel außer grundlagen (Skill lernapps-explainer-self-assessment), wenn alle Seiten stehen
 <!-- tasks: pages (12 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
