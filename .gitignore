@@ -1,0 +1,8 @@
+node_modules/
+dist/
+_site/
+test-results/
+playwright-report/
+
+# Unterrichtsmaterial der Erstellerin: bleibt lokal, nie committen
+material/
