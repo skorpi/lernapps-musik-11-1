@@ -1,0 +1,131 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Minnesang
+description: "Troubadours, Trouvères und Minnesänger einordnen und hohe und niedere Minne unterscheiden."
+scope: |
+  Die Seite ordnet den Minnesang ein. Die höfische Liebeslyrik begann gegen Ende des 11. Jahrhunderts mit den
+  Troubadours in Südfrankreich (der erste bekannte ist Herzog Wilhelm IX. von Aquitanien, 1071–1127), wurde von den
+  Trouvères in Nordfrankreich fortgesetzt und kam im 12. Jahrhundert in den deutschsprachigen Raum: Dort heißt sie
+  Minnesang, die Dichter Minnesänger (zum Beispiel Reinmar von Hagenau und Walther von der Vogelweide, um 1170 bis um
+  1230; Oswald von Wolkenstein, 1377–1445, gilt als der letzte). Die Minnesänger waren meist adlig, Ritter; sie
+  dichteten und komponierten selbst und trugen an Höfen vor, oft begleitet von Fiedel, Laute oder Harfe. Die
+  Melodien stehen in Kirchentonarten, der Rhythmus wurde nicht notiert. Hohe Minne: die verehrende, unerfüllte Liebe
+  eines Ritters zu einer hochgestellten, meist verheirateten Dame (frouwe); Minne als Dienst, Erziehung zu
+  Selbstbeherrschung und Treue. Niedere Minne (Herzeliebe, Mädchenlieder): die erfüllte, gegenseitige Liebe zu einem
+  Mädchen, besonders bei Walther von der Vogelweide. Die Begriffe hohe und niedere Minne stammen aus der späteren
+  Forschung. Minnesänger sind keine Spielleute: Sie waren adlig und sesshaft an Höfen.
+blocks:
+  - type: text
+    text: |
+      Du kennst die Spielleute und Vaganten. An den Höfen der Adligen entstand eine ganz andere Liedkunst über die
+      Liebe. Auf dieser Seite lernst du, wer sie trug und welche zwei Arten von Liebe sie besang.
+  - type: section
+    id: einstieg
+    title: Zwei Liebeslieder
+    blocks:
+      - type: text
+        text: |
+          **Lied 1:** Ein Ritter besingt eine edle Dame. Sie ist verheiratet und für ihn unerreichbar. Trotzdem dient er
+          ihr treu und hofft nur auf einen Gruß.
+
+          **Lied 2:** Ein Mädchen erzählt von einem heimlichen Treffen mit ihrem Liebsten unter einer Linde. Beide lieben
+          sich, und nur ein Vogel hat sie gesehen.
+      - type: single-choice
+        id: minnesang-einstieg
+        text: Worin unterscheiden sich die beiden Lieder vor allem?
+        options:
+          - text: Lied 1 handelt von unerfüllter, Lied 2 von erfüllter Liebe.
+            correct: true
+            info: Der Ritter bleibt auf Abstand und dient, das Mädchen erlebt eine gegenseitige Liebe.
+          - text: Lied 1 ist ein Trinklied, Lied 2 ein Kirchenlied.
+            correct: false
+            info: Beide Lieder handeln von Liebe. Weder Wirtshaus noch Kirche kommen vor.
+          - text: Lied 1 ist lateinisch, Lied 2 deutsch.
+            correct: false
+            info: Über die Sprache sagen die Beschreibungen nichts. Minnelieder waren meist in der Volkssprache.
+        explanation: "Das sind die beiden Arten der Minne: unerfüllte Verehrung (hohe Minne) und erfüllte Liebe (niedere Minne)."
+  - type: section
+    id: erklaerung
+    title: Wer, wo, wann?
+    blocks:
+      - type: timeline
+        events:
+          - date: 1100
+            label: Ende des 11. Jahrhunderts
+            title: Troubadours in Südfrankreich
+            text: Der erste bekannte Troubadour ist Herzog Wilhelm IX. von Aquitanien (1071–1127).
+          - date: 1150
+            label: 12. Jahrhundert
+            title: Trouvères in Nordfrankreich
+          - date: 1170
+            label: 12. und 13. Jahrhundert
+            title: Minnesänger im deutschen Raum
+            text: Etwa Reinmar von Hagenau und Walther von der Vogelweide (um 1170 bis um 1230).
+          - date: 1400
+            label: 1377–1445
+            title: Oswald von Wolkenstein
+            text: Er gilt als der letzte Minnesänger.
+      - type: definition
+        term: hohe Minne
+        explanation: Die verehrende, unerfüllte Liebe eines Ritters zu einer hochgestellten, meist verheirateten Dame. Die Minne ist ein Dienst und erzieht zu Treue und Selbstbeherrschung.
+      - type: definition
+        term: niedere Minne
+        explanation: Die erfüllte, gegenseitige Liebe zu einem Mädchen, auch Herzeliebe genannt. Walther von der Vogelweide hat sie besonders besungen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Minnesänger waren adlig und trugen ihre Lieder an Höfen vor. Sie waren keine fahrenden Spielleute. Die Begriffe hohe und niedere Minne stammen übrigens aus der späteren Forschung.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: minnesang-ordnen
+        text: Bringe die Dichter in die zeitliche Reihenfolge, die frühesten zuerst.
+        items:
+          - Troubadours in Südfrankreich
+          - Trouvères in Nordfrankreich
+          - Walther von der Vogelweide
+          - Oswald von Wolkenstein
+        explanation: Die höfische Liedkunst wanderte von Süd- nach Nordfrankreich und weiter in den deutschen Raum. Oswald von Wolkenstein gilt als der letzte Minnesänger.
+      - type: true-false
+        id: minnesang-spielleute
+        text: Minnesänger waren meist fahrende Spielleute.
+        answer: false
+        explanation: Minnesänger waren meist adlig, oft Ritter, und trugen an Höfen vor. Spielleute waren fahrende Unterhalter ohne Stand.
+        links:
+          - title: Minnesang (Wikipedia)
+            url: "https://de.wikipedia.org/wiki/Minnesang"
+      - type: single-choice
+        id: minnesang-art
+        text: "„Ich diene ihr seit Jahren, doch sie sieht mich nicht an. Ihr Lob zu singen ist mein ganzer Lohn.“ Welche Art der Minne ist das?"
+        options:
+          - text: hohe Minne
+            correct: true
+            info: Der Sänger dient einer unerreichbaren Dame und bleibt ohne Erfüllung.
+          - text: niedere Minne
+            correct: false
+            info: Niedere Minne ist erfüllte, gegenseitige Liebe. Hier bleibt die Dame fern.
+          - text: Vagantendichtung
+            correct: false
+            info: Vagantenlieder sind lateinische Trink- und Liebeslieder voller Lebensfreude, kein ehrfürchtiger Frauendienst.
+        explanation: Dienst und Verzicht sind typisch für die hohe Minne.
+      - type: multiple-choice
+        id: minnesang-merkmale
+        text: Was gilt für den Minnesang? Wähle alle.
+        options:
+          - text: Die Dichter komponierten ihre Melodien selbst.
+            correct: true
+            info: Dichter und Komponist waren dieselbe Person, sie trugen auch selbst vor.
+          - text: Die Melodien stehen in Kirchentonarten.
+            correct: true
+            info: Auch weltliche Melodien bewegten sich in den Kirchentonarten.
+          - text: Der Rhythmus ist genau notiert.
+            correct: false
+            info: Der Rhythmus wurde nicht notiert. Man erschließt ihn heute aus dem Versmaß.
+          - text: Die Lieder wurden mehrstimmig mit Chor gesungen.
+            correct: false
+            info: Minnelieder sind einstimmig. Begleitet wurden sie mit Fiedel, Laute oder Harfe.
+        explanation: Der Minnesänger dichtete, komponierte und sang selbst, einstimmig, oft mit Instrumentalbegleitung.
+  - type: text
+    text: "Als Nächstes: die verschiedenen Liedarten der Minne."

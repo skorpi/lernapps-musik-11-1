@@ -25,6 +25,8 @@ interface Notenbild {
   schritt?: number;
   /** Gibt die Lage dieser Töne in Prozent der Bildgröße aus (für Marker einer labelled-figure). */
   marken?: number[];
+  /** Ausgehaltene Töne: eine Linie auf der Höhe von `ton` von Spalte `von` bis `bis` (Hauptstimme im melismatischen Organum). */
+  halten?: { von: number; bis: number; ton: Ton }[];
   /** Die Töne jeder Silbe erklingen gleichzeitig (übereinander), z. B. ein Bordun aus Grundton und Quinte. */
   gleichzeitig?: boolean;
   /** Markiert Spalten mit einer Klammer darüber und einer Beschriftung (Indizes über alle Töne, einschließlich). */
@@ -207,6 +209,14 @@ export function zeichne(bild: Notenbild): string {
     }
     teile.push(`<g transform="translate(0 ${dy(p0.zeile)})">${text}</g>`);
   }
+  for (const h of bild.halten ?? []) {
+    const a = pos(h.von);
+    const b = pos(h.bis);
+    const yy = yVon(stufe(h.ton));
+    teile.push(
+      `<g transform="translate(0 ${dy(a.zeile)})"><line x1="${a.x + 7}" y1="${yy}" x2="${b.x + 10}" y2="${yy}" stroke="${TINTE}" stroke-width="2.2"/></g>`,
+    );
+  }
   for (const k of bild.klammern ?? []) {
     const a = pos(k.von);
     const b = pos(k.bis);
@@ -280,6 +290,31 @@ export const BILDER: Notenbild[] = [
       { von: 0, bis: 2, text: "1" },
       { von: 3, bis: 5, text: "2" },
       { von: 6, bis: 8, text: "3" },
+    ],
+  },
+  // Organum: Hauptstimme (Vox principalis) oben, Organalstimme eine Quarte darunter (eigene Melodie)
+  {
+    datei: "organum-parallel.svg",
+    silben: silben("Tu:g',d' pa-:a',e' tris:g',d' sem-:f',c' pi-:g',d' ter-:a',e' nus:a',e' es:g',d'"),
+    gleichzeitig: true,
+    schritt: 42,
+  },
+  // Freies Organum: Note gegen Note, oft Gegenbewegung (eigene Melodie)
+  {
+    datei: "organum-frei.svg",
+    silben: silben("Cun-:d',a' cti-:e',g' po-:f',f' tens:e',g' ge-:d',a' ni-:c',g' tor:d',d'"),
+    gleichzeitig: true,
+    schritt: 42,
+  },
+  // Melismatisches Organum: viele Töne der Oberstimme über einem ausgehaltenen Ton der Hauptstimme (eigene Melodie)
+  {
+    datei: "organum-melismatisch.svg",
+    silben: silben("Cun-:d',a' _:h' _:c'' _:a' _:h' _:g' _:a' cti-:e',g' _:a' _:h' _:g' _:f' _:g' _:e'"),
+    gleichzeitig: true,
+    schritt: 24,
+    halten: [
+      { von: 0, bis: 6, ton: "d'" },
+      { von: 7, bis: 13, ton: "e'" },
     ],
   },
   // Es-Lydisch, fertig geschrieben (Tonnamen darunter)
@@ -557,7 +592,24 @@ export function neumenUebersicht(): string {
   return rahmen(340, 250, z);
 }
 
+/** Die Barform als Schema: Stollen (A), Gegenstollen (A) = Aufgesang, Abgesang (B), mit Reimen. */
+export function barform(): string {
+  const kasten = (x: number, b: number, titel: string, buchstabe: string, reim: string): string =>
+    `<rect x="${x}" y="40" width="${b}" height="56" rx="6" fill="#ffffff" stroke="${TINTE}" stroke-width="1.6"/>` +
+    `<text x="${x + b / 2}" y="64" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="${TINTE}">${titel}</text>` +
+    `<text x="${x + b / 2}" y="86" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="18" fill="${TINTE}">${buchstabe}</text>` +
+    `<text x="${x + b / 2}" y="118" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="${TINTE}">Reim ${reim}</text>`;
+  const z =
+    `<path d="M14 30 V20 H222 V30" fill="none" stroke="${TINTE}" stroke-width="1.4"/>` +
+    `<text x="118" y="14" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="${TINTE}">Aufgesang</text>` +
+    kasten(14, 100, "Stollen", "A", "a b") +
+    kasten(122, 100, "Gegenstollen", "A", "a b") +
+    kasten(230, 150, "Abgesang", "B", "c c c");
+  return rahmen(394, 170, z);
+}
+
 const ziel = new URL("../src/images/", import.meta.url);
+writeFileSync(new URL("barform-schema.svg", ziel), barform());
 writeFileSync(new URL("notation-neumen.svg", ziel), notationNeumen());
 writeFileSync(new URL("notation-linien.svg", ziel), notationLinien());
 writeFileSync(new URL("notation-quadrat.svg", ziel), notationQuadrat());
