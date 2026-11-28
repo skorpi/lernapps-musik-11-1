@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Notation
+summary: Wie man Musik im Mittelalter aufgeschrieben hat und wie du Quadratnotation liest.
+pages: [notation-entwicklung, quadratnotation-lesen]

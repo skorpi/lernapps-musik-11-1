@@ -297,7 +297,215 @@ export function klaviatur(): string {
   );
 }
 
+// ---------- Schematische Beispiele der Notationsarten (eigene Zeichnungen, keine Abbildungen von Handschriften) ----------
+
+const rahmen = (breite: number, hoehe: number, inhalt: string): string =>
+  `<svg xmlns="http://www.w3.org/2000/svg" width="${breite * GROESSE}" height="${hoehe * GROESSE}" viewBox="0 0 ${breite} ${hoehe}">` +
+  `<rect x="0" y="0" width="${breite}" height="${hoehe}" rx="6" fill="${PAPIER}"/>${inhalt}</svg>\n`;
+
+const schrift = (x: number, y: number, t: string, groesse = 16, farbe = TINTE): string =>
+  `<text x="${x}" y="${y}" text-anchor="middle" font-family="Georgia, serif" font-size="${groesse}" fill="${farbe}">${esc(t)}</text>`;
+
+const quadrat = (x: number, y: number, a = 9): string =>
+  `<rect x="${x - a / 2}" y="${y - a / 2}" width="${a}" height="${a}" fill="${TINTE}"/>`;
+
+/** Ein C-Schlüssel der Quadratnotation, der die Linie bei y umschließt. */
+const cSchluessel = (x: number, y: number): string =>
+  `<rect x="${x}" y="${y - 9}" width="4" height="18" fill="${TINTE}"/>` +
+  `<rect x="${x + 4}" y="${y - 9}" width="7" height="6" fill="${TINTE}"/>` +
+  `<rect x="${x + 4}" y="${y + 3}" width="7" height="6" fill="${TINTE}"/>`;
+
+/** Silben unter einem Bild; Rand unten für das Lizenz-Schildchen. */
+const silbenZeile = (y: number, silbenListe: [number, string][]): string =>
+  silbenListe.map(([x, t]) => schrift(x, y, t)).join("");
+
+export function notationNeumen(): string {
+  // Zeichen über dem Text, ohne Linien: zeigen nur die Richtung der Melodie
+  const z = [
+    `<path d="M40 52 L52 30" stroke="${TINTE}" stroke-width="2.4" stroke-linecap="round"/>`, // Virga
+    `<path d="M86 46 Q92 56 98 40 L104 26" fill="none" stroke="${TINTE}" stroke-width="2.4" stroke-linecap="round"/>`, // Pes
+    `<path d="M140 50 L150 30 L160 52" fill="none" stroke="${TINTE}" stroke-width="2.4" stroke-linecap="round"/>`, // Clivis
+    `<path d="M196 40 L208 40" stroke="${TINTE}" stroke-width="2.6" stroke-linecap="round"/>`, // Tractulus
+    `<path d="M236 34 L246 26 M244 40 l2 0 M250 48 l2 0" stroke="${TINTE}" stroke-width="2.6" stroke-linecap="round"/>`, // Climacus
+  ].join("");
+  return rahmen(
+    300,
+    130,
+    z +
+      silbenZeile(86, [
+        [46, "Al-"],
+        [95, "le-"],
+        [150, "lu-"],
+        [202, "i-"],
+        [246, "a"],
+      ]),
+  );
+}
+
+export function notationLinien(): string {
+  // Neumen auf zwei farbigen Linien: rote F-Linie, gelbe c-Linie
+  const rot = "#c0392b";
+  const gelb = "#c99a06";
+  const z =
+    `<line x1="30" y1="62" x2="290" y2="62" stroke="${rot}" stroke-width="2"/>` +
+    `<line x1="30" y1="38" x2="290" y2="38" stroke="${gelb}" stroke-width="2"/>` +
+    schrift(18, 67, "F", 16, rot) +
+    schrift(18, 43, "c", 16, gelb) +
+    `<path d="M56 64 L64 50" stroke="${TINTE}" stroke-width="2.4" stroke-linecap="round"/>` +
+    `<path d="M100 60 Q106 68 112 52 L118 40" fill="none" stroke="${TINTE}" stroke-width="2.4" stroke-linecap="round"/>` +
+    `<path d="M156 40 L166 32 L176 50" fill="none" stroke="${TINTE}" stroke-width="2.4" stroke-linecap="round"/>` +
+    `<path d="M210 50 L222 50" stroke="${TINTE}" stroke-width="2.6" stroke-linecap="round"/>` +
+    `<path d="M252 62 L262 62" stroke="${TINTE}" stroke-width="2.6" stroke-linecap="round"/>`;
+  return rahmen(
+    300,
+    130,
+    z +
+      silbenZeile(96, [
+        [60, "Al-"],
+        [110, "le-"],
+        [166, "lu-"],
+        [216, "i-"],
+        [257, "a"],
+      ]),
+  );
+}
+
+export function notationQuadrat(): string {
+  const oben = 26;
+  const abstand = 12;
+  const y = (platz: number): number => oben + 3 * abstand - (platz * abstand) / 2;
+  let z = "";
+  for (let i = 0; i < 4; i++) z += linie(10, 290, oben + i * abstand);
+  z += cSchluessel(16, y(4));
+  z +=
+    quadrat(52, y(1)) +
+    `<line x1="56.5" y1="${y(1)}" x2="56.5" y2="${y(1) + 20}" stroke="${TINTE}" stroke-width="1.6"/>`;
+  z +=
+    quadrat(100, y(2)) +
+    quadrat(100, y(4)) +
+    `<line x1="104.5" y1="${y(2)}" x2="104.5" y2="${y(4)}" stroke="${TINTE}" stroke-width="1.6"/>`;
+  z += quadrat(150, y(4)) + quadrat(159, y(3)) + quadrat(168, y(1));
+  z += quadrat(212, y(2)) + quadrat(256, y(1));
+  return rahmen(
+    300,
+    130,
+    z +
+      silbenZeile(96, [
+        [54, "Al-"],
+        [102, "le-"],
+        [159, "lu-"],
+        [212, "i-"],
+        [256, "a"],
+      ]),
+  );
+}
+
+export function notationMensural(): string {
+  // fünf Linien, hohle Rauten mit Hals, keine Taktstriche (weiße Mensuralnotation)
+  const oben = 24;
+  const abstand = 10;
+  const y = (platz: number): number => oben + 4 * abstand - (platz * abstand) / 2;
+  let z = "";
+  for (let i = 0; i < 5; i++) z += linie(10, 290, oben + i * abstand);
+  z += cSchluessel(16, y(4));
+  const raute = (x: number, platz: number, hals = true): string => {
+    const yy = y(platz);
+    return (
+      `<polygon points="${x},${yy - 6} ${x + 6},${yy} ${x},${yy + 6} ${x - 6},${yy}" fill="${PAPIER}" stroke="${TINTE}" stroke-width="1.8"/>` +
+      (hals ? `<line x1="${x}" y1="${yy - 6}" x2="${x}" y2="${yy - 30}" stroke="${TINTE}" stroke-width="1.4"/>` : "")
+    );
+  };
+  z +=
+    raute(52, 3) +
+    raute(86, 4) +
+    raute(120, 5) +
+    raute(154, 4, false) +
+    raute(196, 3) +
+    raute(230, 2) +
+    raute(266, 3, false);
+  return rahmen(
+    300,
+    130,
+    z +
+      silbenZeile(100, [
+        [52, "A-"],
+        [103, "gnus"],
+        [154, "De-"],
+        [213, "i"],
+        [266, "qui"],
+      ]),
+  );
+}
+
+export function notationGrafisch(): string {
+  const z =
+    `<path d="M20 70 Q50 20 80 70 T140 70" fill="none" stroke="${TINTE}" stroke-width="2.4"/>` +
+    `<circle cx="170" cy="40" r="12" fill="${TINTE}"/>` +
+    `<circle cx="196" cy="70" r="6" fill="none" stroke="${TINTE}" stroke-width="2"/>` +
+    `<polygon points="220,80 250,30 280,80" fill="none" stroke="${TINTE}" stroke-width="2.4"/>` +
+    `<path d="M150 90 L290 90" stroke="${TINTE}" stroke-width="5" stroke-dasharray="4 6"/>`;
+  return rahmen(300, 130, z);
+}
+
+/** Übersicht der acht Neumen der Quadratnotation mit Namen (auf vier Linien, ohne Schlüssel). */
+export function neumenUebersicht(): string {
+  const oben = 22;
+  const abstand = 12;
+  const y = (platz: number, zeile: number): number => zeile * 110 + oben + 3 * abstand - (platz * abstand) / 2;
+  const hals = (x: number, y1: number, y2: number): string =>
+    `<line x1="${x}" y1="${y1}" x2="${x}" y2="${y2}" stroke="${TINTE}" stroke-width="1.6"/>`;
+  const raute = (x: number, yy: number): string =>
+    `<polygon points="${x},${yy - 6} ${x + 6},${yy} ${x},${yy + 6} ${x - 6},${yy}" fill="${TINTE}"/>`;
+  let z = "";
+  for (const zeile of [0, 1]) for (let i = 0; i < 4; i++) z += linie(10, 330, zeile * 110 + oben + i * abstand);
+  const name = (x: number, zeile: number, t: string): string =>
+    `<text x="${x}" y="${zeile * 110 + 88}" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="${TINTE}">${t}</text>`;
+  // Zeile 0: Punctum, Virga, Pes, Clivis
+  z += quadrat(45, y(2, 0)) + name(45, 0, "Punctum");
+  z += quadrat(125, y(2, 0)) + hals(129.5, y(2, 0), y(2, 0) + 22) + name(125, 0, "Virga");
+  z += quadrat(205, y(1, 0)) + quadrat(205, y(4, 0)) + hals(209.5, y(1, 0), y(4, 0)) + name(205, 0, "Pes");
+  z +=
+    hals(280.5, y(4, 0), y(4, 0) + 22) +
+    quadrat(285, y(4, 0)) +
+    quadrat(294, y(2, 0)) +
+    hals(289.5, y(4, 0), y(2, 0)) +
+    name(290, 0, "Clivis");
+  // Zeile 1: Torculus, Porrectus, Climacus, Scandicus
+  z +=
+    quadrat(36, y(1, 1)) +
+    quadrat(45, y(3, 1)) +
+    quadrat(54, y(1, 1)) +
+    hals(40.5, y(1, 1), y(3, 1)) +
+    hals(49.5, y(3, 1), y(1, 1)) +
+    name(45, 1, "Torculus");
+  z +=
+    hals(110.5, y(4, 1), y(4, 1) + 22) +
+    `<polygon points="110.5,${y(4, 1) - 5} 132,${y(1, 1) - 5} 132,${y(1, 1) + 5} 110.5,${y(4, 1) + 5}" fill="${TINTE}"/>` +
+    quadrat(136, y(3, 1)) +
+    hals(140.5, y(1, 1), y(3, 1)) +
+    name(125, 1, "Porrectus");
+  z +=
+    quadrat(190, y(4, 1)) +
+    hals(194.5, y(4, 1), y(4, 1) + 22) +
+    raute(206, y(3, 1)) +
+    raute(219, y(2, 1)) +
+    name(205, 1, "Climacus");
+  z +=
+    quadrat(270, y(1, 1)) +
+    quadrat(285, y(2, 1)) +
+    quadrat(300, y(3, 1)) +
+    hals(304.5, y(3, 1), y(3, 1) + 22) +
+    name(285, 1, "Scandicus");
+  return rahmen(340, 250, z);
+}
+
 const ziel = new URL("../src/images/", import.meta.url);
+writeFileSync(new URL("notation-neumen.svg", ziel), notationNeumen());
+writeFileSync(new URL("notation-linien.svg", ziel), notationLinien());
+writeFileSync(new URL("notation-quadrat.svg", ziel), notationQuadrat());
+writeFileSync(new URL("notation-mensural.svg", ziel), notationMensural());
+writeFileSync(new URL("notation-grafisch.svg", ziel), notationGrafisch());
+writeFileSync(new URL("neumen-uebersicht.svg", ziel), neumenUebersicht());
 for (const bild of BILDER) writeFileSync(new URL(bild.datei, ziel), zeichne(bild));
 writeFileSync(new URL("klaviatur-c-dur.svg", ziel), klaviatur());
 console.log(`${BILDER.length + 1} Bilder geschrieben.`);

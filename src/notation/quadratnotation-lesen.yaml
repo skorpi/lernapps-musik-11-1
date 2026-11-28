@@ -1,0 +1,134 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Quadratnotation lesen
+description: "Schlüssel finden, Neumen erkennen, Töne benennen: die wichtigsten Neumen der Quadratnotation in heutige Tonnamen übertragen."
+scope: |
+  Die Seite lehrt, Quadratnotation zu lesen. Sie hat vier Linien. Ein Schlüssel legt fest, welcher Ton auf seiner Linie
+  liegt: Der C-Schlüssel (eine Klammer, die die Linie umschließt) zeigt c, der F-Schlüssel (dieselbe Klammer mit einer
+  Note davor) zeigt f. Der Schlüssel kann auf jeder Linie stehen. Von dort zählt man Linie und Zwischenraum Schritt für
+  Schritt nach oben (c, d, e, f, g, a, h) oder unten. Neumen: Punctum (ein Ton, Quadrat), Virga (ein Ton, Quadrat mit
+  Hals rechts), Pes (zwei Töne aufwärts, übereinander, der untere zuerst), Clivis (zwei Töne abwärts), Torculus (drei
+  Töne: tief, hoch, tief), Porrectus (drei Töne: hoch, tief, hoch, die ersten beiden als schräger Balken), Climacus
+  (drei Töne abwärts, eine Virga und Rauten), Scandicus (drei Töne aufwärts). Man liest von links nach rechts, nur beim
+  Pes von unten nach oben. Häufige Fehler: den C-Schlüssel als F-Schlüssel lesen (alles um eine Quarte verschoben) und
+  den Pes von oben lesen. Die Oktavlage wird hier nicht gefragt; Tondauern zeigt die Quadratnotation kaum.
+blocks:
+  - type: text
+    text: |
+      Du kennst die Quadratnotation jetzt vom Sehen. Auf dieser Seite lernst du, sie zu lesen: Schlüssel finden,
+      Neume erkennen, Töne benennen.
+  - type: section
+    id: einstieg
+    title: Wo liegt das c?
+    blocks:
+      - type: figure
+        image: images/notation-quadrat.svg
+        alt: Vier Linien, links eine eckige Klammer, deren zwei Arme die dritte Linie von unten umschließen. Rechts davon schwarze Quadrate über den Silben Al-le-lu-i-a.
+        caption: Die Klammer links ist ein C-Schlüssel. Achte darauf, welche Linie seine beiden Arme umschließen.
+        source: eigene Zeichnung (schematisch)
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: quadratnotation-lesen-c
+        text: Auf welcher Linie liegt in diesem Bild der Ton c? Die Linien zählt man von unten.
+        options:
+          - text: auf der 3. Linie
+            correct: true
+            info: Die beiden Arme des C-Schlüssels umschließen die 3. Linie. Dort liegt c.
+          - text: auf der 4. Linie
+            correct: false
+            info: Die oberste Linie liegt über dem Schlüssel. Schau, welche Linie zwischen seinen Armen liegt.
+          - text: auf der 1. Linie
+            correct: false
+            info: Die unterste Linie ist zwei Linien tiefer als der Schlüssel.
+        explanation: Der C-Schlüssel umschließt die Linie, auf der c liegt. Von dort zählst du weiter.
+  - type: section
+    id: erklaerung
+    title: Schlüssel und Neumen
+    blocks:
+      - type: text
+        text: |
+          Die Quadratnotation hat **vier Linien**. Der **C-Schlüssel** umschließt die Linie, auf der c liegt. Der
+          **F-Schlüssel** sieht genauso aus, hat aber davor eine Note mit Hals: Seine Linie ist f. Von der Schlüssellinie
+          aus zählst du Linie, Zwischenraum, Linie … nach oben c, d, e, f, g, a, h oder nach unten c, h, a, g …
+      - type: figure
+        image: images/neumen-uebersicht.svg
+        alt: Acht Neumen auf je vier Linien mit Namen. Punctum, ein Quadrat. Virga, ein Quadrat mit Hals rechts. Pes, zwei Quadrate übereinander. Clivis, zwei Quadrate, das zweite tiefer, mit Hals links. Torculus, drei Quadrate tief, hoch, tief. Porrectus, ein schräger Balken nach unten und ein Quadrat höher. Climacus, ein Quadrat mit Hals und zwei Rauten abwärts. Scandicus, drei Quadrate aufwärts.
+        caption: Die acht wichtigsten Neumen. Lies von links nach rechts, nur beim Pes von unten nach oben.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: example
+        title: Einen Pes lesen
+        blocks:
+          - type: text
+            text: |
+              C-Schlüssel auf der 3. Linie, ein Pes: unteres Quadrat auf der 2. Linie, oberes auf der 3. Linie.
+
+              1. Die Schlüssellinie ist c (3. Linie).
+              2. Das untere Quadrat liegt eine Terz tiefer, zwei Schritte: c → h → a. Es ist **a**.
+              3. Das obere Quadrat liegt auf der Schlüssellinie: **c**.
+              4. Beim Pes singst du zuerst den unteren Ton: **a – c**.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Verwechselst du C- und F-Schlüssel, sind alle Töne um eine Quarte verschoben. Schau zuerst, ob vor der Klammer noch eine Note steht.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: quadratnotation-lesen-neumen
+        text: Ordne jeder Neume ihre Tonfolge zu.
+        pairs:
+          - left: Pes
+            right: zwei Töne aufwärts
+          - left: Clivis
+            right: zwei Töne abwärts
+          - left: Torculus
+            right: drei Töne tief – hoch – tief
+          - left: Porrectus
+            right: drei Töne hoch – tief – hoch
+          - left: Climacus
+            right: drei Töne abwärts
+        distractors:
+          - drei Töne aufwärts
+        explanation: Die übrige Tonfolge, drei Töne aufwärts, gehört zum Scandicus.
+      - type: single-choice
+        id: quadratnotation-lesen-f
+        text: Ein F-Schlüssel steht auf der 3. Linie. Welcher Ton liegt im Zwischenraum direkt darüber?
+        options:
+          - text: g
+            correct: true
+            info: Die 3. Linie ist f, der nächste Schritt nach oben ist g.
+          - text: d
+            correct: false
+            info: d läge einen Schritt über c. Das wäre beim C-Schlüssel richtig, hier ist die Schlüssellinie aber f.
+          - text: e
+            correct: false
+            info: e liegt einen Schritt unter f, also im Zwischenraum darunter.
+        explanation: Vom f auf der Schlüssellinie aus ist der nächste Ton nach oben g.
+      - type: vue-component
+        id: quadratnotation-lesen-neume
+        component: NeumenLesen
+        props:
+          task: Bestimme die Töne der Neume der Reihe nach.
+          tone: "{n}. Ton"
+          empty: "–"
+          picture: Vier Notenlinien mit einem Schlüssel und einer Neume der Quadratnotation.
+          mistakes:
+            - Hast du den Schlüssel verwechselt? Alle deine Töne liegen eine Quarte daneben. Steht vor der Klammer eine Note, ist es ein F-Schlüssel, sonst ein C-Schlüssel.
+            - Deine Töne stimmen, aber die Reihenfolge ist umgekehrt. Man liest von links nach rechts, beim Pes von unten nach oben.
+        examples:
+          accepted:
+            - { answer: [d], seed: 1 }
+            - { answer: [a, c], seed: 3 }
+          rejected:
+            - { answer: [g], seed: 1 }
+            - { answer: [c, a], seed: 3 }
+            - { answer: [e, g], seed: 3 }
+      - type: true-false
+        id: quadratnotation-lesen-dauer
+        text: An der Quadratnotation kannst du genau ablesen, wie lang jeder Ton dauert.
+        answer: false
+        explanation: Die Quadratnotation zeigt die Tonhöhe genau, die Dauer aber kaum. Erst die Mensuralnotation legte die Dauer fest.
+  - type: text
+    text: "Als Nächstes: die Kirchentonarten, in denen die Choräle stehen."

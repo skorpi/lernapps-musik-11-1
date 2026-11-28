@@ -417,8 +417,8 @@ page, which a link. -->
       Creator: videotitel auf englisch ist total ok. passt so, sieht gut aus
 - [x] Kapitel grundlagen: Wiederholungsseite das-brauchst-du (Ganz-/Halbton, Dur-Tonleiter, Vorzeichen) mit 2 Kontrollfragen und Link zu musik-tonhoehe-harmonik
 - [x] Kapitel choral: Seiten choral-merkmale, messe-ordinarium-proprium (Datendatei messe.yaml), psalmodie (labelled-figure Psalmformel) nach der Musterseite, mit Selbsteinschätzung
-- [ ] Selbsteinschätzungen aller Kapitel außer grundlagen (Skill lernapps-explainer-self-assessment)
-- [ ] Kapitel notation: notation-entwicklung (notation.yaml, Zeitleiste, generated-Ordnen) und quadratnotation-lesen mit Komponente NeumenLesen (Logik, Test, Beispiele)
+- [x] (skipped: versehentlich direkt hinter Kapitel choral eingefügt; als eigene Aufgabe nach allen Seiten neu angelegt) Selbsteinschätzungen aller Kapitel außer grundlagen (Skill lernapps-explainer-self-assessment)
+- [x] Kapitel notation: notation-entwicklung (notation.yaml, Zeitleiste, generated-Ordnen) und quadratnotation-lesen mit Komponente NeumenLesen (Logik, Test, Beispiele)
 - [ ] Komponente Klaviatur und Seite kirchentonarten/kirchentonarten-stufen (kirchentonarten.yaml)
 - [ ] Datendatei kirchentonleitern.yaml (per Skript erzeugt, geprüft) und Seite kirchentonart-bestimmen mit generated-Übung (Muster 8)
 - [ ] Komponente Kirchentonleiter (bestimmen/schreiben, Logik, Test, Beispiele), Seiten kirchentonart-schreiben und choral-tonart-vermuten, Selbsteinschätzung Kapitel kirchentonarten
@@ -427,7 +427,8 @@ page, which a link. -->
 - [ ] Kapitel renaissance: weltbild-wandel, menschenbild-wandel (Umschreibungen, keine Übersetzungen aus dem Material)
 - [ ] Kapitel analysetext: fachsprache, analysetext-aufbau, einleitung-schreiben (mit open-task), Selbsteinschätzung
 - [ ] Hörbeispiele: passende YouTube-Videos suchen, jede ID über oEmbed prüfen (Titel, Kanal), als video-Block in Abschnitt hoeren einfügen; keine Aufgabe hängt daran
-<!-- tasks: pages (11 added): the other pages or screens, after the pattern -->
+- [ ] Selbsteinschätzungen aller Kapitel außer grundlagen (Skill lernapps-explainer-self-assessment), wenn alle Seiten stehen
+<!-- tasks: pages (12 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.

@@ -1,0 +1,26 @@
+# Notationsarten in zeitlicher Folge. Quellen: Wikipedia „Neume“, „Quadratnotation“, „Mensuralnotation“ (2026-11-28);
+# grafische Notation nach dem Unterrichtsmaterial. date: Jahr zum Ordnen, label: wie es die Seite zeigt.
+- date: 850
+  label: ab dem 9. Jahrhundert
+  title: Neumen ohne Linien
+  text: Zeichen über dem Text zeigen, ob die Melodie steigt oder fällt, aber keine genaue Tonhöhe.
+- date: 1025
+  label: erste Hälfte des 11. Jahrhunderts
+  title: Neumen auf Linien
+  text: Guido von Arezzo setzt die Neumen auf Linien im Terzabstand, die F-Linie rot, die c-Linie gelb. Jetzt ist die Tonhöhe festgelegt.
+- date: 1190
+  label: seit dem Ende des 12. Jahrhunderts
+  title: Quadratnotation
+  text: Viereckige Noten auf vier Linien mit C- oder F-Schlüssel. Sie zeigt die Tonhöhe, aber kaum, wie lang ein Ton ist.
+- date: 1230
+  label: 13. bis 16. Jahrhundert
+  title: Mensuralnotation
+  text: Für mehrstimmige Musik wird die Dauer der Töne festgelegt (lateinisch mensura, Maß). Ab etwa 1430 schreibt man hohle, weiße Noten.
+- date: 1650
+  label: ab dem 17. Jahrhundert
+  title: heutige Notation
+  text: Fünf Linien, runde Notenköpfe, Notenwerte, Taktangabe und Taktstriche.
+- date: 1950
+  label: 20. Jahrhundert
+  title: grafische Notation
+  text: In der Neuen Musik zeigen Linien, Flächen und Formen den Klang, oft ohne genaue Tonhöhen.
