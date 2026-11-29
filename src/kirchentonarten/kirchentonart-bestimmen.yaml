@@ -54,7 +54,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: Die Dur-Tonart der Vorzeichen ist nicht der Vorname. Der Vorname ist immer der Anfangs- und Schlusston.
+            text: Die Dur-Tonart der Vorzeichen ist nicht der Vorname. Bei einer Tonleiter ist der Vorname ihr Anfangs- und Schlusston. Bei einer Melodie zählt nur der Schlusston, dazu mehr auf der Seite „Die Tonart eines Chorals vermuten“.
   - type: section
     id: uebung
     title: Übung

@@ -5,7 +5,7 @@ scope: |
   Die Seite nennt die Merkmale des Gregorianischen Chorals und seine Herkunft. Merkmale: Er ist einstimmig (alle singen
   dieselbe Melodie), lateinisch (die Sprache der Kirche), ohne Instrumente gesungen und hat keinen Takt; der Rhythmus
   folgt der Sprache, deshalb hat die heutige Übertragung keine Taktstriche und keine Notenhälse. Er ist Musik für den
-  Gottesdienst, gesungen von Männern und Knaben, im Kloster vom Konvent, schwierige Teile von Solisten oder der Schola.
+  Gottesdienst, gesungen ohne Begleitung, im Kloster vom Konvent, schwierige Teile von Solisten oder der Schola.
   Herkunft: Der Choral ist nach Papst Gregor I. (Gregor dem Großen, gestorben 604) benannt. Eine spätere Überlieferung
   erzählt, Gregor habe die Gesänge gesammelt oder sogar selbst erfunden; Historiker sehen ihn heute nicht als
   Komponisten oder Herausgeber, der Name sollte den Gesängen Autorität geben. In Rom pflegte die Schola cantorum, eine
@@ -14,7 +14,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du weißt: Im Mittelalter war die Kirche der wichtigste Ort für Musik. Auf dieser Seite lernst du, woran du ihren
+      Im Mittelalter war die Kirche der wichtigste Ort für Musik. Auf dieser Seite lernst du, woran du ihren
       wichtigsten Gesang, den Gregorianischen Choral, erkennst und woher sein Name kommt.
   - type: section
     id: einstieg
@@ -60,7 +60,7 @@ blocks:
         rows:
           - [einstimmig, Alle singen dieselbe Melodie.]
           - [lateinisch, "Latein war die Sprache der Kirche."]
-          - [ohne Instrumente, Nur Singstimmen von Männern und Knaben.]
+          - [ohne Instrumente, "Nur Singstimmen, keine Begleitung."]
           - [ohne Takt, Der Rhythmus folgt der Sprache.]
           - [für den Gottesdienst, "Er gehört zur Messe und zum Gebet der Mönche."]
       - type: text

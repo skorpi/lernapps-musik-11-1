@@ -27,6 +27,8 @@ const props = defineProps<{
   grundtoene: string[];
   /** The app's message for each typical mistake, in the order of about.mistakes. */
   mistakes: string[];
+  /** The message for any other wrong answer, with {n} for the number of wrong accidentals (schreiben). */
+  falsch: string;
   seed: number;
   checked: boolean;
 }>();

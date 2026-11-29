@@ -52,6 +52,14 @@ blocks:
           - [Leben auf Religion und Jenseits ausgerichtet, Stärkere Ausrichtung auf das Diesseits]
           - [Fester Platz in Gottes Ordnung, "Freier Wille: Der Mensch gestaltet sich selbst"]
           - [Mittelalter, Renaissance]
+      - type: text
+        text: Augustinus lebte zwar schon um 400, also vor dem Mittelalter, aber seine Lehre prägte das Denken des ganzen Mittelalters.
+      - type: definition
+        term: Theozentrismus
+        explanation: Weltbild mit Gott im Zentrum (griechisch theos, Gott), typisch für das Mittelalter.
+      - type: definition
+        term: Anthropozentrismus
+        explanation: Weltbild mit dem Menschen im Zentrum (griechisch anthropos, Mensch), typisch für die Renaissance.
       - type: note
         title: Merke
         blocks:

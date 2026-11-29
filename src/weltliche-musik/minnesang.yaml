@@ -70,6 +70,8 @@ blocks:
       - type: definition
         term: niedere Minne
         explanation: Die erfüllte, gegenseitige Liebe zu einem Mädchen, auch Herzeliebe genannt. Walther von der Vogelweide hat sie besonders besungen.
+      - type: text
+        text: Die Minnesänger dichteten **und** komponierten selbst. Ihre Melodien stehen in Kirchentonarten, der Rhythmus wurde nicht notiert. Sie sangen einstimmig, oft begleitet von Fiedel, Laute oder Harfe.
       - type: note
         title: Merke
         blocks:

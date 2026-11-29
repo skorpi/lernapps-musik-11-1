@@ -49,6 +49,9 @@ blocks:
           Die Quadratnotation hat **vier Linien**. Der **C-Schlüssel** umschließt die Linie, auf der c liegt. Der
           **F-Schlüssel** sieht genauso aus, hat aber davor eine Note mit Hals: Seine Linie ist f. Von der Schlüssellinie
           aus zählst du Linie, Zwischenraum, Linie … nach oben c, d, e, f, g, a, h oder nach unten c, h, a, g …
+      - type: definition
+        term: Neumen
+        explanation: Die Zeichen, mit denen man im Mittelalter den Choral aufschrieb. In der Quadratnotation stehen sie als viereckige Noten auf vier Linien.
       - type: figure
         image: images/neumen-uebersicht.svg
         alt: Acht Neumen auf je vier Linien mit Namen. Punctum, ein Quadrat. Virga, ein Quadrat mit Hals rechts. Pes, zwei Quadrate übereinander. Clivis, zwei Quadrate, das zweite tiefer, mit Hals links. Torculus, drei Quadrate tief, hoch, tief. Porrectus, ein schräger Balken nach unten und ein Quadrat höher. Climacus, ein Quadrat mit Hals und zwei Rauten abwärts. Scandicus, drei Quadrate aufwärts.

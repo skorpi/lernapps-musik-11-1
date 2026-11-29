@@ -70,3 +70,10 @@ test("the examples of the material: G-Phrygisch in Es-Dur, Es-Lydisch in B-Dur",
   expect(reason(gPhrygisch, { finalis: "Es", name: "Phrygisch" }, bestimmen)).toBe("dur");
   expect(describe(esLydisch, schreiben, "de").solution).toBe("es – f – g – a – b – c – d – es (Vorzeichen von B-Dur)");
 });
+
+test("any other wrong answer gets the general message with the number of wrong notes", () => {
+  const props = { ...schreiben, falsch: "Bei {n} Noten falsch." };
+  const b = DURTONARTEN.findIndex((d) => d.vorzeichen === -2);
+  const esLydisch = { dur: b, stufe: 4 };
+  expect(reason(esLydisch, [-1, 0, 0, 1, -1, 0, 0, -1], props)).toBe("Bei 1 Noten falsch.");
+});

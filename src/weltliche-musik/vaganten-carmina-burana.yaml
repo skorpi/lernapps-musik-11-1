@@ -18,7 +18,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du kennst die Spielleute. Unter den Fahrenden gab es eine besondere Gruppe, die Vaganten. Auf dieser Seite lernst
+      Du kennst die Spielleute. Neben ihnen zogen noch andere umher: die Vaganten, fahrende Studenten und Kleriker. Auf dieser Seite lernst
       du, wer sie waren und wie ihre Lieder in die berühmte Sammlung Carmina Burana kamen.
   - type: section
     id: einstieg
@@ -115,7 +115,7 @@ blocks:
             url: "https://de.wikipedia.org/wiki/Carmina_Burana"
       - type: single-choice
         id: vaganten-carmina-burana-unterschied
-        text: Was unterscheidet die Vaganten von den übrigen Spielleuten?
+        text: Was unterscheidet die Vaganten von den Spielleuten?
         options:
           - text: Sie waren gebildet und dichteten auf Latein.
             correct: true

@@ -57,6 +57,9 @@ blocks:
           - [Artikulation, "legato, staccato, akzentuiert"]
           - [Form, "Formteile, z. B. A A B oder A B A"]
           - [Besetzung, "Stimmen und Instrumente benennen"]
+      - type: definition
+        term: Ambitus
+        explanation: Der Tonumfang einer Melodie vom tiefsten bis zum höchsten Ton, mit den Tönen angegeben (z. B. c'–f').
       - type: note
         title: Merke
         blocks:

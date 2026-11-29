@@ -56,8 +56,14 @@ blocks:
           - { x: 87.2, y: 49, text: "Finalis: der Schlusston." }
       - type: text
         text: |
-          Diese Formel heißt **Psalmodie**. Sie wiederholt sich bei jedem Vers. Ein langer Vers bleibt einfach länger auf
+          Eine **Kadenz** ist eine schließende Wendung der Melodie: Die Mediatio schließt die erste Vershälfte, die Terminatio den ganzen Vers. Die ganze Formel heißt **Psalmodie**. Sie wiederholt sich bei jedem Vers. Ein langer Vers bleibt einfach länger auf
           dem Rezitationston, ein kurzer kürzer. So lassen sich alle Verse eines Psalms mit derselben Melodie singen.
+      - type: definition
+        term: Psalmodie
+        explanation: Feste Melodieformel für das syllabische Singen von Psalmen, bei jedem Vers wiederholt.
+      - type: definition
+        term: Finalis
+        explanation: Der Schlusston einer Melodie. Bei den Kirchentonarten gibt er den „Vornamen“.
       - type: note
         title: Merke
         blocks:

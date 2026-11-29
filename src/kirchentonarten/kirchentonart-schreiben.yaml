@@ -83,13 +83,14 @@ blocks:
         props:
           modus: schreiben
           task: "Schreibe {finalis}-{name}: Tippe auf die Tonnamen unter den Noten, bis jede Note das richtige Vorzeichen hat (kein, ♯, ♭)."
-          grundton: Grundton
-          kirchentonart: Kirchentonart
+          grundton: Finalis (Vorname)
+          kirchentonart: Kirchentonart (Nachname)
           leer: "–"
           note: "{n}. Note, jetzt {ton}"
           bild: Acht Noten im Violinschlüssel vom Grundton bis zu seiner Oktave.
           namen: [Ionisch, Dorisch, Phrygisch, Lydisch, Mixolydisch, Äolisch]
           grundtoene: [C, Cis, Des, D, Dis, Es, E, F, Fis, Ges, G, Gis, As, A, B, H]
+          falsch: "Bei {n} von 8 Noten stimmt das Vorzeichen noch nicht. Such die Dur-Tonart, in der der Grundton die verlangte Stufe ist, und vergleiche jede Note mit ihren Vorzeichen."
           mistakes:
             - Du hast noch keine Vorzeichen gesetzt. Such die Dur-Tonart, in der der Grundton die verlangte Stufe ist, und übernimm ihre Vorzeichen.
             - Du hast die Vorzeichen einer Dur-Tonart genommen, deren Grundton kein Vorzeichen hat. Prüfe, ob der verlangte Grundton in dieser Dur-Tonart überhaupt vorkommt.

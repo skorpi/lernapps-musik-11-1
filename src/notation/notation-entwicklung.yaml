@@ -15,7 +15,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Den Choral kennst du jetzt in heutiger Notation. Im Mittelalter sah er ganz anders aus. Auf dieser Seite lernst
+      Den Choral kennst du bisher aus Übertragungen in heutige Noten, ohne Takt und Notenwerte. Im Mittelalter sah er ganz anders aus. Auf dieser Seite lernst
       du, Notationsarten zu erkennen und in ihre Zeit einzuordnen.
   - type: section
     id: einstieg
@@ -61,7 +61,7 @@ blocks:
       - type: figure
         image: images/notation-linien.svg
         alt: Zwei farbige Linien, oben gelb mit dem Buchstaben c, unten rot mit dem Buchstaben F, darauf und dazwischen Neumenzeichen über den Silben Al-le-lu-i-a.
-        caption: Neumen auf Linien nach Guido von Arezzo, schematisch. Die rote Linie ist f, die gelbe c.
+        caption: Neumen auf Linien nach Guido von Arezzo, schematisch. Die rote Linie ist die F-Linie (Ton f), die gelbe die c-Linie (Ton c).
         source: eigene Zeichnung (schematisch)
         licence: CC-BY-4.0
       - type: note

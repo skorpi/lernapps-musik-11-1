@@ -263,11 +263,13 @@ export const BILDER: Notenbild[] = [
   {
     datei: "alleluia-melisma.svg",
     silben: silben("Al-:d' le-:f' lu-:g',a' ia:a',c'',d'',c'',a',g',a',f',g',e',f',e',d'"),
+    schritt: 24,
   },
   // Kyrie mit Melisma auf „e“ (eigene Melodie, dorisch)
   {
     datei: "kyrie-melisma.svg",
     silben: silben("Ky-:d' ri-:f',g',f' e:e',f',g',a',g',f',e',f',e',d'"),
+    schritt: 24,
   },
   // Zum Vergleich: ein Lied mit Takt (eigene Melodie, Silben „la“)
   {

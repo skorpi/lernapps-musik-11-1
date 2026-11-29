@@ -19,6 +19,8 @@ export interface Props {
   modus: "bestimmen" | "schreiben";
   task: string;
   mistakes?: readonly string[];
+  /** Message for any other wrong answer: with {n} for the number of notes whose accidental is wrong (schreiben). */
+  falsch?: string;
 }
 
 export interface Task {
@@ -129,7 +131,14 @@ const same = (a: Answer, b: Answer | undefined): boolean => b !== undefined && J
 
 export function reason(task: Task, answer: Answer, props: Props, _lang?: string): string | undefined {
   const index = mistakes(task, props).findIndex((m) => same(answer, m));
-  return index >= 0 ? props.mistakes?.[index] : undefined;
+  if (index >= 0) return props.mistakes?.[index];
+  if (props.falsch === undefined) return undefined;
+  if (isList(answer)) {
+    const right = toene(task).map((t) => t.vz);
+    const n = right.filter((v, i) => answer[i] !== v).length;
+    return props.falsch.replace("{n}", String(n));
+  }
+  return props.falsch;
 }
 
 export function unanswered(props: Props, _lang?: string): string {

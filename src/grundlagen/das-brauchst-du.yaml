@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Das brauchst du hier
 description: "Kurze Wiederholung: Ganzton und Halbton, die Dur-Tonleiter und die Vorzeichen der Dur-Tonarten."
-recap: [musik/tonleiter-ganzton-halbton, musik/dur-tonleiter-bauen, musik/tonart-vorzeichen]
+recap: [musik/tonleiter-ganzton-halbton, musik/dur-tonleiter-bauen, musik/tonart-vorzeichen, musik/intervall-benennen]
 scope: |
   Die Seite wiederholt drei Grundlagen, die die Kirchentonarten brauchen. Ganzton und Halbton: Zwischen zwei
   benachbarten Tasten der Klaviatur liegt ein Halbton; zwischen den weißen Tasten e und f sowie h und c liegt keine
@@ -14,11 +14,12 @@ scope: |
 blocks:
   - type: text
     text: |
-      Kannst du das schon? Prüfe dich kurz, bevor es mit den Kirchentonarten losgeht:
+      Kannst du das schon? Prüfe dich kurz, bevor es losgeht. Du brauchst es vor allem für die Notation, die Kirchentonarten und die Mehrstimmigkeit:
 
       - **Ganzton und Halbton:** Ich kann Ganztonschritte und Halbtonschritte unterscheiden.
       - **Dur-Tonleiter:** Ich kann die Dur-Tonleiter aus Ganzton- und Halbtonschritten aufbauen.
       - **Tonart und Vorzeichen:** Ich kann an den Vorzeichen erkennen, in welcher Dur-Tonart ein Stück steht.
+      - **Intervalle benennen:** Ich kann Intervalle durch Abzählen der Stufen benennen, beide Töne mitgezählt: Sekunde (2), Terz (3), Quarte (4), Quinte (5), Oktave (8).
 
       Wenn du bei etwas unsicher bist: Die App
       [Tonhöhe und Harmonik](https://lernapps.net/apps/start/musik-tonhoehe-harmonik/) übt Notennamen, Intervalle

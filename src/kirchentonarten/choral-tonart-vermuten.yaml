@@ -121,14 +121,15 @@ blocks:
         component: Kirchentonleiter
         props:
           modus: bestimmen
-          task: "Zur Wiederholung: Bestimme diese Kirchentonleiter."
-          grundton: Grundton
-          kirchentonart: Kirchentonart
+          task: "Zur Wiederholung: Bestimme diese Kirchentonleiter. Die Vorzeichen stehen hier direkt vor den Noten statt vorn am Schlüssel."
+          grundton: Finalis (Vorname)
+          kirchentonart: Kirchentonart (Nachname)
           leer: "–"
           note: "{n}. Note, jetzt {ton}"
           bild: Acht Noten im Violinschlüssel vom Grundton bis zu seiner Oktave, mit Vorzeichen vor einzelnen Noten.
           namen: [Ionisch, Dorisch, Phrygisch, Lydisch, Mixolydisch, Äolisch]
           grundtoene: [C, Cis, Des, D, Dis, Es, E, F, Fis, Ges, G, Gis, As, A, B, H]
+          falsch: Bestimme zuerst die Dur-Tonart der Vorzeichen. Die Finalis ist der erste und letzte Ton, ihr Platz in dieser Dur-Tonart gibt den Nachnamen.
           mistakes:
             - Du hast eine Stufe zu viel gezählt. Der Grundton der Dur-Tonart ist schon die 1. Stufe.
             - Du hast eine Stufe zu wenig gezählt. Zähl vom Grundton der Dur-Tonart bis einschließlich zum Anfangston.

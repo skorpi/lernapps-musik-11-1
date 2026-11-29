@@ -57,6 +57,9 @@ blocks:
           - [Textvorlage und Sprache, "mittelalterliche Sammlung Carmina Burana, Latein"]
           - [Inhalt, "Der Frühling kommt, Liebe und Lebensfreude werden gefeiert."]
           - [Frage der Analyse, "Greift Orff die mittelalterliche Aufführungspraxis auf?"]
+      - type: definition
+        term: Gattung
+        explanation: Die Art eines Musikstücks, etwa Lied, Messe, Sinfonie oder Kantate (ein Werk aus mehreren Sätzen für Gesang und Instrumente).
       - type: note
         title: Merke
         blocks:

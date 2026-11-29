@@ -21,7 +21,7 @@ blocks:
     title: Vier Stimmen, eine Melodie
     blocks:
       - type: text
-        text: Ein Lied auf d, wie es eine Gruppe von Spielleuten hätte spielen können. Jede Stimme macht etwas anderes.
+        text: Ein Lied auf d, wie es eine kleine Gruppe von Musikern hätte spielen können. Jede Stimme macht etwas anderes.
       - type: figure
         image: images/stimme-melodie.svg
         alt: "Stimme A: acht Töne, die von d' stufenweise bis a' steigen und wieder zu d' fallen."
@@ -74,13 +74,13 @@ blocks:
         licence: CC-BY-4.0
       - type: definition
         term: Heterophonie
-        explanation: Eine Melodie erklingt gleichzeitig in verschiedenen Varianten, etwa Stimme A mit Stimme B. So entsteht eine zufällige Mehrstimmigkeit.
+        explanation: Eine Melodie erklingt gleichzeitig in verschiedenen Varianten, So entsteht eine zufällige Mehrstimmigkeit.
       - type: definition
         term: Bordun
-        explanation: Begleitung aus einem Liegeton und seiner Quinte, ausgehend vom Grundton (bei einem Lied auf d also d und a), wie Stimme C.
+        explanation: Begleitung aus einem Liegeton und seiner Quinte, ausgehend vom Grundton (bei einem Lied auf d also d und a).
       - type: definition
         term: Ostinato
-        explanation: Ein stetig wiederholter Baustein, etwa ein Rhythmus oder eine kurze Tonfolge, wie Stimme D.
+        explanation: Ein stetig wiederholter Baustein, etwa ein Rhythmus oder eine kurze Tonfolge.
       - type: note
         title: Merke
         blocks:
@@ -147,7 +147,7 @@ blocks:
     title: Zum Anhören
     blocks:
       - type: text
-        text: "Hör „Bache, bene venies“ aus den Carmina Burana, gespielt von einem Ensemble für mittelalterliche Musik. Welche Begleitformen erkennst du: Bordun, Ostinato, umspielte Melodie? Bedenke: Jede Aufführung ist eine Rekonstruktion."
+        text: "Hör „Bache, bene venies“ aus der mittelalterlichen Liedersammlung Carmina Burana (mehr dazu zwei Seiten weiter), gespielt von einem Ensemble für mittelalterliche Musik. Welche Begleitformen erkennst du: Bordun, Ostinato, umspielte Melodie? Bedenke: Jede Aufführung ist eine Rekonstruktion."
       - type: video
         youtube: _0tpwzFdum4
         title: "ENSEMBLE ONI WYTARS 18/19  Bache bene venies Concerto di musica medievale - Ravenna"

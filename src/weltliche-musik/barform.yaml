@@ -41,6 +41,9 @@ blocks:
           - "-iht (siht, giht)"
           - "-at (bat, stat, trat)"
         explanation: "Die Reime folgen dem Schema a b a b c c c: werde (a), siht (b), erde (a), giht (b), dann dreimal -at (c)."
+      - type: definition
+        term: Kanzone
+        explanation: Liedform aus mehreren gleich gebauten Strophen, ursprünglich von den Troubadours. Jede dieser Strophen ist eine Kanzonenstrophe.
   - type: section
     id: erklaerung
     title: Der Bauplan

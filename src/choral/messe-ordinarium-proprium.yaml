@@ -42,7 +42,7 @@ blocks:
     blocks:
       - type: definition
         term: Ordinarium
-        explanation: Die fünf Gesänge der Messe, deren Text immer gleich bleibt (lateinisch ordinarius, regelmäßig).
+        explanation: Die fünf Gesänge der Messe, deren Text immer gleich bleibt (lateinisch ordinarius, regelmäßig). Sanctus und Benedictus zählen zusammen als ein Gesang.
       - type: definition
         term: Proprium
         explanation: Die fünf Gesänge der Messe, deren Text mit dem Sonn- oder Feiertag wechselt (lateinisch proprius, eigen).

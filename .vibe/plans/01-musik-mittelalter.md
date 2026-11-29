@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -183,6 +183,17 @@ Die Hürden sind noch offen (Antwort „weiß ich noch nicht“). Die Fehler unt
 - Hörauftrag nahm die Antwort vorweg → offene Hörfragen; Hinweis auf englische Videotitel.
 - „Als Nächstes“ stand unter jedem Schritt → in den letzten Abschnitt verschoben. (Ein Link zur nächsten Seite erscheint, sobald es sie gibt.)
 - Liedtext in den Notenbildern bei 360 px zu klein → Schrift 18, mehr Abstand zwischen den Tönen.
+
+### Gesamt-Check der App (behoben)
+
+- Wiederholungsseite: nannte nur die Kirchentonarten; Intervalle fehlten, obwohl Notation, Bordun und Organum sie brauchen → Hinweis allgemein, Kompetenz `musik/intervall-benennen` ergänzt; Kirchentonarten-Seite verweist zurück.
+- Widersprüche zwischen Seiten: „nur Männer und Knaben“ vs. Gemeinde (Merkmale), Kyrie „am Anfang der Messe“ vs. Introitus, Merke zum Melisma vs. Solisten/Schola, „Choral in heutiger Notation“, „bisher alles einstimmig“ vs. Heterophonie, Vorname „immer der Anfangston“ vs. Schlusston bei Melodien → alle angeglichen.
+- Begriffe vor ihrer Einführung oder ohne Erklärung: Jubilus, Schola, Kadenz, Kanzone, Renaissance, Gattung/Kantate, Carmina Burana und Spielleute auf der Seite Aufführungspraxis → erklärt oder umformuliert.
+- Fakten nur im Feedback: Entstehungszeit der Instrumente, Grund für die Warnung der Kirche, Musik des Minnesangs, Zeitfolge bei Kopernikus → in den Erklärtext der Seiten.
+- Vaganten als „Gruppe der Spielleute“ unklar → „neben den Spielleuten“.
+- Kirchentonleiter schreiben: falsche Antwort ohne Hinweis → neue Meldung „Bei n von 8 Noten stimmt das Vorzeichen noch nicht“; Auswahlfelder heißen jetzt „Finalis (Vorname)“ und „Kirchentonart (Nachname)“.
+- Glossar: Einträge verwiesen auf Bilder („wie Stimme C“) → entfernt; neue Einträge Jubilus, Schola, Psalmodie, Finalis, Neumen, Kanzone, Ambitus, Gattung, Theo- und Anthropozentrismus.
+- Notenbilder mit vielen Tönen (Kyrie, Alleluia) enger gesetzt, damit sie am Handy größer erscheinen.
 
 ### Quellen (geöffnet)
 
@@ -433,7 +444,7 @@ page, which a link. -->
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit

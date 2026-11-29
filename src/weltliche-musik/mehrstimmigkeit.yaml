@@ -16,7 +16,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Bisher war alle Musik einstimmig, auch der Choral. Auf dieser Seite lernst du, wie die ersten mehrstimmigen
+      Der Choral war einstimmig, und bei weltlicher Musik entstand Mehrstimmigkeit nur zufällig, als Heterophonie oder Bordun. Diese Seite führt zurück in die Kirchenmusik: Du lernst, wie die ersten bewusst mehrstimmigen
       Gesänge entstanden, und erkennst ihre drei Arten am Notenbild.
   - type: section
     id: einstieg

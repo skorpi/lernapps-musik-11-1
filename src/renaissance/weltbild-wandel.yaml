@@ -12,7 +12,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Die Musik des Mittelalters kennst du jetzt. Am Ende des Mittelalters änderte sich das Denken grundlegend. Auf
+      Die Musik des Mittelalters kennst du jetzt. Auf das Mittelalter folgt die **Renaissance** (französisch „Wiedergeburt“), etwa von 1400 bis 1600: Man entdeckte die Kunst und das Denken der Antike neu. Dabei änderte sich das Denken grundlegend. Auf
       dieser Seite lernst du den ersten großen Wandel kennen: den des Weltbilds.
   - type: section
     id: einstieg
@@ -55,7 +55,7 @@ blocks:
         text: |
           Kopernikus' Hauptwerk erschien **1543**. Man spricht von der **kopernikanischen Wende**. Sie war mehr als eine
           neue Sternkarte: Die Menschen begannen, selbst zu beobachten und zu rechnen, statt nur den alten Autoritäten zu
-          glauben. Die Erde war nicht mehr der Mittelpunkt des Weltalls.
+          glauben. Die Erde war nicht mehr der Mittelpunkt des Weltalls. Bis sich das neue Weltbild durchsetzte, dauerte es allerdings noch Jahrzehnte.
       - type: note
         title: Merke
         blocks:
@@ -102,8 +102,8 @@ blocks:
         text: Bringe in die zeitliche Reihenfolge.
         items:
           - Im Mittelalter gilt die Erde als Mittelpunkt.
-          - Kopernikus beschreibt die Sonne als Mittelpunkt.
-          - Sein Hauptwerk erscheint 1543.
-        explanation: Erst das alte Weltbild, dann die neue Beschreibung und ihre Veröffentlichung 1543.
+          - Kopernikus' Hauptwerk erscheint (1543).
+          - Das neue Weltbild setzt sich nach und nach durch.
+        explanation: Erst das alte Weltbild, dann 1543 Kopernikus' Hauptwerk, dann setzte sich das neue Weltbild über Jahrzehnte durch.
   - type: text
     text: "Als Nächstes: Auch das Bild vom Menschen wandelte sich, vom Theozentrismus zum Anthropozentrismus."

@@ -70,10 +70,10 @@ blocks:
     blocks:
       - type: definition
         term: syllabisch
-        explanation: Auf jede Textsilbe kommt ein Ton (lateinisch syllaba, Silbe). Wie in Ausschnitt A.
+        explanation: Auf jede Textsilbe kommt ein Ton (lateinisch syllaba, Silbe).
       - type: definition
         term: melismatisch
-        explanation: Auf einer Silbe werden viele Töne gesungen. Eine solche Tonfolge heißt Melisma. Wie auf „ia“ in Ausschnitt B.
+        explanation: Auf einer Silbe werden viele Töne gesungen. Eine solche Tonfolge heißt Melisma.
       - type: table
         caption: Welcher Gesang welchen Stil hat und warum
         header: [Gesang, Stil und Zweck]
@@ -85,13 +85,18 @@ blocks:
       - type: text
         text: |
           Syllabische Gesänge sangen oft alle mit: der ganze Konvent, also die Gemeinschaft der Mönche oder Nonnen,
-          oder die Gemeinde. Die schwierigen melismatischen Gesänge sangen Solisten oder die **Schola**, der
-          ausgebildete Sängerchor.
+          oder die Gemeinde.
+      - type: definition
+        term: Jubilus
+        explanation: Das lange Melisma auf dem letzten Vokal des Alleluia, ein Jubelgesang ohne Worte, wie auf „ia“ im Einstieg.
+      - type: definition
+        term: Schola
+        explanation: Der ausgebildete Sängerchor. Er und Solisten sangen die schwierigen melismatischen Gesänge.
       - type: note
         title: Merke
         blocks:
           - type: text
-            text: Melismatisch heißt nicht mehrstimmig. Auch ein langes Melisma singen alle Sänger gemeinsam auf derselben Melodie, der Choral bleibt einstimmig.
+            text: "Melismatisch heißt nicht mehrstimmig. Auch ein langes Melisma ist eine einzige Melodie, ob ein Solist oder die ganze Schola sie singt: Der Choral bleibt einstimmig."
   - type: section
     id: uebung
     title: Übung
@@ -118,7 +123,7 @@ blocks:
           - type: figure
             image: images/kyrie-melisma.svg
             alt: Notenbild mit den Silben Ky-ri-e. Nach „ri“ steht ein kurzer Strich, nach „e“ ein langer Strich unter vielen Notenköpfen.
-            caption: Das Kyrie ist der Bittruf „Herr, erbarme dich“ am Anfang der Messe. Achte auf die Striche nach „ri“ und „e“.
+            caption: Das Kyrie ist der Bittruf „Herr, erbarme dich“, einer der ersten Gesänge der Messe. Achte auf die Striche nach „ri“ und „e“.
             source: eigene Zeichnung
             licence: CC-BY-4.0
         options:
