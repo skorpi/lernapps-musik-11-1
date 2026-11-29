@@ -1,0 +1,113 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Kirchentonarten bestimmen
+description: "Eine Kirchentonleiter mit Vorzeichen bestimmen: Vorname (Finalis) und Nachname (Stufe in der Dur-Tonart der Vorzeichen)."
+scope: |
+  Die Seite zeigt, wie man eine gegebene Kirchentonleiter mit Vorzeichen bestimmt, mit der Methode „Vorname und
+  Nachname“. 1. Anfangs- und Schlusston (Finalis) ansehen: Er ist der Vorname, zum Beispiel G. 2. Zu den Vorzeichen
+  die Dur-Tonart suchen (Merkregeln: bei Kreuzen einen Halbton über dem letzten Kreuz, bei b das vorletzte b, F-Dur mit
+  einem b merken), zum Beispiel drei b: Es-Dur. 3. Abzählen, die wievielte Stufe dieser Dur-Tonart die Finalis ist
+  (Es, F, G: G ist die 3. Stufe). 4. Die Kirchentonleiter dieser Stufe ist der Nachname: III Phrygisch. Ergebnis:
+  G-Phrygisch. Typische Fehler: beim Abzählen der Stufe verzählt (Nachbarname), die falsche Dur-Tonart zu den Vorzeichen
+  gewählt, den Namen der Dur-Tonart statt der Finalis als Vornamen genommen. Die Aufgaben der Seite nutzen Dur-Tonarten
+  bis zu fünf Vorzeichen.
+blocks:
+  - type: text
+    text: |
+      Du kennst die sechs Kirchentonleitern auf den weißen Tasten. Mit Vorzeichen kann jede auf jedem Ton beginnen.
+      Auf dieser Seite lernst du, sie trotzdem sicher zu bestimmen.
+  - type: section
+    id: einstieg
+    title: Welche Dur-Tonart steckt dahinter?
+    blocks:
+      - type: text
+        text: Eine Kirchentonleiter beginnt und endet auf G und hat drei b als Vorzeichen (b, es, as).
+      - type: single-choice
+        id: kirchentonart-bestimmen-dur
+        text: Zu welcher Dur-Tonart gehören die Vorzeichen b, es und as?
+        options:
+          - text: Es-Dur
+            correct: true
+            info: Das vorletzte b ist es. Es-Dur hat genau diese drei Vorzeichen.
+          - text: G-Dur
+            correct: false
+            info: G ist der Anfangston, nicht die Tonart der Vorzeichen. G-Dur hätte ein Kreuz.
+          - text: As-Dur
+            correct: false
+            info: As-Dur hätte vier b, zusätzlich des.
+        explanation: "Die Vorzeichen gehören zu Es-Dur. Die Leiter beginnt aber auf G: Sie ist also nicht Es-Dur, sondern eine Kirchentonleiter, die auf einer anderen Stufe von Es-Dur beginnt."
+  - type: section
+    id: beispiel
+    title: Vorname und Nachname
+    blocks:
+      - type: example
+        title: "Bestimme: G bis G mit b, es, as"
+        blocks:
+          - type: text
+            text: |
+              1. **Vorname** ist die Finalis, der Anfangs- und Schlusston: **G**.
+              2. Die Vorzeichen b, es, as gehören zu **Es-Dur**.
+              3. Zähl in Es-Dur bis zur Finalis: Es (1), F (2), G (3). G ist die **3. Stufe**.
+              4. Die III. Kirchentonleiter heißt **Phrygisch**. Das ist der Nachname.
+
+              Ergebnis: **G-Phrygisch**.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Die Dur-Tonart der Vorzeichen ist nicht der Vorname. Bei einer Tonleiter ist der Vorname ihr Anfangs- und Schlusston. Bei einer Melodie zählt nur der Schlusston, dazu mehr auf der Seite „Die Tonart eines Chorals vermuten“.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: number
+        id: kirchentonart-bestimmen-a
+        text: "Eine Kirchentonleiter geht von A bis A und hat ein Kreuz (fis). Die Vorzeichen gehören zu G-Dur. Die wievielte Stufe von G-Dur ist A?"
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - answer: 1
+            message: Die 1. Stufe von G-Dur ist G selbst. A liegt einen Schritt darüber.
+          - answer: 3
+            message: Du hast eine Stufe zu viel gezählt. G ist schon die 1. Stufe.
+        hint: Zähl in G-Dur von G aus, G ist die 1. Stufe.
+        explanation: "G (1), A (2). Die II. Kirchentonleiter ist Dorisch, also A-Dorisch."
+      - type: generated
+        id: kirchentonart-bestimmen-ueben
+        given:
+          r: { pick: 1, from: { data: kirchentonleitern } }
+        task:
+          text: "Eine Kirchentonleiter beginnt und endet auf {{r.finalis}} und hat als Vorzeichen: {{r.vorzeichen}}. Wie heißt sie mit Nachnamen?"
+        answer:
+          value: "r.name"
+          compare: { choice: [Ionisch, Dorisch, Phrygisch, Lydisch, Mixolydisch, Äolisch] }
+        mistakes:
+          - value: "r.oben"
+            message: Du hast eine Stufe zu viel gezählt. Der Grundton der Dur-Tonart ist schon die 1. Stufe.
+          - value: "r.unten"
+            message: Du hast eine Stufe zu wenig gezählt. Zähl vom Grundton der Dur-Tonart (1) bis einschließlich der Finalis.
+        hint: Such zuerst die Dur-Tonart zu den Vorzeichen. Zähl dann, die wievielte Stufe darin die Finalis ist.
+        steps:
+          - "Die Vorzeichen ({{r.vorzeichen}}) gehören zu {{r.dur}}."
+          - "{{r.finalis}} ist die {{r.stufe}}. Stufe von {{r.dur}}."
+          - "Die {{r.stufe}}. Kirchentonleiter heißt {{r.name}}: Die Lösung ist {{r.finalis}}-{{r.name}}."
+      - type: single-choice
+        id: kirchentonart-bestimmen-vorname
+        text: "Eine Mitschülerin bestimmt die Leiter von D bis D mit zwei b (b, es) und schreibt „B-Phrygisch“. Was hat sie falsch gemacht?"
+        options:
+          - text: Sie hat die Dur-Tonart als Vornamen genommen.
+            correct: true
+            info: B-Dur ist die Tonart der Vorzeichen. Der Vorname ist aber die Finalis D. D ist die 3. Stufe von B-Dur, also D-Phrygisch.
+          - text: Sie hat sich beim Nachnamen verzählt.
+            correct: false
+            info: Der Nachname stimmt. D ist die 3. Stufe von B-Dur, und III heißt Phrygisch.
+          - text: Sie hat die falsche Dur-Tonart gewählt.
+            correct: false
+            info: Zwei b (b, es) gehören zu B-Dur. Diese Wahl war richtig.
+        explanation: "Richtig ist D-Phrygisch: Vorname = Finalis, Nachname = Stufe in der Dur-Tonart der Vorzeichen."
+      - type: true-false
+        id: kirchentonart-bestimmen-ohne
+        text: Eine Kirchentonleiter von F bis F ohne Vorzeichen ist F-Lydisch.
+        answer: true
+        explanation: Ohne Vorzeichen ist die Dur-Tonart C-Dur. F ist dort die 4. Stufe, also Lydisch.
+  - type: text
+    text: "Als Nächstes: Du schreibst Kirchentonleitern selbst, mit den richtigen Vorzeichen."

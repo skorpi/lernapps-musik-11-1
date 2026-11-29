@@ -1,0 +1,128 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die sechs Kirchentonleitern
+description: "Kirchentonleitern als Stufen I bis VI der Dur-Tonleiter: auf der Klaviatur ausprobieren, wo die Halbtöne liegen, und die Namen zuordnen."
+scope: |
+  Die Seite führt die sechs Kirchentonleitern ein, wie sie im Unterricht gelernt werden: als Tonleitern auf den Stufen
+  I bis VI einer Dur-Tonleiter. Auf den weißen Tasten von C-Dur: I Ionisch von c, II Dorisch von d, III Phrygisch von e,
+  IV Lydisch von f, V Mixolydisch von g, VI Äolisch von a. Alle bestehen aus denselben Tönen, aber weil sie auf einem
+  anderen Ton beginnen, liegen die Halbtonschritte an anderen Stellen: Ionisch nach dem 3. und 7. Ton, Dorisch nach dem
+  2. und 6., Phrygisch nach dem 1. und 5., Lydisch nach dem 4. und 7., Mixolydisch nach dem 3. und 6., Äolisch nach dem
+  2. und 5. Ton. Ionisch klingt wie Dur, Äolisch wie Moll. Die Melodien des Gregorianischen Chorals
+  bewegen sich in diesen Tonarten. Ionisch und Äolisch beschrieb Heinrich Glarean 1547 als eigene Tonarten; im
+  Mittelalter galten sie als Varianten anderer. Die siebte Stufe (Lokrisch) wird nicht verwendet.
+blocks:
+  - type: text
+    text: |
+      Du kennst die Dur-Tonleiter und ihre Halbtonschritte (sonst schau noch einmal auf [Das brauchst du hier](/grundlagen/das-brauchst-du/)). Auf dieser Seite lernst du die sechs Kirchentonleitern
+      kennen: Sie beginnen einfach auf einer anderen Stufe der Dur-Tonleiter.
+  - type: section
+    id: einstieg
+    title: Von d bis d
+    blocks:
+      - type: text
+        text: Spiel in Gedanken auf der Klaviatur von d' bis d'' nur weiße Tasten. Wo liegen jetzt die Halbtonschritte?
+      - type: figure
+        image: images/klaviatur-c-dur.svg
+        alt: "Klaviatur von c bis c mit den Schritten der C-Dur-Tonleiter: Halbtöne zwischen e und f und zwischen h und c."
+        caption: Halbtöne liegen auf den weißen Tasten immer zwischen e–f und h–c, egal wo du anfängst.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: kirchentonarten-stufen-einstieg
+        text: In der Tonleiter d – e – f – g – a – h – c – d liegen die Halbtonschritte …
+        options:
+          - text: nach dem 2. und nach dem 6. Ton
+            correct: true
+            info: e–f ist der Schritt vom 2. zum 3. Ton, h–c der vom 6. zum 7. Ton.
+          - text: nach dem 3. und nach dem 7. Ton
+            correct: false
+            info: So liegen sie in der Dur-Tonleiter, die auf c beginnt. Hier beginnt die Leiter auf d, also verschiebt sich alles.
+          - text: nach dem 1. und nach dem 5. Ton
+            correct: false
+            info: Das wäre so, wenn die Leiter auf e beginnen würde. Zähl von d aus.
+        explanation: Diese Tonleiter auf d mit Halbtönen nach dem 2. und 6. Ton heißt Dorisch.
+  - type: section
+    id: erklaerung
+    title: Sechs Stufen, sechs Tonleitern
+    blocks:
+      - type: text
+        text: Wähle eine Stufe und vergleiche, wo die Halbtonschritte (½) liegen. Die Klaviatur bleibt gleich, nur der Anfangston wandert.
+      - type: vue-component
+        component: Klaviatur
+        props:
+          modi: { data: kirchentonarten }
+          frage: "Starte auf Stufe:"
+          satz: "{name} beginnt auf {grundton}. Halbtonschritte nach dem {a}. und nach dem {b}. Ton."
+        nojs: |
+          Eine Klaviatur von c' bis a''. Man wählt eine Stufe der C-Dur-Tonleiter, dann werden die acht weißen Tasten
+          dieser Kirchentonleiter markiert und die Schritte darunter gezeigt. Die sechs Ergebnisse stehen in der
+          Tabelle unten.
+      - type: table
+        caption: Die sechs Kirchentonleitern
+        header: [Stufe, Name, "Halbtöne nach Ton"]
+        rowHeaders: true
+        rows:
+          - [I (c), Ionisch, "3 und 7"]
+          - [II (d), Dorisch, "2 und 6"]
+          - [III (e), Phrygisch, "1 und 5"]
+          - [IV (f), Lydisch, "4 und 7"]
+          - [V (g), Mixolydisch, "3 und 6"]
+          - [VI (a), Äolisch, "2 und 5"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ionisch klingt wie Dur, Äolisch wie Moll. Diese beiden beschrieb Heinrich Glarean erst 1547 als
+              eigene Tonarten. Die 7. Stufe, Lokrisch, wird nicht verwendet.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: kirchentonarten-stufen-folge
+        text: Bringe die sechs Kirchentonleitern in die Reihenfolge ihrer Stufen, von I bis VI.
+        items:
+          - Ionisch
+          - Dorisch
+          - Phrygisch
+          - Lydisch
+          - Mixolydisch
+          - Äolisch
+        explanation: "I Ionisch, II Dorisch, III Phrygisch, IV Lydisch, V Mixolydisch, VI Äolisch. Diese Reihenfolge brauchst du gleich zum Bestimmen."
+      - type: matching
+        id: kirchentonarten-stufen-grundton
+        text: Mit welchem weißen Ton beginnt jede Kirchentonleiter ohne Vorzeichen?
+        pairs:
+          - left: Dorisch
+            right: d
+          - left: Phrygisch
+            right: e
+          - left: Lydisch
+            right: f
+          - left: Mixolydisch
+            right: g
+        distractors:
+          - h
+        explanation: Ohne Vorzeichen beginnt jede Kirchentonleiter auf ihrer Stufe von C-Dur. Auf h beginnt nur das ungenutzte Lokrisch.
+      - type: single-choice
+        id: kirchentonarten-stufen-halbton
+        text: Eine Kirchentonleiter hat schon zwischen dem 1. und 2. Ton einen Halbtonschritt. Welche ist es?
+        options:
+          - text: Phrygisch
+            correct: true
+            info: Phrygisch beginnt auf e. Der erste Schritt e–f ist ein Halbton.
+          - text: Lydisch
+            correct: false
+            info: Lydisch beginnt auf f. Der erste Halbton kommt erst nach dem 4. Ton (h–c).
+          - text: Äolisch
+            correct: false
+            info: Äolisch beginnt auf a. Der erste Halbton liegt nach dem 2. Ton (h–c).
+        explanation: Der Halbton gleich am Anfang gibt Phrygisch seinen typischen, dunklen Klang.
+      - type: true-false
+        id: kirchentonarten-stufen-dur
+        text: Ionisch hat dieselbe Folge von Ganz- und Halbtonschritten wie eine Dur-Tonleiter.
+        answer: true
+        explanation: Ionisch ist die I. Stufe, also die Dur-Tonleiter selbst. Ihre Halbtöne liegen nach dem 3. und 7. Ton.
+  - type: text
+    text: "Als Nächstes: Du bestimmst Kirchentonleitern, die auch Vorzeichen haben."

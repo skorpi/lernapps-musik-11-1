@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Aufbau eines Analysetextes
+description: "Einleitung, Hauptteil und Schluss eines Analyse- und Interpretationstextes: was in welchen Teil gehört."
+scope: |
+  Die Seite zeigt den Aufbau eines Analyse- und Interpretationstextes. Zuerst analysiert man im Notentext und macht
+  Stichpunkte, dann schreibt man einen zusammenhängenden Text. Einleitung: Komponist, Titel, historische Einordnung,
+  Gattung, Satz und Satzbezeichnung, Besetzung, Tonart; bei Stücken mit Text auch Autor, Titel, Sprache, Einordnung,
+  Gattung und eine kurze Zusammenfassung des Inhalts; am Ende oft die Frage, die untersucht wird. Hauptteil: die
+  Analyse- und Interpretationsfragen beantworten, begründet, in sinnvoller Reihenfolge (nach Parametern oder dem
+  Verlauf des Stücks); Beobachtungen mit Taktangaben belegen; Analyse und Interpretation verbinden: eine Beobachtung wie
+  forte zählt nur als Beleg für eine Deutung; auffällig ist, was im Stil der Zeit typisch oder untypisch ist.
+  Schluss: die wichtigsten Ergebnisse kurz zusammenfassen, bezogen auf die Fragen, ohne neue Beobachtungen. Typische
+  Fehler: Einzelbeobachtungen schon in die Einleitung, Beobachtungen ohne Deutung, neue Beobachtungen im Schluss.
+blocks:
+  - type: text
+    text: |
+      Du kannst einzelne Beobachtungen fachlich formulieren. Auf dieser Seite lernst du, wie ein ganzer Analysetext
+      gegliedert ist und was in welchen Teil gehört.
+  - type: section
+    id: einstieg
+    title: Wohin gehört der Satz?
+    blocks:
+      - type: text
+        text: "Ein Satz aus einem Analysetext: „Das Stück ‚Ecce gratum‘ stammt aus Carl Orffs Carmina Burana, uraufgeführt 1937.“"
+      - type: single-choice
+        id: analysetext-aufbau-einstieg
+        text: In welchen Teil des Textes gehört dieser Satz?
+        options:
+          - text: in die Einleitung
+            correct: true
+            info: Komponist, Titel und Entstehung stellen das Stück vor. Das ist die Aufgabe der Einleitung.
+          - text: in den Hauptteil
+            correct: false
+            info: Im Hauptteil stehen Beobachtungen am Notentext und ihre Deutung, nicht die Grunddaten.
+          - text: in den Schluss
+            correct: false
+            info: Der Schluss fasst Ergebnisse zusammen. Die Grunddaten stehen dort nicht mehr.
+        explanation: Grunddaten wie Komponist, Titel und Entstehung gehören an den Anfang.
+  - type: section
+    id: erklaerung
+    title: Drei Teile
+    blocks:
+      - type: figure
+        image: images/analysetext-aufbau.svg
+        alt: "Drei Kästen untereinander. Einleitung: Komponist, Titel, Entstehung; Gattung, Besetzung, Tonart; bei Textvorlage Autor, Sprache, Inhalt. Hauptteil: Analysefragen beantworten; Beobachtung und Deutung; Taktangaben als Beleg. Schluss: wichtigste Ergebnisse, kurz zusammengefasst."
+        caption: Der Aufbau eines Analyse- und Interpretationstextes.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Bevor du schreibst, analysierst du im Notentext und machst Stichpunkte. Im Hauptteil verbindest du **Analyse
+          und Interpretation**: Ein „forte“ zu nennen, bringt nur etwas, wenn es eine Deutung stützt. Belege jede
+          Beobachtung mit **Taktangaben**.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Der Schluss bringt keine neuen Beobachtungen. Er fasst zusammen, was der Hauptteil gezeigt hat.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: analysetext-aufbau-schritte
+        text: Bringe die Arbeitsschritte in die richtige Reihenfolge.
+        items:
+          - im Notentext analysieren und Stichpunkte machen
+          - die Einleitung schreiben
+          - im Hauptteil die Fragen mit Belegen beantworten
+          - im Schluss die Ergebnisse zusammenfassen
+        explanation: Erst analysieren, dann schreiben, und zwar in der Reihenfolge Einleitung, Hauptteil, Schluss.
+      - type: matching
+        id: analysetext-aufbau-saetze
+        text: In welchen Teil gehört jeder Satz?
+        pairs:
+          - left: "In Takt 5–8 setzt ein Bordun aus d und a ein. Das erinnert an mittelalterliche Begleitung."
+            right: Hauptteil
+          - left: "Der Text in lateinischer Sprache feiert den Frühling."
+            right: Einleitung
+          - left: "Insgesamt greift Orff vor allem mit Bordun und Ostinato die mittelalterliche Spielpraxis auf."
+            right: Schluss
+        explanation: Beobachtung mit Takt und Deutung im Hauptteil, Grunddaten und Inhalt in der Einleitung, Zusammenfassung im Schluss.
+      - type: single-choice
+        id: analysetext-aufbau-deutung
+        text: Welcher Satz verbindet Analyse und Interpretation am besten?
+        options:
+          - text: Das plötzliche forte in Takt 12 unterstreicht den jubelnden Text.
+            correct: true
+            info: Eine Beobachtung (forte, Takt 12) wird gedeutet (unterstreicht den Text).
+          - text: In Takt 12 steht forte.
+            correct: false
+            info: Das ist nur eine Beobachtung. Es fehlt, was sie für das Stück bedeutet.
+          - text: Das Stück wirkt fröhlich.
+            correct: false
+            info: Das ist eine Deutung ohne Beleg. Woran im Notentext erkennst du das?
+        explanation: Beobachtung plus Deutung, mit Taktangabe, ist das Ziel im Hauptteil.
+      - type: true-false
+        id: analysetext-aufbau-schluss
+        text: Im Schluss sollte man eine wichtige neue Beobachtung nachtragen.
+        answer: false
+        explanation: Neue Beobachtungen gehören in den Hauptteil. Der Schluss fasst die Ergebnisse zusammen und bezieht sie auf die Fragen.
+  - type: text
+    text: "Als Nächstes: Du schreibst selbst eine Einleitung."

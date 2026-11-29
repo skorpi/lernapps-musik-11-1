@@ -1,0 +1,183 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Syllabisch und melismatisch
+description: "Zwei Stile des Gregorianischen Chorals: ein Ton pro Silbe oder viele Töne auf einer Silbe. Am Notenbild erkennen und zuordnen."
+scope: |
+  Die Seite unterscheidet die zwei Stile des Gregorianischen Chorals. Syllabisch heißt: Auf jede Textsilbe kommt ein
+  Ton (von lateinisch syllaba, Silbe). So sind Psalmen, Hymnen, Gloria, Credo und Sequenzen wie das Dies irae vertont,
+  weil dort der Text verständlich bleiben soll; diese Gesänge sangen oft alle mit, der ganze Konvent (die Gemeinschaft
+  der Mönche oder Nonnen) oder die Gemeinde. Melismatisch heißt: Auf einer Silbe werden viele Töne gesungen, die
+  Melodie ist stark ausgeziert (ein Melisma ist eine Tonfolge auf einer Silbe). Melismatisch sind vor allem Graduale,
+  Alleluia und Tractus; sie sangen Solisten oder die Schola. Beim Alleluia heißt das lange Melisma auf dem letzten
+  Vokal Jubilus (Jubelgesang). Melismatisch heißt nicht mehrstimmig: Der Choral bleibt einstimmig. Man erkennt den
+  Stil am Notenbild, indem man die Töne über jeder Silbe zählt; ein Strich nach einer Silbe zeigt, dass sie über
+  mehrere Töne weitergesungen wird. Ein Psalm ist ein Lied aus dem Buch der Psalmen der Bibel, eine Sequenz ist ein
+  Gesang der Messe mit vielen gleich gebauten Strophen, das Kyrie ist der Bittruf „Herr, erbarme dich“ am Anfang der
+  Messe.
+blocks:
+  - type: text
+    text: |
+      Du kennst die Merkmale des Chorals. Auf dieser Seite lernst du seine zwei Stile am
+      Notenbild zu erkennen und zu erklären, wofür jeder Stil gedacht war.
+  - type: section
+    id: einstieg
+    title: Zähl mit
+    blocks:
+      - type: text
+        text: |
+          Unten stehen zwei Ausschnitte aus Gesängen des Gottesdienstes. Unter den Noten steht der Text. Ein Strich
+          nach einer Silbe heißt: Diese Silbe wird über mehrere Töne weitergesungen, bis der Strich endet.
+      - type: figure
+        image: images/dies-irae-anfang.svg
+        alt: "Notenbild A: der Anfang des Dies irae im Violinschlüssel, darunter die Silben Di-es i-rae, di-es il-la, ohne Striche."
+        caption: "Ausschnitt A: Anfang des „Dies irae“ (13. Jahrhundert). Das Dies irae ist eine Sequenz: ein Gesang der Messe mit vielen gleich gebauten Strophen."
+        source: eigene Zeichnung nach der gemeinfreien Choralmelodie
+        licence: CC-BY-4.0
+      - type: number
+        id: syllabisch-melismatisch-zaehlen-a
+        text: Wie viele Töne hat Ausschnitt A?
+        answer: 8
+        tolerance: 0
+        mistakes:
+          - answer: 7
+            message: Auch die beiden gleichen Töne auf „il-la“ zählen einzeln.
+          - answer: 9
+            message: "Ein Ton zu viel: Der kurze Strich beim sechsten Ton ist eine Hilfslinie, kein eigener Ton."
+        hint: Zähl nur die schwarzen Notenköpfe. Vergleiche danach mit der Zahl der Silben.
+        explanation: "Acht Töne für acht Silben: Jede Silbe bekommt genau einen Ton."
+      - type: figure
+        image: images/alleluia-melisma.svg
+        alt: "Notenbild B: ein Alleluia mit den Silben Al-le-lu-ia. Nach „lu“ steht ein kurzer Strich, nach „ia“ ein langer Strich unter vielen Notenköpfen."
+        caption: "Ausschnitt B: ein Alleluia im Stil der Gregorianik (Melodie für diese App geschrieben)."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: number
+        id: syllabisch-melismatisch-zaehlen-b
+        text: Wie viele Töne singst du in Ausschnitt B auf der letzten Silbe „ia“?
+        answer: 13
+        tolerance: 0
+        mistakes:
+          - answer: 17
+            message: Das sind alle Töne. Zähl nur die auf „ia“, vom Ton über der Silbe bis zum Ende des Strichs.
+          - answer: 15
+            message: Du hast die zwei Töne auf „lu“ mitgezählt. Die Silbe „ia“ beginnt erst beim fünften Ton.
+          - answer: 12
+            message: Der Ton direkt über „ia“ gehört schon dazu.
+        hint: Die Silbe „ia“ beginnt beim Ton direkt über ihr. Der Strich danach zeigt, wie weit sie reicht.
+        explanation: "Auf „ia“ stehen 13 Töne. Eine so lange Tonfolge auf dem letzten Vokal des Alleluia heißt Jubilus, Jubelgesang."
+  - type: section
+    id: erklaerung
+    title: So unterscheidest du die beiden Stile
+    blocks:
+      - type: definition
+        term: syllabisch
+        explanation: Auf jede Textsilbe kommt ein Ton (lateinisch syllaba, Silbe).
+      - type: definition
+        term: melismatisch
+        explanation: Auf einer Silbe werden viele Töne gesungen. Eine solche Tonfolge heißt Melisma.
+      - type: table
+        caption: Welcher Gesang welchen Stil hat und warum
+        header: [Gesang, Stil und Zweck]
+        rowHeaders: true
+        rows:
+          - [Psalm (Lied aus der Bibel), "syllabisch: Man soll jedes Wort verstehen."]
+          - [Sequenz wie das Dies irae, "syllabisch: viele Strophen, gut mitzusingen."]
+          - [Alleluia, "melismatisch: Freude und Lob, die Melodie schmückt ein Wort aus."]
+      - type: text
+        text: |
+          Syllabische Gesänge sangen oft alle mit: der ganze Konvent, also die Gemeinschaft der Mönche oder Nonnen,
+          oder die Gemeinde.
+      - type: definition
+        term: Jubilus
+        explanation: Das lange Melisma auf dem letzten Vokal des Alleluia, ein Jubelgesang ohne Worte, wie auf „ia“ im Einstieg.
+      - type: definition
+        term: Schola
+        explanation: Der ausgebildete Sängerchor. Er und Solisten sangen die schwierigen melismatischen Gesänge.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Melismatisch heißt nicht mehrstimmig. Auch ein langes Melisma ist eine einzige Melodie, ob ein Solist oder die ganze Schola sie singt: Der Choral bleibt einstimmig."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: syllabisch-melismatisch-begriffe
+        text: Ordne jedem Begriff seine Bedeutung zu. Eine Bedeutung bleibt übrig.
+        pairs:
+          - left: syllabisch
+            right: ein Ton auf jeder Silbe
+          - left: melismatisch
+            right: viele Töne auf einer Silbe
+          - left: Jubilus
+            right: langes Melisma am Ende des Alleluia
+          - left: Schola
+            right: ausgebildeter Sängerchor für schwierige Gesänge
+        distractors:
+          - zwei Stimmen singen gleichzeitig verschiedene Töne
+        explanation: Übrig bleibt die Mehrstimmigkeit. Der Choral ist einstimmig, ob syllabisch oder melismatisch.
+      - type: single-choice
+        id: syllabisch-melismatisch-kyrie
+        text: In welchem Stil ist dieser Ausschnitt aus einem Kyrie vertont?
+        material:
+          - type: figure
+            image: images/kyrie-melisma.svg
+            alt: Notenbild mit den Silben Ky-ri-e. Nach „ri“ steht ein kurzer Strich, nach „e“ ein langer Strich unter vielen Notenköpfen.
+            caption: Das Kyrie ist der Bittruf „Herr, erbarme dich“, einer der ersten Gesänge der Messe. Achte auf die Striche nach „ri“ und „e“.
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+        options:
+          - text: melismatisch
+            correct: true
+            info: Über „e“ stehen zehn Töne, über „ri“ drei. Mehrere Töne auf einer Silbe sind ein Melisma.
+          - text: syllabisch
+            correct: false
+            info: Syllabisch wäre ein Ton pro Silbe. Hier tragen „ri“ und „e“ jeweils mehrere Töne.
+          - text: mehrstimmig
+            correct: false
+            info: "Mehrstimmig hieße: zwei Töne gleichzeitig. Hier kommen die Töne nacheinander."
+        explanation: "Das Kyrie ist hier melismatisch: Die Silbe „e“ trägt ein langes Melisma."
+      - type: single-choice
+        id: syllabisch-melismatisch-psalm
+        text: Ein Kloster singt einen Psalm mit zwanzig Versen. Alle Mönche singen mit, jedes Wort soll zu verstehen sein. Welche Vertonung passt?
+        options:
+          - text: syllabisch, damit man jedes Wort hört und alle leicht mitsingen
+            correct: true
+            info: Bei einem Ton pro Silbe bleibt der Text deutlich, und die Melodie ist einfach genug für alle.
+          - text: melismatisch, damit die vielen Verse feierlicher klingen
+            correct: false
+            info: Lange Melismen auf zwanzig Verse machten den Text unverständlich, und nur Geübte könnten mitsingen.
+          - text: melismatisch, weil Psalmen immer der Schola gehörten
+            correct: false
+            info: Psalmen sangen oft alle. Der Schola gehörten die schwierigen Gesänge wie das Alleluia.
+          - text: mehrstimmig, damit alle Mönche eine eigene Stimme haben
+            correct: false
+            info: Der Gregorianische Choral ist einstimmig. Alle singen dieselbe Melodie.
+        explanation: Wo der Text zählt und alle mitsingen, passt die syllabische Vertonung.
+      - type: true-false
+        id: syllabisch-melismatisch-wer-singt
+        text: Die melismatischen Gesänge wie das Alleluia sangen meist alle Gläubigen mit.
+        answer: false
+        explanation: Melismatische Gesänge sind schwer zu singen. Sie waren Solisten oder der Schola vorbehalten, einem ausgebildeten Sängerchor.
+        links:
+          - title: Gregorianischer Choral (Wikipedia)
+            url: "https://de.wikipedia.org/wiki/Gregorianischer_Choral"
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: |
+          Hör zuerst das Dies irae: Wie viele Töne hörst du ungefähr auf jeder Silbe? Hör dann das Alleluia „Dies
+          sanctificatus“: An welcher Stelle bleiben die Sänger lange auf einer Silbe? Die Videos sind auf Englisch
+          beschriftet; es geht nur ums Zuhören.
+      - type: video
+        youtube: 0LUSgVbAnG0
+        title: Dies Irae (Day of Wrath) - Sequence for Mass of the Dead - Gregorian Chant with English Translation
+        channel: Neumes and Tunes
+      - type: video
+        youtube: -mC3WQrPkX4
+        title: "Alleluia: Dies sanctificatus (Gregorian Chant)"
+        channel: Euterpe
+      - type: text
+        text: "Als Nächstes: Welche Gesänge in jeder Messe gleich bleiben und welche wechseln."

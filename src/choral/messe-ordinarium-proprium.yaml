@@ -1,0 +1,122 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Ordinarium und Proprium
+description: "Die zehn Gesänge der Messe: welche immer gleich bleiben (Ordinarium) und welche mit dem Feiertag wechseln (Proprium)."
+scope: |
+  Die Seite ordnet die Gesänge der Messe. Die Messe hat zehn Gesänge. Fünf haben in jedem Gottesdienst denselben Text:
+  das Ordinarium (Kyrie, Gloria, Credo, Sanctus mit Benedictus, Agnus Dei). Fünf wechseln mit dem Sonn- oder Feiertag:
+  das Proprium (Introitus, Graduale, Alleluia oder Tractus, Offertorium, Communio). Die Reihenfolge ist: Introitus,
+  Kyrie, Gloria, Graduale, Alleluia oder Tractus, Credo, Offertorium, Sanctus und Benedictus, Agnus Dei, Communio.
+  Merkhilfe: ordinarius heißt „gewöhnlich, regelmäßig“, proprius „eigen“ (dem Tag eigen). Das Ordinarium beginnt mit
+  dem Kyrie, das Proprium mit dem Introitus, dem Einzugsgesang. Ein Beispiel: Der Introitus an Weihnachten beginnt mit
+  „Puer natus est nobis“, an Ostern mit „Resurrexi“; das Kyrie ist an beiden Tagen dasselbe Gebet.
+blocks:
+  - type: text
+    text: |
+      Du kennst jetzt die Stile des Chorals. Auf dieser Seite ordnest du seine Gesänge dem Gottesdienst zu: Welche
+      bleiben in jeder Messe gleich, welche wechseln?
+  - type: section
+    id: einstieg
+    title: Weihnachten und Ostern
+    blocks:
+      - type: table
+        caption: Der Anfang der Messe an zwei Festtagen
+        header: [Gesang, "Weihnachten / Ostern"]
+        rowHeaders: true
+        rows:
+          - [Introitus, "„Puer natus est nobis“ / „Resurrexi“"]
+          - [Kyrie, "„Kyrie eleison“ / „Kyrie eleison“"]
+      - type: single-choice
+        id: messe-ordinarium-proprium-einstieg
+        text: Welcher der beiden Gesänge hat an jedem Tag denselben Text?
+        options:
+          - text: das Kyrie
+            correct: true
+            info: An Weihnachten und an Ostern lautet es gleich. Das Kyrie ist ein festes Gebet jeder Messe.
+          - text: der Introitus
+            correct: false
+            info: Der Introitus beginnt an Weihnachten anders als an Ostern. Sein Text passt zum Fest.
+        explanation: "Es gibt also zwei Arten von Gesängen: Die einen sind immer gleich, die anderen wechseln mit dem Tag."
+  - type: section
+    id: erklaerung
+    title: Zwei Gruppen von Gesängen
+    blocks:
+      - type: definition
+        term: Ordinarium
+        explanation: Die fünf Gesänge der Messe, deren Text immer gleich bleibt (lateinisch ordinarius, regelmäßig). Sanctus und Benedictus zählen zusammen als ein Gesang.
+      - type: definition
+        term: Proprium
+        explanation: Die fünf Gesänge der Messe, deren Text mit dem Sonn- oder Feiertag wechselt (lateinisch proprius, eigen).
+      - type: table
+        caption: Die zehn Gesänge in der Reihenfolge der Messe
+        header: [Proprium, Ordinarium]
+        rows:
+          - [1. Introitus, "–"]
+          - ["–", 2. Kyrie]
+          - ["–", 3. Gloria]
+          - [4. Graduale, "–"]
+          - [5. Alleluia oder Tractus, "–"]
+          - ["–", 6. Credo]
+          - [7. Offertorium, "–"]
+          - ["–", 8. Sanctus und Benedictus]
+          - ["–", 9. Agnus Dei]
+          - [10. Communio, "–"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Die Messe beginnt mit dem Introitus, einem Gesang des Propriums. Das Ordinarium beginnt erst danach mit dem Kyrie.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: messe-ordinarium-proprium-ordinarium
+        text: Welche Gesänge gehören zum Ordinarium? Wähle alle.
+        options:
+          - text: Gloria
+            correct: true
+            info: Das Gloria ist ein Lobgesang mit festem Text.
+          - text: Agnus Dei
+            correct: true
+            info: Das Agnus Dei ist eine Bitte mit festem Text.
+          - text: Credo
+            correct: true
+            info: Das Credo ist das Glaubensbekenntnis, in jeder Messe gleich.
+          - text: Graduale
+            correct: false
+            info: Das Graduale wechselt mit dem Tag. Es gehört zum Proprium.
+          - text: Communio
+            correct: false
+            info: Die Communio, der Gesang zur Kommunion, wechselt mit dem Tag. Sie gehört zum Proprium.
+        explanation: "Zum Ordinarium gehören Kyrie, Gloria, Credo, Sanctus mit Benedictus und Agnus Dei."
+      - type: ordering
+        id: messe-ordinarium-proprium-folge
+        text: Bringe die fünf Gesänge des Ordinariums in die Reihenfolge der Messe.
+        items:
+          - Kyrie
+          - Gloria
+          - Credo
+          - Sanctus und Benedictus
+          - Agnus Dei
+        explanation: Kyrie, Gloria, Credo, Sanctus, Agnus Dei. Diese fünf Teile vertonen Komponisten bis heute, wenn sie eine Messe schreiben.
+      - type: generated
+        id: messe-ordinarium-proprium-drei
+        given:
+          a: { pick: 1, from: { data: messe } }
+          b: { pick: 1, from: { data: messe } }
+          c: { pick: 1, from: { data: messe } }
+        where: ["a.position < b.position", "b.position < c.position"]
+        task:
+          text: "Bringe die drei Gesänge in die Reihenfolge der Messe: {{c.name}}, {{a.name}}, {{b.name}}."
+        answer: { value: "[a.name, b.name, c.name]", compare: order }
+        mistakes:
+          - value: "[c.name, b.name, a.name]"
+            message: Du hast genau umgekehrt geordnet. Die Messe beginnt mit dem Introitus und endet mit der Communio.
+        hint: Denk an die Tabelle. Introitus, Kyrie und Gloria stehen am Anfang, Agnus Dei und Communio am Ende.
+      - type: true-false
+        id: messe-ordinarium-proprium-alleluia
+        text: Das Alleluia gehört zum Ordinarium, weil es in fast jeder Messe vorkommt.
+        answer: false
+        explanation: "Das Alleluia hat an jedem Tag einen eigenen Vers und wechselt deshalb: Es gehört zum Proprium. In der Fastenzeit tritt der Tractus an seine Stelle."
+  - type: text
+    text: "Als Nächstes: Wie ein Psalm gesungen wird, Vers für Vers mit derselben Formel."

@@ -1,0 +1,97 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurze Wiederholung: Ganzton und Halbton, die Dur-Tonleiter und die Vorzeichen der Dur-Tonarten."
+recap: [musik/tonleiter-ganzton-halbton, musik/dur-tonleiter-bauen, musik/tonart-vorzeichen, musik/intervall-benennen]
+scope: |
+  Die Seite wiederholt drei Grundlagen, die die Kirchentonarten brauchen. Ganzton und Halbton: Zwischen zwei
+  benachbarten Tasten der Klaviatur liegt ein Halbton; zwischen den weißen Tasten e und f sowie h und c liegt keine
+  schwarze Taste, dort ist der Schritt ein Halbton, sonst ein Ganzton. Die Dur-Tonleiter hat die Schrittfolge
+  Ganzton, Ganzton, Halbton, Ganzton, Ganzton, Ganzton, Halbton; die Halbtöne liegen zwischen der 3. und 4. und der
+  7. und 8. Stufe. Tonart und Vorzeichen: Jede Dur-Tonart hat feste Vorzeichen, mit Kreuzen G (1), D (2), A (3),
+  E (4), H (5), Fis (6), mit b F (1), B (2), Es (3), As (4), Des (5), Ges (6). Merkregeln: Bei Kreuzen liegt der
+  Grundton einen Halbton über dem letzten Kreuz; bei b-Vorzeichen ist das vorletzte b der Grundton (F-Dur mit einem b
+  muss man sich merken).
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Prüfe dich kurz, bevor es losgeht. Du brauchst es vor allem für die Notation, die Kirchentonarten und die Mehrstimmigkeit:
+
+      - **Ganzton und Halbton:** Ich kann Ganztonschritte und Halbtonschritte unterscheiden.
+      - **Dur-Tonleiter:** Ich kann die Dur-Tonleiter aus Ganzton- und Halbtonschritten aufbauen.
+      - **Tonart und Vorzeichen:** Ich kann an den Vorzeichen erkennen, in welcher Dur-Tonart ein Stück steht.
+      - **Intervalle benennen:** Ich kann Intervalle durch Abzählen der Stufen benennen, beide Töne mitgezählt: Sekunde (2), Terz (3), Quarte (4), Quinte (5), Oktave (8).
+
+      Wenn du bei etwas unsicher bist: Die App
+      [Tonhöhe und Harmonik](https://lernapps.net/apps/start/musik-tonhoehe-harmonik/) übt Notennamen, Intervalle
+      und Dreiklänge ausführlich.
+  - type: section
+    id: erklaerung
+    title: Kurz wiederholt
+    blocks:
+      - type: figure
+        image: images/klaviatur-c-dur.svg
+        alt: "Klaviatur von c bis c mit den Schritten der C-Dur-Tonleiter: 1, 1, ½, 1, 1, 1, ½. Die Halbtöne liegen zwischen e und f und zwischen h und c."
+        caption: Die C-Dur-Tonleiter auf den weißen Tasten. Wo keine schwarze Taste dazwischen liegt, ist der Schritt ein Halbton (½).
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          Jede Dur-Tonleiter hat dieselbe Schrittfolge: **1 – 1 – ½ – 1 – 1 – 1 – ½**. Die Halbtöne liegen zwischen
+          der 3. und 4. und zwischen der 7. und 8. Stufe. Beginnt eine Tonleiter auf einem anderen Ton, braucht sie
+          Vorzeichen, damit die Halbtöne an dieser Stelle bleiben.
+      - type: table
+        caption: Die Dur-Tonarten bis sechs Vorzeichen
+        header: [Vorzeichen, Dur-Tonart]
+        rowHeaders: true
+        rows:
+          - ["1 ♯ (fis)", G-Dur]
+          - ["2 ♯ (fis, cis)", D-Dur]
+          - ["3 ♯ (+ gis)", A-Dur]
+          - ["4 ♯ (+ dis)", E-Dur]
+          - ["5 ♯ (+ ais)", H-Dur]
+          - ["6 ♯ (+ eis)", Fis-Dur]
+          - ["1 ♭ (b)", F-Dur]
+          - ["2 ♭ (b, es)", B-Dur]
+          - ["3 ♭ (+ as)", Es-Dur]
+          - ["4 ♭ (+ des)", As-Dur]
+          - ["5 ♭ (+ ges)", Des-Dur]
+          - ["6 ♭ (+ ces)", Ges-Dur]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Bei Kreuzen liegt der Grundton einen Halbton über dem letzten Kreuz (letztes Kreuz dis → E-Dur). Bei b ist
+              das vorletzte b der Grundton (b, es, as → Es-Dur). Nur F-Dur mit einem b musst du dir merken.
+  - type: section
+    id: uebung
+    title: Kurz geprüft
+    blocks:
+      - type: single-choice
+        id: das-brauchst-du-halbton
+        text: Zwischen welchen weißen Tasten liegt ein Halbton?
+        options:
+          - text: zwischen e und f
+            correct: true
+            info: Zwischen e und f liegt keine schwarze Taste. Die Tasten sind direkte Nachbarn, also ein Halbton.
+          - text: zwischen f und g
+            correct: false
+            info: Zwischen f und g liegt die schwarze Taste fis. Von f nach g sind es zwei Halbtöne, also ein Ganzton.
+          - text: zwischen c und d
+            correct: false
+            info: Zwischen c und d liegt die schwarze Taste cis. Das ist ein Ganzton.
+        explanation: Halbtöne zwischen weißen Tasten gibt es nur bei e–f und h–c.
+      - type: single-choice
+        id: das-brauchst-du-vorzeichen
+        text: Ein Stück hat drei b als Vorzeichen (b, es, as). In welcher Dur-Tonart steht es?
+        options:
+          - text: Es-Dur
+            correct: true
+            info: Das vorletzte b ist es. Es-Dur hat genau die Vorzeichen b, es und as.
+          - text: As-Dur
+            correct: false
+            info: As ist das letzte b. As-Dur hätte vier b, also zusätzlich des.
+          - text: B-Dur
+            correct: false
+            info: B-Dur hat nur zwei b, nämlich b und es.
+        explanation: "Merkregel für b-Tonarten: Das vorletzte b nennt die Tonart."

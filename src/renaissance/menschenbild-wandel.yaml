@@ -1,0 +1,134 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Wandel des Menschenbilds
+description: "Theozentrismus und Anthropozentrismus: Aussagen dem Mittelalter oder der Renaissance zuordnen und den Unterschied erklären."
+scope: |
+  Die Seite erklärt den Wandel des Menschenbilds am Übergang vom Mittelalter zur Renaissance. Theozentrismus (griechisch
+  theos, Gott): Gott steht im Zentrum der Welt, das Leben der Menschen richtet sich auf die Religion und auf das Jenseits;
+  der Mensch hat seinen festen Platz in einer von Gott gegebenen Ordnung und ist von Gottes Gnade abhängig, wie es der
+  Kirchenvater Augustinus (354–430) lehrte. Anthropozentrismus (griechisch anthropos, Mensch): Der Mensch steht im
+  Zentrum, das Denken richtet sich stärker auf das Diesseits, und das irdische menschliche Handeln rückt auch in der
+  Religion in den Blick. Giovanni Pico della Mirandola beschreibt in seiner Rede über die Würde des Menschen (verfasst 1486),
+  Gott habe dem Menschen keinen festen Platz gegeben: Der Mensch könne mit freiem Willen selbst bestimmen, was aus ihm
+  wird. Die Renaissance ist nicht gottlos: Der Glaube bleibt wichtig, aber der Mensch und seine Fähigkeiten werden
+  wichtiger. Die Aussagen in der App sind eigene Umschreibungen, keine Zitate. Typischer Fehler: Renaissance mit
+  Abkehr von der Religion gleichsetzen.
+blocks:
+  - type: text
+    text: |
+      Du kennst den Wandel des Weltbilds. Ähnlich wandelte sich das Bild vom Menschen. Auf dieser Seite lernst du
+      Aussagen dem Mittelalter oder der Renaissance zuzuordnen und den Unterschied zu erklären.
+  - type: section
+    id: einstieg
+    title: Wer steht im Mittelpunkt?
+    blocks:
+      - type: text
+        text: |
+          **Aussage 1** (umschrieben nach Augustinus, um 400): Der Mensch kann aus eigener Kraft nichts Gutes erreichen.
+          Ob er gerettet wird, liegt allein in Gottes Gnade.
+
+          **Aussage 2** (umschrieben nach Pico della Mirandola, 1486): Gott hat dem Menschen keinen festen Platz gegeben.
+          Der Mensch kann selbst bestimmen, was aus ihm wird.
+      - type: single-choice
+        id: menschenbild-wandel-einstieg
+        text: In welcher Aussage steht der Mensch mit seinem freien Willen im Mittelpunkt?
+        options:
+          - text: in Aussage 2
+            correct: true
+            info: Pico sagt, der Mensch formt sich selbst. Er ist frei und nicht festgelegt.
+          - text: in Aussage 1
+            correct: false
+            info: Bei Augustinus hängt alles von Gott ab. Der Mensch kann aus eigener Kraft nichts bewirken.
+        explanation: "Aussage 1 stellt Gott ins Zentrum, Aussage 2 den Menschen. Genau das ist der Wandel vom Mittelalter zur Renaissance."
+  - type: section
+    id: erklaerung
+    title: Gott oder Mensch im Zentrum
+    blocks:
+      - type: table
+        caption: Zwei Menschenbilder
+        header: [Theo­zentrismus, Anthropo­zentrismus]
+        rows:
+          - ["griechisch theos, Gott", "griechisch anthropos, Mensch"]
+          - [Gott im Zentrum der Welt, Der Mensch im Zentrum der Welt]
+          - [Leben auf Religion und Jenseits ausgerichtet, Stärkere Ausrichtung auf das Diesseits]
+          - [Fester Platz in Gottes Ordnung, "Freier Wille: Der Mensch gestaltet sich selbst"]
+          - [Mittelalter, Renaissance]
+      - type: text
+        text: Augustinus lebte zwar schon um 400, also vor dem Mittelalter, aber seine Lehre prägte das Denken des ganzen Mittelalters.
+      - type: definition
+        term: Theozentrismus
+        explanation: Weltbild mit Gott im Zentrum (griechisch theos, Gott), typisch für das Mittelalter.
+      - type: definition
+        term: Anthropozentrismus
+        explanation: Weltbild mit dem Menschen im Zentrum (griechisch anthropos, Mensch), typisch für die Renaissance.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Die Renaissance ist nicht gottlos. Der Glaube bleibt wichtig, aber das irdische Handeln des Menschen rückt in den Blick, auch in der Religion.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: menschenbild-wandel-zuordnen
+        text: Welche Aussagen passen zum Anthropozentrismus der Renaissance? Wähle alle.
+        options:
+          - text: Der Mensch ist ein Wunderwerk, das sich selbst gestalten kann.
+            correct: true
+            info: Der Mensch und seine Fähigkeiten stehen im Mittelpunkt, wie bei Pico della Mirandola.
+          - text: Was der Mensch hier und jetzt tut, zählt.
+            correct: true
+            info: Die Ausrichtung auf das Diesseits ist typisch für die Renaissance.
+          - text: Das Leben auf der Erde ist nur Vorbereitung auf das Jenseits.
+            correct: false
+            info: Diese Ausrichtung auf das Jenseits ist typisch für das theozentrische Denken des Mittelalters.
+          - text: Jeder hat den Platz, den Gott ihm zugewiesen hat.
+            correct: false
+            info: Die feste, gottgegebene Ordnung gehört zum Theozentrismus, etwa die Ordnung der drei Stände.
+        explanation: Diesseits und freie Selbstgestaltung gehören zum Anthropozentrismus, Jenseits und feste Ordnung zum Theozentrismus.
+      - type: matching
+        id: menschenbild-wandel-gottlos
+        text: Ordne jedem Begriff seine Bedeutung zu.
+        pairs:
+          - left: theos
+            right: griechisch für Gott
+          - left: anthropos
+            right: griechisch für Mensch
+          - left: Diesseits
+            right: das Leben auf der Erde
+          - left: Jenseits
+            right: das Leben nach dem Tod
+        explanation: "Aus den Wörtern erschließt du die Begriffe: Theozentrismus stellt Gott in die Mitte, Anthropozentrismus den Menschen."
+      - type: single-choice
+        id: menschenbild-wandel-musik
+        text: Welche Musik passt am besten zum theozentrischen Denken des Mittelalters?
+        options:
+          - text: der Gregorianische Choral im Gottesdienst
+            correct: true
+            info: Er dient dem Lob Gottes, ist an die Liturgie gebunden, und die Komponisten blieben namenlos.
+          - text: ein Lied, in dem ein Dichter von sich selbst erzählt
+            correct: false
+            info: Ein Lied über das eigene Ich passt eher zum neuen, auf den Menschen gerichteten Denken.
+          - text: ein Trinklied der Vaganten
+            correct: false
+            info: Vagantenlieder feiern das irdische Leben. Sie widersprachen gerade der kirchlichen Lehre.
+        explanation: Musik zum Lob Gottes, deren Komponisten hinter dem Werk verschwinden, ist typisch theozentrisch.
+      - type: open-task
+        id: menschenbild-wandel-erklaeren
+        task: Erkläre in zwei bis vier Sätzen den Unterschied zwischen Theozentrismus und Anthropozentrismus. Nenne für jedes Menschenbild ein Merkmal.
+        points:
+          - text: Im Theozentrismus steht Gott im Zentrum, im Anthropozentrismus der Mensch.
+            source: /renaissance/menschenbild-wandel/#erklaerung
+          - text: "Ein Merkmal des Theozentrismus, z. B. Ausrichtung auf das Jenseits oder fester Platz in Gottes Ordnung."
+            source: /renaissance/menschenbild-wandel/#erklaerung
+          - text: "Ein Merkmal des Anthropozentrismus, z. B. Ausrichtung auf das Diesseits oder freier Wille."
+            source: /renaissance/menschenbild-wandel/#erklaerung
+          - text: Ganze Sätze mit Fachbegriffen.
+            kind: form
+        solution: |
+          Im Theozentrismus des Mittelalters steht Gott im Zentrum der Welt. Das Leben der Menschen ist auf die
+          Religion und das Jenseits ausgerichtet, und jeder hat seinen festen Platz in Gottes Ordnung. Im
+          Anthropozentrismus der Renaissance steht der Mensch im Zentrum. Er richtet sich stärker auf das Diesseits
+          und kann mit seinem freien Willen selbst gestalten, was aus ihm wird.
+  - type: text
+    text: "Als Nächstes: wie du über Musik schreibst, von der Fachsprache bis zur Einleitung eines Analysetextes."

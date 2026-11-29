@@ -1,0 +1,119 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Spielleute
+description: "Leben, Aufgaben und gesellschaftliche Stellung der Spielleute: fahrende Unterhalter außerhalb der Ständeordnung."
+scope: |
+  Die Seite beschreibt die Spielleute des Mittelalters. In lateinischen Texten heißen sie ioculatores, Spaßmacher. Sie
+  waren fahrende Leute: Sie zogen von Ort zu Ort und waren nirgends sesshaft. Sie waren vielseitige Unterhalter:
+  Musiker auf vielen Instrumenten, Sänger, Tänzer, Gaukler und Erzähler; sie spielten auf Festen, Märkten, in Gasthäusern
+  und an Höfen, begleiteten Pilger, überbrachten Nachrichten und Liebesbotschaften und trugen so zum Austausch von
+  Liedern und Geschichten in Europa bei. Die mittelalterliche Gesellschaft war in Stände geordnet: die einen beten
+  (Geistliche), die anderen kämpfen (Adel), die dritten arbeiten (Bauern und Handwerker). Die Spielleute gehörten zu
+  keinem Stand und zu keiner Zunft und standen am Rand der Gesellschaft. Sie galten als unehrlich und rechtlos; die
+  Kirche warnte vor ihnen und verweigerte ihnen zum Teil die Kommunion. Kleiderordnungen schrieben ihnen auffällige
+  Kleidung vor, damit man sie sofort erkannte; sie nutzten das zugleich als Werbung. Vaganten waren eine besondere
+  Gruppe: fahrende Studenten und Kleriker (mehr auf der nächsten Seite). Minnesänger waren dagegen meist adlig.
+blocks:
+  - type: text
+    text: |
+      Du kennst die Instrumente des Mittelalters. Auf dieser Seite lernst du die Menschen kennen, die sie von Ort zu
+      Ort trugen: die Spielleute. Du kannst danach beschreiben, wie sie lebten und warum sie am Rand der Gesellschaft
+      standen.
+  - type: section
+    id: einstieg
+    title: Ein Platz für jeden
+    blocks:
+      - type: text
+        text: |
+          Ein Bischof teilte um 1020 die Gesellschaft so ein (in eigenen Worten wiedergegeben): Im Haus Gottes beten
+          die einen, die anderen kämpfen, die dritten arbeiten. Jeder Mensch hatte seinen festen Platz in einem dieser
+          drei Stände.
+      - type: single-choice
+        id: spielleute-einstieg
+        text: Ein Spielmann zieht von Burg zu Burg, singt, jongliert und erzählt Geschichten. Zu welchem Stand gehört er?
+        options:
+          - text: zu keinem der drei Stände
+            correct: true
+            info: Er betet nicht wie ein Geistlicher, kämpft nicht wie ein Ritter und arbeitet nicht wie ein Bauer. Er ist auch nirgends sesshaft.
+          - text: zum Adel, weil er an Höfen auftritt
+            correct: false
+            info: Auftreten an einem Hof macht noch keinen Adligen. Spielleute waren Gäste, die für ihre Kunst bezahlt wurden.
+          - text: zu den Arbeitenden, weil er mit seiner Kunst Geld verdient
+            correct: false
+            info: Zum dritten Stand gehörten sesshafte Bauern und Handwerker mit Zunft. Spielleute hatten weder Ort noch Zunft.
+        explanation: Spielleute passten in keinen Stand. Genau das machte sie verdächtig.
+  - type: section
+    id: erklaerung
+    title: Leben am Rand
+    blocks:
+      - type: table
+        caption: Die Spielleute im Überblick
+        header: [Frage, Antwort]
+        rowHeaders: true
+        rows:
+          - [Wer?, "Fahrende Unterhalter, lateinisch ioculatores (Spaßmacher)"]
+          - [Was?, "Musik auf vielen Instrumenten, Gesang, Tanz, Gaukelei, Erzählen"]
+          - [Wo?, "Feste, Märkte, Gasthäuser, Höfe, Pilgerzüge"]
+          - [Ansehen?, "Bewundert, aber als unehrlich und rechtlos verachtet"]
+      - type: text
+        text: |
+          Kleiderordnungen schrieben den Spielleuten bunte, auffällige Kleidung vor, damit man sie sofort erkannte. Sie
+          machten daraus Werbung: Schellen an der Kleidung kündigten sie schon von Weitem an. Die Kirche warnte vor ihnen: Wer zu keinem Stand gehörte und umherzog, galt als Verführer zu einem unsittlichen Leben. Trotzdem waren sie wichtig: Sie brachten Lieder, Geschichten und Neuigkeiten durch ganz Europa.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Spielleute waren keine angesehenen Hofmusiker. Sie wurden für ihre Kunst bezahlt, gehörten aber zu keinem Stand.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: spielleute-aufgaben
+        text: Wo traten Spielleute auf, und was taten sie dort? Ordne zu.
+        pairs:
+          - left: auf dem Markt
+            right: Kunststücke vor Publikum
+          - left: am Hof
+            right: Musik beim Festmahl
+          - left: bei einem Pilgerzug
+            right: Begleitung der Pilger
+          - left: im Gasthaus
+            right: Unterhaltung der Gäste
+        explanation: Spielleute waren vielseitige Unterhalter und traten überall auf, wo es Publikum gab.
+      - type: true-false
+        id: spielleute-kleidung
+        text: Spielleute mussten bunte, auffällige Kleidung tragen, damit man sie erkannte.
+        answer: true
+        explanation: Kleiderordnungen schrieben es vor. Die Spielleute nutzten die auffällige Kleidung zugleich als Werbung für ihre Auftritte.
+        links:
+          - title: Spielmann (Wikipedia)
+            url: "https://de.wikipedia.org/wiki/Spielmann"
+      - type: single-choice
+        id: spielleute-kirche
+        text: Warum warnte die Kirche vor den Spielleuten?
+        options:
+          - text: Sie lebten ohne festen Platz in der Ordnung und galten als Verführer.
+            correct: true
+            info: Wer zu keinem Stand gehörte und umherzog, passte nicht in die gottgewollte Ordnung. Ihr Leben galt als unsittlich.
+          - text: Sie sangen nur auf Latein.
+            correct: false
+            info: Spielleute sangen meist in der Volkssprache. Latein war die Sprache der Kirche und der Gebildeten.
+          - text: Sie spielten keine Instrumente.
+            correct: false
+            info: Gerade das Spiel auf vielen Instrumenten war ihr Kennzeichen.
+        explanation: Die Spielleute störten die feste Ordnung der Stände. Die Kirche warnte vor ihnen und verweigerte ihnen zum Teil die Kommunion.
+      - type: matching
+        id: spielleute-stand
+        text: Wer gehörte wohin? Ordne zu.
+        pairs:
+          - left: Mönch
+            right: die beten
+          - left: Ritter
+            right: die kämpfen
+          - left: Bauer
+            right: die arbeiten
+          - left: Spielmann
+            right: kein Stand
+        explanation: Die drei Stände ordneten die Gesellschaft. Der Spielmann fiel heraus.
+  - type: text
+    text: "Als Nächstes: die Vaganten und die berühmteste Liedersammlung des Mittelalters, die Carmina Burana."

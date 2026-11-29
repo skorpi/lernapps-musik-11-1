@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Psalmodie
+description: "Wie ein Psalm gesungen wird: die Teile der Psalmformel von Initium bis Finalis am Notenbild erkennen."
+scope: |
+  Die Seite erklärt die Psalmodie, die feste Form, in der Psalmen syllabisch gesungen werden. Eine Psalmodie ist eine
+  melodische Formel, die sich bei jedem Vers wiederholt. Ihre Teile in dieser Reihenfolge: Initium (die Stimme steigt
+  zum Rezitationston an), Rezitationston (auf einem gleichbleibenden Ton werden viele Silben gesungen), Mediatio
+  (Mittelkadenz, eine kleine Wendung am Ende der ersten Vershälfte, danach eine Pause), wieder der Rezitationston,
+  Terminatio (Schlusskadenz, die Wendung am Ende des Verses) und Finalis (der Schlusston). Im Beispiel der App, einem
+  vereinfachten Psalmton auf „Beatus vir qui timet Dominum, in mandatis eius volet nimis“ (Psalm 112), steigt das
+  Initium g'–a'–c'', der Rezitationston ist c'', die Mediatio liegt auf „Dominum“, die Terminatio auf „volet ni-“, die
+  Finalis g' auf „-mis“. Weil die Formel bei jedem Vers gleich bleibt, kann man beliebig viele Verse singen; nur wie
+  lange man auf dem Rezitationston bleibt, hängt von der Länge des Verses ab.
+blocks:
+  - type: text
+    text: |
+      Psalmen werden syllabisch gesungen, das weißt du schon. Auf dieser Seite lernst du die feste Melodieformel
+      kennen, mit der man jeden Psalmvers singen kann, und benennst ihre Teile am Notenbild.
+  - type: section
+    id: einstieg
+    title: Wo bleibt der Ton gleich?
+    blocks:
+      - type: figure
+        image: images/psalmton-beatus-vir.svg
+        alt: "Notenbild eines Psalmverses in zwei Zeilen: Be-a-tus vir qui ti-met Do-mi-num, in man-da-tis e-jus vo-let ni-mis. Nach „Dominum“ steht ein kurzer senkrechter Strich."
+        caption: Ein Psalmvers aus Psalm 112, auf einen vereinfachten Psalmton gesungen. Der kurze Strich markiert die Mitte des Verses.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: number
+        id: psalmodie-zaehlen
+        text: In der ersten Zeile bleibt die Melodie eine Weile auf demselben Ton. Auf wie vielen Silben hintereinander singst du dort genau denselben Ton, von „tus“ an gezählt?
+        answer: 5
+        tolerance: 0
+        mistakes:
+          - answer: 4
+            message: Zähl „tus“ selbst mit. Von „tus“ bis „met“ steht jeder Ton auf derselben Linie.
+          - answer: 7
+            message: „Do-“ liegt höher. Zähl nur bis zur letzten Silbe vor dem höheren Ton.
+        hint: Fahr mit dem Finger auf der Linie entlang, auf der „tus“ steht, bis der nächste Ton höher oder tiefer liegt.
+        explanation: "„tus vir qui ti-met“: fünf Silben auf einem Ton. Diesen Ton nennt man Rezitationston."
+  - type: section
+    id: erklaerung
+    title: Die Teile der Psalmformel
+    blocks:
+      - type: labelled-figure
+        image: images/psalmton-beatus-vir.svg
+        alt: "Derselbe Psalmvers mit fünf Markern: 1 über „a-“ am Anfang, 2 über „qui“, 3 über „mi-“ in „Dominum“, 4 über „let“ in „volet“ und 5 über „mis.“ am Ende."
+        caption: Die fünf Teile der Psalmformel am Beispiel.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+        labels:
+          - { x: 18.7, y: 6.8, text: "Initium: Die Stimme steigt zum Rezitationston an." }
+          - { x: 44.4, y: 6.8, text: "Rezitationston: viele Silben auf einem Ton." }
+          - { x: 78.6, y: 6.8, text: "Mediatio: Mittelkadenz am Ende der ersten Vershälfte." }
+          - { x: 70, y: 49, text: "Terminatio: Schlusskadenz am Ende des Verses." }
+          - { x: 87.2, y: 49, text: "Finalis: der Schlusston." }
+      - type: text
+        text: |
+          Eine **Kadenz** ist eine schließende Wendung der Melodie: Die Mediatio schließt die erste Vershälfte, die Terminatio den ganzen Vers. Die ganze Formel heißt **Psalmodie**. Sie wiederholt sich bei jedem Vers. Ein langer Vers bleibt einfach länger auf
+          dem Rezitationston, ein kurzer kürzer. So lassen sich alle Verse eines Psalms mit derselben Melodie singen.
+      - type: definition
+        term: Psalmodie
+        explanation: Feste Melodieformel für das syllabische Singen von Psalmen, bei jedem Vers wiederholt.
+      - type: definition
+        term: Finalis
+        explanation: Der Schlusston einer Melodie. Bei den Kirchentonarten gibt er den „Vornamen“.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Die Mediatio liegt in der Mitte des Verses, die Terminatio am Ende. Der allerletzte Ton ist die Finalis.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: psalmodie-reihenfolge
+        text: Bringe die Teile der Psalmformel in die Reihenfolge, in der sie in einem Vers erklingen. Der Rezitationston erklingt zweimal; hier steht er nur an seinem ersten Platz.
+        items:
+          - Initium
+          - Rezitationston
+          - Mediatio
+          - Terminatio
+          - Finalis
+        explanation: Anstieg, gleichbleibender Ton, Mittelkadenz, nach der Pause wieder der Rezitationston, dann Schlusskadenz und Schlusston.
+      - type: matching
+        id: psalmodie-begriffe
+        text: Ordne jedem Teil der Psalmformel seine Aufgabe zu.
+        pairs:
+          - left: Initium
+            right: führt die Stimme hinauf zum Rezitationston
+          - left: Rezitationston
+            right: trägt die meisten Silben des Verses
+          - left: Mediatio
+            right: schließt die erste Vershälfte ab
+          - left: Terminatio
+            right: führt am Versende zum Schlusston
+        explanation: Jeder Teil hat seinen festen Platz. Mit dieser Formel kann man jeden Vers singen, egal wie lang.
+      - type: single-choice
+        id: psalmodie-langer-vers
+        text: Der nächste Vers des Psalms ist doppelt so lang. Was ändert sich beim Singen?
+        options:
+          - text: Man bleibt länger auf dem Rezitationston.
+            correct: true
+            info: Die zusätzlichen Silben kommen auf den gleichbleibenden Ton. Initium, Mediatio und Terminatio bleiben gleich.
+          - text: Man braucht eine neue Melodie für den Vers.
+            correct: false
+            info: Gerade das macht die Psalmodie unnötig. Dieselbe Formel passt auf jeden Vers.
+          - text: Man singt die zusätzlichen Silben melismatisch.
+            correct: false
+            info: Psalmen sind syllabisch vertont. Auch zusätzliche Silben bekommen je einen Ton.
+        explanation: Die Formel ist beweglich, weil der Rezitationston beliebig viele Silben tragen kann.
+      - type: true-false
+        id: psalmodie-finalis
+        text: Die Finalis ist der höchste Ton der Psalmformel.
+        answer: false
+        explanation: "Die Finalis ist der Schlusston, der letzte Ton des Verses. Im Beispiel ist es das g' auf „mis“, sogar der tiefste Ton."
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: "Das Video stellt die Psalmtöne vor (auf Englisch). Achte darauf, wie lange die Stimme jeweils auf dem Rezitationston bleibt und wie Mediatio und Terminatio den Vers gliedern."
+      - type: video
+        youtube: ohvLdK_lPFI
+        title: "Gregorian Psalm Tones"
+        channel: "Fr. Christopher Gray"
+  - type: text
+    text: "Als Nächstes: Wie man solche Melodien im Mittelalter aufgeschrieben hat."

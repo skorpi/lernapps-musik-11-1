@@ -1,0 +1,147 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Einleitung schreiben
+description: "Die nötigen Angaben einer Einleitung auswählen, eine gelungene von einer schwachen unterscheiden und selbst eine schreiben."
+scope: |
+  Die Seite übt den Einleitungsteil eines Analysetextes. Eine gute Einleitung nennt: Komponist, Titel, Entstehungszeit
+  und historische Einordnung, Gattung und Besetzung, Tonart; bei Stücken mit Text zusätzlich Textvorlage (Autor oder
+  Sammlung), Sprache, Einordnung und eine kurze Zusammenfassung des Inhalts; am Ende die Frage, die im Folgenden
+  untersucht wird. Nicht in die Einleitung gehören Taktangaben, Einzelbeobachtungen und persönliche Wertungen.
+  Beispiel der Seite: „Ecce gratum“ aus Carl Orffs Carmina Burana für Chor und großes Orchester (komponiert 1935/36,
+  uraufgeführt 1937), in F-Dur; die Textvorlage stammt aus der mittelalterlichen Liedersammlung Carmina Burana (12./13.
+  Jahrhundert), ist lateinisch, besingt den Frühling und die Liebe und gehört zu den Liebes-, Tanz- und
+  Frühlingsliedern; die lateinische Sprache und der weltliche, der kirchlichen Lehre widersprechende Inhalt sprechen für
+  Vaganten als Verfasser. Die eigene Einleitung der offenen Aufgabe vergleichen die Lernenden mit einer Musterlösung.
+blocks:
+  - type: text
+    text: |
+      Du kennst den Aufbau eines Analysetextes. Auf dieser Seite konzentrierst du dich auf den Anfang: Du wählst die
+      Angaben für eine Einleitung aus, vergleichst zwei Einleitungen und schreibst zum Schluss selbst eine.
+  - type: section
+    id: einstieg
+    title: Was fehlt?
+    blocks:
+      - type: text
+        text: |
+          Eine Einleitung lautet: „Carl Orff schrieb ‚Ecce gratum‘ für Chor und großes Orchester, es gehört zu seinen
+          Carmina Burana. Gesungen wird ein lateinischer Text über Frühling und Liebe.“
+      - type: multiple-choice
+        id: einleitung-schreiben-fehlt
+        text: Welche Angaben fehlen dieser Einleitung noch? Wähle alle.
+        options:
+          - text: Entstehungszeit
+            correct: true
+            info: Wann das Stück entstand (1935/36, uraufgeführt 1937), ordnet es historisch ein.
+          - text: Tonart
+            correct: true
+            info: Die Tonart (hier F-Dur) gehört zu den Grunddaten des Stücks.
+          - text: Herkunft der Textvorlage
+            correct: true
+            info: Der Text stammt aus der mittelalterlichen Sammlung Carmina Burana. Das gehört bei Stücken mit Text dazu.
+          - text: Taktangaben zu einzelnen Stellen
+            correct: false
+            info: Taktangaben belegen Beobachtungen. Sie gehören in den Hauptteil.
+        explanation: Entstehung, Tonart und Textvorlage fehlen noch. Komponist, Titel, Besetzung und Inhalt sind schon da.
+  - type: section
+    id: erklaerung
+    title: Die Bausteine einer Einleitung
+    blocks:
+      - type: table
+        caption: Was in die Einleitung gehört
+        header: [Baustein, Beispiel „Ecce gratum“]
+        rowHeaders: true
+        rows:
+          - [Komponist und Titel, "Carl Orff, „Ecce gratum“ aus Carmina Burana"]
+          - [Entstehung, "komponiert 1935/36, uraufgeführt 1937"]
+          - [Gattung und Besetzung, "Satz einer Kantate für Chor und großes Orchester"]
+          - [Tonart, F-Dur]
+          - [Textvorlage und Sprache, "mittelalterliche Sammlung Carmina Burana, Latein"]
+          - [Inhalt, "Der Frühling kommt, Liebe und Lebensfreude werden gefeiert."]
+          - [Frage der Analyse, "Greift Orff die mittelalterliche Aufführungspraxis auf?"]
+      - type: definition
+        term: Gattung
+        explanation: Die Art eines Musikstücks, etwa Lied, Messe, Sinfonie oder Kantate (ein Werk aus mehreren Sätzen für Gesang und Instrumente).
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Keine Taktangaben, keine Einzelbeobachtungen, keine Wertung wie „schön“. Die Einleitung stellt vor und leitet zur Frage über.
+  - type: section
+    id: beispiel
+    title: Zwei Einleitungen im Vergleich
+    blocks:
+      - type: example
+        title: "Einleitung A"
+        blocks:
+          - type: text
+            text: |
+              „Ecce gratum“ ist ein Satz aus Carl Orffs Carmina Burana für Chor und großes Orchester, komponiert 1935/36
+              und 1937 uraufgeführt. Er steht in F-Dur. Der lateinische Text stammt aus der gleichnamigen Sammlung
+              mittelalterlicher Lieder des 12. und 13. Jahrhunderts und besingt das Erwachen des Frühlings. Damit gehört
+              er zu den Liebes-, Tanz- und Frühlingsliedern. Sprache und Inhalt sprechen für Vaganten als Verfasser. Im
+              Folgenden wird untersucht, ob Orff auch musikalisch an die mittelalterliche Aufführungspraxis anknüpft.
+      - type: example
+        title: "Einleitung B"
+        blocks:
+          - type: text
+            text: |
+              Ich finde „Ecce gratum“ sehr schön und fröhlich. In Takt 3 beginnt der Chor im forte, und in Takt 10 wird
+              es noch lauter. Das Stück ist von Orff.
+      - type: single-choice
+        id: einleitung-schreiben-vergleich
+        text: Was ist das Hauptproblem von Einleitung B?
+        options:
+          - text: Sie bringt Wertung und Einzelbeobachtungen statt der Grunddaten.
+            correct: true
+            info: „Sehr schön“ ist eine Wertung, Takt 3 und Takt 10 sind Beobachtungen für den Hauptteil. Entstehung, Tonart und Textvorlage fehlen.
+          - text: Sie ist zu kurz, sonst ist sie gut.
+            correct: false
+            info: Länge ist nicht das Problem. Auch länger wäre sie falsch aufgebaut.
+          - text: Sie nennt den Komponisten nicht.
+            correct: false
+            info: Orff wird genannt, allerdings erst am Ende.
+        explanation: Einleitung A stellt das Stück sachlich vor und endet mit der Frage der Analyse. So soll es sein.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: ordering
+        id: einleitung-schreiben-ordnen
+        text: Bringe die Bausteine einer Einleitung in eine sinnvolle Reihenfolge.
+        items:
+          - Komponist, Titel und Besetzung
+          - Entstehung und Tonart
+          - Textvorlage, Sprache und Inhalt
+          - Frage, die untersucht wird
+        explanation: Erst das Stück, dann seine Einordnung und der Text, zuletzt die Überleitung zum Hauptteil.
+      - type: true-false
+        id: einleitung-schreiben-vaganten
+        text: "Bei „Ecce gratum“ sprechen lateinische Sprache und weltlicher Inhalt für Vaganten als Verfasser des Textes."
+        answer: true
+        explanation: Latein konnten Gebildete, und ein Lied über Frühling und Liebe widersprach der kirchlichen Lehre. Das passt zu fahrenden Studenten und Klerikern.
+      - type: open-task
+        id: einleitung-schreiben-eigene
+        task: |
+          Schreibe eine Einleitung (vier bis sechs Sätze) zu „In taberna quando sumus“ aus Carl Orffs Carmina Burana für
+          Männerchor und Orchester. Angaben: komponiert 1935/36, uraufgeführt 1937; lateinischer Text aus der
+          mittelalterlichen Sammlung Carmina Burana; Inhalt: Im Wirtshaus wird getrunken und gewürfelt, und alle trinken
+          mit, egal wer sie sind. Lass die Tonart weg.
+        points:
+          - text: Komponist, Titel, Besetzung und Entstehung (Orff, Carmina Burana, 1935/36, uraufgeführt 1937).
+            source: /analysetext/einleitung-schreiben/#erklaerung
+          - text: Textvorlage, Sprache und Inhalt kurz zusammengefasst.
+            source: /analysetext/einleitung-schreiben/#erklaerung
+          - text: Einordnung des Textes in die Trink- und Spielerlieder, mit Hinweis auf Vaganten.
+            source: /weltliche-musik/vaganten-carmina-burana/#erklaerung
+          - text: Eine Frage, die im Hauptteil untersucht wird.
+            source: /analysetext/einleitung-schreiben/#erklaerung
+          - text: Sachlich, ohne Taktangaben und ohne Wertung.
+            kind: form
+        solution: |
+          „In taberna quando sumus“ ist ein Satz aus Carl Orffs Carmina Burana für Männerchor und Orchester,
+          komponiert 1935/36 und 1937 uraufgeführt. Der lateinische Text stammt aus der mittelalterlichen Liedersammlung
+          Carmina Burana des 12. und 13. Jahrhunderts. Er schildert das Treiben im Wirtshaus, wo getrunken und
+          gewürfelt wird und alle mittrinken, gleich welchen Standes. Damit gehört er zu den Trink- und Spielerliedern,
+          die vermutlich von Vaganten stammen. Im Folgenden wird untersucht, mit welchen musikalischen Mitteln Orff die
+          ausgelassene Stimmung im Wirtshaus darstellt.
+  - type: text
+    text: Damit kennst du alle Themen dieser App. Nutze die Selbsteinschätzungen der Kapitel, um zu sehen, was du noch wiederholen solltest.

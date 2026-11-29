@@ -1,0 +1,12 @@
+# Die Gesänge der Messe in ihrer Reihenfolge (nach dem Unterrichtsmaterial und Wikipedia „Gregorianischer Choral“).
+# position: Platz im Gottesdienst, teil: ordinarium (Text immer gleich) oder proprium (Text wechselt mit dem Tag).
+- { name: Introitus, teil: proprium, position: 1 }
+- { name: Kyrie, teil: ordinarium, position: 2 }
+- { name: Gloria, teil: ordinarium, position: 3 }
+- { name: Graduale, teil: proprium, position: 4 }
+- { name: Alleluia oder Tractus, teil: proprium, position: 5 }
+- { name: Credo, teil: ordinarium, position: 6 }
+- { name: Offertorium, teil: proprium, position: 7 }
+- { name: Sanctus und Benedictus, teil: ordinarium, position: 8 }
+- { name: Agnus Dei, teil: ordinarium, position: 9 }
+- { name: Communio, teil: proprium, position: 10 }

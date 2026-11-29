@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Entwicklung der Notation
+description: "Von Neumen ohne Linien bis zur grafischen Notation: Notationsarten erkennen, benennen und zeitlich ordnen."
+scope: |
+  Die Seite zeigt, wie sich die Notenschrift entwickelt hat, und lässt Notationsarten an ihren Merkmalen erkennen und
+  ordnen. Ab dem 9. Jahrhundert: Neumen ohne Linien (adiastematisch), Zeichen über dem Text, die nur die Richtung der
+  Melodie zeigen. In der ersten Hälfte des 11. Jahrhunderts setzt Guido von Arezzo die Neumen auf Linien im
+  Terzabstand, die F-Linie rot, die c-Linie gelb; damit ist die Tonhöhe festgelegt. Seit dem Ende des 12. Jahrhunderts:
+  Quadratnotation, viereckige Noten auf vier Linien mit C- oder F-Schlüssel, Tonhöhe genau, Tondauer kaum. 13. bis 16.
+  Jahrhundert: Mensuralnotation für mehrstimmige Musik, die Tondauern festlegt; ab etwa 1430 mit hohlen, weißen Noten,
+  oft rautenförmig. Ab dem 17. Jahrhundert: heutige Notation mit fünf Linien, runden Notenköpfen, Notenwerten, Taktangabe
+  und Taktstrichen. Im 20. Jahrhundert: grafische Notation der Neuen Musik mit Linien, Flächen und Formen. Die
+  Entwicklung führt Schritt für Schritt zu mehr Genauigkeit: erst die Richtung, dann die Tonhöhe, dann die Dauer, dann
+  der Takt; die grafische Notation gibt bewusst wieder Freiheit.
+blocks:
+  - type: text
+    text: |
+      Den Choral kennst du bisher aus Übertragungen in heutige Noten, ohne Takt und Notenwerte. Im Mittelalter sah er ganz anders aus. Auf dieser Seite lernst
+      du, Notationsarten zu erkennen und in ihre Zeit einzuordnen.
+  - type: section
+    id: einstieg
+    title: Alt oder neu?
+    blocks:
+      - type: figure
+        image: images/notation-quadrat.svg
+        alt: "Bild 1: vier Linien, links ein eckiges Zeichen, darauf schwarze Quadrate, teils übereinander, darunter die Silben Al-le-lu-i-a."
+        caption: "Bild 1"
+        source: eigene Zeichnung (schematisch)
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/notation-neumen.svg
+        alt: "Bild 2: keine Linien, nur kleine Striche und Häkchen über den Silben Al-le-lu-i-a."
+        caption: "Bild 2"
+        source: eigene Zeichnung (schematisch)
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/lied-mit-takt.svg
+        alt: "Bild 3: fünf Linien, Violinschlüssel, Taktangabe 4/4, Noten mit Hals und Taktstriche."
+        caption: "Bild 3"
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: ordering
+        id: notation-entwicklung-einstieg
+        text: Ordne die drei Bilder nach ihrem Alter, das älteste zuerst. Achte darauf, wie genau jedes Bild die Musik festlegt.
+        items:
+          - "Bild 2: Zeichen ohne Linien"
+          - "Bild 1: Quadrate auf vier Linien"
+          - "Bild 3: Noten mit Takt"
+        explanation: "Je genauer, desto jünger: Bild 2 zeigt nur die Richtung der Melodie, Bild 1 die genaue Tonhöhe, Bild 3 auch Dauer und Takt."
+  - type: section
+    id: erklaerung
+    title: Immer genauer
+    blocks:
+      - type: timeline
+        data: notation
+      - type: text
+        text: |
+          Jeder Schritt legt mehr fest: erst die **Richtung** der Melodie, dann mit den Linien die **Tonhöhe**, dann mit
+          der Mensuralnotation die **Dauer**, zuletzt den **Takt**. Die grafische Notation geht einen anderen Weg: Sie
+          lässt den Musizierenden bewusst wieder Freiheit.
+      - type: figure
+        image: images/notation-linien.svg
+        alt: Zwei farbige Linien, oben gelb mit dem Buchstaben c, unten rot mit dem Buchstaben F, darauf und dazwischen Neumenzeichen über den Silben Al-le-lu-i-a.
+        caption: Neumen auf Linien nach Guido von Arezzo, schematisch. Die rote Linie ist die F-Linie (Ton f), die gelbe die c-Linie (Ton c).
+        source: eigene Zeichnung (schematisch)
+        licence: CC-BY-4.0
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Quadratnotation hat vier Linien und volle, viereckige Noten. Die Mensuralnotation hat fünf Linien und oft hohle Rauten mit Hals.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: notation-entwicklung-merkmale
+        text: Was hat jede Notation als Erste festgelegt? Ordne zu.
+        pairs:
+          - left: Neumen ohne Linien
+            right: die Richtung der Melodie
+          - left: Neumen auf Linien
+            right: die genaue Tonhöhe
+          - left: Mensuralnotation
+            right: die Dauer der Töne
+          - left: heutige Notation
+            right: den Takt mit Taktstrichen
+        explanation: Die Notation wurde Schritt für Schritt genauer. Die Quadratnotation übernahm die Tonhöhe von den Neumen auf Linien.
+      - type: single-choice
+        id: notation-entwicklung-mensural
+        text: Welche Notation zeigt dieses Bild?
+        material:
+          - type: figure
+            image: images/notation-mensural.svg
+            alt: Fünf Linien mit einem eckigen Schlüssel, darauf hohle Rauten, die meisten mit Hals, ohne Taktstriche, darunter die Silben A-gnus De-i qui.
+            caption: Achte auf die Zahl der Linien und die Form der Noten.
+            source: eigene Zeichnung (schematisch)
+            licence: CC-BY-4.0
+        options:
+          - text: Mensuralnotation
+            correct: true
+            info: Fünf Linien, hohle Rauten mit Hals, aber noch keine Taktstriche. So sah die weiße Mensuralnotation ab etwa 1430 aus.
+          - text: Quadratnotation
+            correct: false
+            info: Quadratnotation hat vier Linien und volle, viereckige Noten.
+          - text: heutige Notation
+            correct: false
+            info: Heutige Noten haben runde Köpfe, und Taktstriche teilen die Musik in Takte.
+        explanation: Die hohlen Rauten mit Hals verraten die Mensuralnotation. Sie legt fest, wie lang ein Ton dauert.
+      - type: generated
+        id: notation-entwicklung-ordnen
+        given:
+          a: { pick: 1, from: { data: notation } }
+          b: { pick: 1, from: { data: notation } }
+          c: { pick: 1, from: { data: notation } }
+        where: ["a.date < b.date", "b.date < c.date"]
+        task:
+          text: "Bringe die drei Notationsarten in die zeitliche Reihenfolge, die älteste zuerst: {{b.title}}, {{c.title}}, {{a.title}}."
+        answer: { value: "[a.title, b.title, c.title]", compare: order }
+        mistakes:
+          - value: "[c.title, b.title, a.title]"
+            message: Genau umgekehrt. Die älteste Notation legt am wenigsten fest.
+        hint: "Frag dich bei jeder: Zeigt sie nur die Richtung, schon die Tonhöhe, auch die Dauer oder sogar den Takt?"
+      - type: true-false
+        id: notation-entwicklung-grafisch
+        text: Die grafische Notation mit Linien und Formen ist die älteste Art, Musik aufzuschreiben.
+        answer: false
+        explanation: Sie sieht einfach aus, stammt aber aus der Neuen Musik des 20. Jahrhunderts. Sie lässt den Musizierenden bewusst Freiheit.
+        material:
+          - type: figure
+            image: images/notation-grafisch.svg
+            alt: Eine Wellenlinie, ein voller und ein leerer Kreis, ein Dreieck und eine gestrichelte Linie, keine Notenlinien.
+            caption: Ein Beispiel für grafische Notation, schematisch.
+            source: eigene Zeichnung (schematisch)
+            licence: CC-BY-4.0
+  - type: text
+    text: "Als Nächstes: Du lernst, Quadratnotation selbst zu lesen."

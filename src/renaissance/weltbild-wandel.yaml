@@ -1,0 +1,109 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Wandel des Weltbilds
+description: "Vom geozentrischen zum heliozentrischen Weltbild: was sich um 1500 änderte und warum es ein Umbruch war."
+scope: |
+  Die Seite beschreibt den Wandel des Weltbilds am Übergang vom Mittelalter zur Renaissance. Im Mittelalter galt das
+  geozentrische Weltbild: Die Erde steht unbewegt im Mittelpunkt, Mond, Sonne und Planeten kreisen um sie (griechisch
+  ge, Erde). Um 1500 beschrieb Nikolaus Kopernikus das heliozentrische Weltbild: Die Sonne steht in der Mitte, die Erde
+  ist ein Planet unter anderen und kreist um sie (griechisch helios, Sonne); sein Hauptwerk erschien 1543. Man nennt
+  das die kopernikanische Wende. Sie steht für eine neue Haltung: Statt sich nur auf überlieferte Autoritäten zu
+  verlassen, beobachten und berechnen Menschen selbst. Die Erde und mit ihr der Mensch stehen nicht mehr im
+  Mittelpunkt des Weltalls. Typischer Fehler: geozentrisch und heliozentrisch vertauschen.
+blocks:
+  - type: text
+    text: |
+      Die Musik des Mittelalters kennst du jetzt. Auf das Mittelalter folgt die **Renaissance** (französisch „Wiedergeburt“), etwa von 1400 bis 1600: Man entdeckte die Kunst und das Denken der Antike neu. Dabei änderte sich das Denken grundlegend. Auf
+      dieser Seite lernst du den ersten großen Wandel kennen: den des Weltbilds.
+  - type: section
+    id: einstieg
+    title: Was steht in der Mitte?
+    blocks:
+      - type: figure
+        image: images/weltbild-geozentrisch.svg
+        alt: "Schema A: In der Mitte ein blauer Kreis mit der Beschriftung Erde, darum auf Kreisbahnen Mond, Merkur, Venus, Sonne und Mars."
+        caption: "Schema A"
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/weltbild-heliozentrisch.svg
+        alt: "Schema B: In der Mitte ein gelber Kreis mit der Beschriftung Sonne, darum auf Kreisbahnen Merkur, Venus, Erde und Mars."
+        caption: "Schema B"
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: weltbild-wandel-einstieg
+        text: Welches Schema zeigt das Weltbild, das im Mittelalter galt?
+        options:
+          - text: Schema A, die Erde in der Mitte
+            correct: true
+            info: Im Mittelalter stand die Erde unbewegt im Mittelpunkt, alles andere kreiste um sie. Mit bloßem Auge sieht es ja auch so aus.
+          - text: Schema B, die Sonne in der Mitte
+            correct: false
+            info: Dieses Bild setzte sich erst nach Kopernikus durch, am Übergang zur Renaissance.
+        explanation: "Schema A ist das alte, geozentrische Weltbild, Schema B das neue, heliozentrische."
+  - type: section
+    id: erklaerung
+    title: Die kopernikanische Wende
+    blocks:
+      - type: definition
+        term: geozentrisch
+        explanation: Die Erde steht im Mittelpunkt der Welt (griechisch ge, Erde). Das Weltbild des Mittelalters.
+      - type: definition
+        term: heliozentrisch
+        explanation: Die Sonne steht im Mittelpunkt, die Erde kreist um sie (griechisch helios, Sonne). Beschrieben von Nikolaus Kopernikus.
+      - type: text
+        text: |
+          Kopernikus' Hauptwerk erschien **1543**. Man spricht von der **kopernikanischen Wende**. Sie war mehr als eine
+          neue Sternkarte: Die Menschen begannen, selbst zu beobachten und zu rechnen, statt nur den alten Autoritäten zu
+          glauben. Die Erde war nicht mehr der Mittelpunkt des Weltalls. Bis sich das neue Weltbild durchsetzte, dauerte es allerdings noch Jahrzehnte.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "geo = Erde, helio = Sonne. Das Wort sagt, was in der Mitte steht."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: weltbild-wandel-begriffe
+        text: Ordne zu.
+        pairs:
+          - left: geozentrisches Weltbild
+            right: Die Erde steht in der Mitte.
+          - left: heliozentrisches Weltbild
+            right: Die Sonne steht in der Mitte.
+          - left: Nikolaus Kopernikus
+            right: beschrieb das neue Weltbild
+          - left: kopernikanische Wende
+            right: der Umbruch zum neuen Weltbild
+        explanation: Kopernikus' Weltbild gab dem Umbruch seinen Namen.
+      - type: true-false
+        id: weltbild-wandel-mittelalter
+        text: Im Mittelalter glaubte man, die Erde kreise um die Sonne.
+        answer: false
+        explanation: Im Mittelalter galt das geozentrische Weltbild. Dass die Erde um die Sonne kreist, setzte sich erst nach Kopernikus durch.
+      - type: single-choice
+        id: weltbild-wandel-bedeutung
+        text: Warum war die kopernikanische Wende mehr als eine Frage der Astronomie?
+        options:
+          - text: Menschen vertrauten der eigenen Beobachtung und nicht mehr nur der Überlieferung.
+            correct: true
+            info: Diese neue Haltung prägt die ganze Renaissance, auch Kunst und Musik.
+          - text: Die Kirche wurde abgeschafft.
+            correct: false
+            info: Die Kirche blieb mächtig, und der Glaube blieb wichtig. Es änderte sich die Art, die Welt zu erforschen.
+          - text: Die Menschen hörten auf, den Himmel zu beobachten.
+            correct: false
+            info: Im Gegenteil, Beobachtung und Berechnung wurden wichtiger als zuvor.
+        explanation: Die Wende stand für ein neues Denken, das vom Menschen und seiner Vernunft ausgeht.
+      - type: ordering
+        id: weltbild-wandel-folge
+        text: Bringe in die zeitliche Reihenfolge.
+        items:
+          - Im Mittelalter gilt die Erde als Mittelpunkt.
+          - Kopernikus' Hauptwerk erscheint (1543).
+          - Das neue Weltbild setzt sich nach und nach durch.
+        explanation: Erst das alte Weltbild, dann 1543 Kopernikus' Hauptwerk, dann setzte sich das neue Weltbild über Jahrzehnte durch.
+  - type: text
+    text: "Als Nächstes: Auch das Bild vom Menschen wandelte sich, vom Theozentrismus zum Anthropozentrismus."

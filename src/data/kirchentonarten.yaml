@@ -1,0 +1,9 @@
+# Erzeugt von scripts/kirchentonleitern.ts – nicht von Hand ändern.
+# Die sechs Kirchentonleitern als Stufen I–VI der C-Dur-Tonleiter (Ionisch und Äolisch nach Glarean 1547).
+# halbton1/halbton2: Nach diesem Ton der Leiter (1–8) folgt ein Halbtonschritt.
+- { roemisch: I, name: Ionisch, grundton: c, halbton1: 3, halbton2: 7 }
+- { roemisch: II, name: Dorisch, grundton: d, halbton1: 2, halbton2: 6 }
+- { roemisch: III, name: Phrygisch, grundton: e, halbton1: 1, halbton2: 5 }
+- { roemisch: IV, name: Lydisch, grundton: f, halbton1: 4, halbton2: 7 }
+- { roemisch: V, name: Mixolydisch, grundton: g, halbton1: 3, halbton2: 6 }
+- { roemisch: VI, name: Äolisch, grundton: a, halbton1: 2, halbton2: 5 }

@@ -1,0 +1,122 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fachlich korrekt über Musik schreiben
+description: "Beobachtungen zu Melodik, Rhythmik, Harmonik, Dynamik, Tempo, Form und Besetzung mit den richtigen Fachbegriffen formulieren."
+scope: |
+  Die Seite übt fachlich korrekte Formulierungen über Musik, sortiert nach den musikalischen Parametern. Melodik: Die
+  Melodie besteht aus Tonschritten (benachbarte Töne), Tonsprüngen, Akkordbrechungen oder Tonrepetitionen
+  (Tonwiederholungen) und verläuft auf- oder absteigend; der Ambitus ist der Tonumfang mit Angabe der Töne, zum
+  Beispiel c'–f'. Rhythmik: kurze oder lange Notenwerte, ein rhythmisches Ostinato. Harmonik: Dur oder Moll oder eine
+  Kirchentonart, konsonant oder dissonant. Dynamik: forte, piano, crescendo statt laut und leise. Tempo: italienische
+  Tempobezeichnung und ihre Bedeutung, zum Beispiel andante, mittleres Tempo. Artikulation: legato, staccato. Form:
+  zum Beispiel A A B oder A B A. Besetzung (Instrumentation): welche Stimmen und Instrumente. Gute Formulierungen
+  nennen den Fachbegriff, belegen ihn mit Tönen oder Takten und vermeiden Alltagswörter. Typische Fehler: Tonschritt
+  und Tonsprung verwechseln, „laut“ statt eines Dynamikbegriffs, Ambitus ohne Töne.
+blocks:
+  - type: text
+    text: |
+      Du hast viele Notenbeispiele bestimmt. In einer Analyse musst du deine Beobachtungen auch aufschreiben. Auf
+      dieser Seite übst du, sie mit den richtigen Fachbegriffen zu formulieren.
+  - type: section
+    id: einstieg
+    title: Beschreib die Melodie
+    blocks:
+      - type: figure
+        image: images/dies-irae-anfang.svg
+        alt: Der Anfang des Dies irae, acht Töne zwischen c' und f', über den Silben Di-es i-rae, di-es il-la.
+        caption: Der Anfang des Dies irae, diesmal zum Beschreiben.
+        source: eigene Zeichnung nach der gemeinfreien Choralmelodie
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: fachsprache-einstieg
+        text: Welche Beschreibung der Melodie ist fachlich korrekt?
+        options:
+          - text: Die Melodie bewegt sich in Tonschritten und kleinen Sprüngen in einem kleinen Ambitus (c'–f').
+            correct: true
+            info: Fachbegriffe (Tonschritt, Ambitus) und ein Beleg mit Tönen. So schreibt man in einer Analyse.
+          - text: Die Melodie geht ein bisschen hoch und runter und ist ziemlich tief.
+            correct: false
+            info: Das stimmt ungefähr, nutzt aber Alltagswörter. Statt „hoch und runter“ sagt man auf- und absteigend, statt „ziemlich tief“ nennt man die Tonlage oder den Ambitus.
+          - text: Die Melodie besteht aus großen Tonsprüngen.
+            correct: false
+            info: Die Töne liegen fast immer nebeneinander. Das sind Tonschritte, keine großen Sprünge.
+        explanation: Fachbegriff plus Beleg macht eine Beobachtung prüfbar.
+  - type: section
+    id: erklaerung
+    title: Die Parameter und ihre Fachbegriffe
+    blocks:
+      - type: table
+        caption: Fachbegriffe nach Parametern
+        header: [Parameter, So schreibst du darüber]
+        rowHeaders: true
+        rows:
+          - [Melodik, "Tonschritte, Tonsprünge, Tonrepetitionen; auf-, absteigend; Ambitus mit Tönen (c'–f')"]
+          - [Rhythmik, "kurze, lange Notenwerte; rhythmisches Ostinato"]
+          - [Harmonik, "Dur, Moll, Kirchentonart; konsonant, dissonant"]
+          - [Dynamik, "forte, piano, crescendo, decrescendo"]
+          - [Tempo, "Tempobezeichnung und Bedeutung, z. B. andante: mittleres Tempo"]
+          - [Artikulation, "legato, staccato, akzentuiert"]
+          - [Form, "Formteile, z. B. A A B oder A B A"]
+          - [Besetzung, "Stimmen und Instrumente benennen"]
+      - type: definition
+        term: Ambitus
+        explanation: Der Tonumfang einer Melodie vom tiefsten bis zum höchsten Ton, mit den Tönen angegeben (z. B. c'–f').
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Eine gute Beobachtung hat drei Teile: Fachbegriff, Beleg (Töne oder Takte) und, wo möglich, eine Deutung."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: fachsprache-parameter
+        text: Zu welchem Parameter gehört jede Beobachtung?
+        pairs:
+          - left: Ab Takt 9 wird die Musik allmählich lauter (crescendo).
+            right: Dynamik
+          - left: Die Begleitung wiederholt ständig denselben kurzen Rhythmus.
+            right: Rhythmik
+          - left: Das Stück steht in D-Dorisch.
+            right: Harmonik
+          - left: Es singt ein einstimmiger Männerchor ohne Instrumente.
+            right: Besetzung
+        distractors:
+          - Tempo
+        explanation: Jede Beobachtung gehört zu einem Parameter. So kannst du deinen Hauptteil ordnen.
+      - type: single-choice
+        id: fachsprache-dynamik
+        text: Welche Formulierung ist fachlich am besten?
+        options:
+          - text: Der Abschnitt steht im piano.
+            correct: true
+            info: piano ist der Fachbegriff für leise.
+          - text: Der Abschnitt ist leise gespielt.
+            correct: false
+            info: Das ist richtig, aber ohne Fachbegriff. In einer Analyse schreibst du piano.
+          - text: Der Abschnitt hat ein langsames Tempo.
+            correct: false
+            info: Langsam betrifft das Tempo, nicht die Lautstärke. Gefragt war eine Beobachtung zur Dynamik.
+        explanation: Für Dynamik nimmst du die italienischen Fachbegriffe.
+      - type: true-false
+        id: fachsprache-ambitus
+        text: "„Die Melodie hat einen großen Ambitus“ ist ohne weitere Angabe eine vollständige Beobachtung."
+        answer: false
+        explanation: Zum Ambitus gehören die Töne, zum Beispiel „von d bis a''“. Erst dann kann der Leser die Beobachtung prüfen.
+      - type: matching
+        id: fachsprache-tonrepetition
+        text: Ordne jedem Fachbegriff der Melodik seine Bedeutung zu.
+        pairs:
+          - left: Tonrepetition
+            right: derselbe Ton wird wiederholt
+          - left: Tonschritt
+            right: Weg zum benachbarten Ton
+          - left: Tonsprung
+            right: Weg über mindestens einen Ton hinweg
+          - left: Ambitus
+            right: Tonumfang vom tiefsten bis zum höchsten Ton
+        distractors:
+          - Töne eines Akkords gleichzeitig
+        explanation: Bei der Psalmodie hast du die Tonrepetition als Rezitationston kennengelernt. Die übrige Bedeutung beschreibt einen Akkord, keinen Begriff der Melodik.
+  - type: text
+    text: "Als Nächstes: wie ein ganzer Analysetext aufgebaut ist."

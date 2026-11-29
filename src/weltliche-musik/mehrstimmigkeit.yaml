@@ -1,0 +1,132 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Entwicklung der Mehrstimmigkeit
+description: "Parallelorganum, freies Organum, melismatisches Organum: am Notenbild erkennen, Merkmale nennen und zeitlich ordnen."
+scope: |
+  Die Seite zeigt, wie aus dem einstimmigen Choral die ersten mehrstimmigen Gesänge wurden, die Organa (Einzahl
+  Organum). Zur Choralmelodie, der Hauptstimme (Vox principalis), kommt eine zweite Stimme (Vox organalis). Um 900
+  (Musica enchiriadis, gegen 895): Parallelorganum; die zweite Stimme läuft im gleichen Abstand mit, meist eine Quarte
+  oder Quinte tiefer, Oktavverdopplungen kommen vor; Note gegen Note. 11. Jahrhundert: freies Organum; die Stimmen lösen
+  sich vom festen Abstand, es gibt Gegenbewegung (eine Stimme steigt, die andere fällt) und Seitenbewegung (eine Stimme
+  bleibt liegen), weiterhin Note gegen Note. 12. Jahrhundert: melismatisches Organum, zum Beispiel aus Santiago de
+  Compostela (um 1125) und St. Martial in Limoges; die Choralmelodie liegt jetzt unten in lang ausgehaltenen Tönen,
+  darüber singt die Oberstimme viele Töne, ein Melisma, auf jede Silbe. Die Entwicklung führt von der Verstärkung des
+  Chorals zu immer selbstständigeren Stimmen. Das Organum entstand in der Kirchenmusik; im Unterricht steht es am Ende
+  der weltlichen Musik. Typische Fehler: freies und melismatisches Organum verwechseln (Note gegen Note oder viele Töne
+  gegen einen?), die Hauptstimme immer oben vermuten.
+blocks:
+  - type: text
+    text: |
+      Der Choral war einstimmig, und bei weltlicher Musik entstand Mehrstimmigkeit nur zufällig, als Heterophonie oder Bordun. Diese Seite führt zurück in die Kirchenmusik: Du lernst, wie die ersten bewusst mehrstimmigen
+      Gesänge entstanden, und erkennst ihre drei Arten am Notenbild.
+  - type: section
+    id: einstieg
+    title: Zwei Stimmen vergleichen
+    blocks:
+      - type: figure
+        image: images/organum-parallel.svg
+        alt: Zwei Stimmen übereinander auf einem Notensystem. Die obere und die untere Stimme bewegen sich immer gleich, im gleichen Abstand, über den Silben Tu pa-tris sem-pi-ter-nus es.
+        caption: "Ausschnitt 1 (eigene Melodie im Stil des Organums)"
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: number
+        id: mehrstimmigkeit-abstand
+        text: Wie viele Tonstufen liegen in Ausschnitt 1 zwischen der unteren und der oberen Stimme? Zähle beide Töne mit, wie beim Bestimmen eines Intervalls.
+        answer: 4
+        tolerance: 0
+        mistakes:
+          - answer: 3
+            message: Zähl den unteren und den oberen Ton mit. Von d bis g sind es d, e, f, g, also vier Stufen.
+          - answer: 5
+            message: Das wäre eine Quinte. Zähl noch einmal von der unteren Note zur oberen, zum Beispiel d bis g.
+        hint: Nimm das erste Tonpaar d und g und zähle die Stufen dazwischen, beide Töne eingeschlossen.
+        explanation: "Vier Stufen sind eine Quarte. Die untere Stimme läuft immer eine Quarte unter der oberen: ein Parallelorganum."
+  - type: section
+    id: erklaerung
+    title: Drei Arten des Organums
+    blocks:
+      - type: definition
+        term: Organum
+        explanation: Die frühe Mehrstimmigkeit des Mittelalters. Zur Choralmelodie, der Vox principalis, kommt eine zweite Stimme, die Vox organalis.
+      - type: timeline
+        data: mehrstimmigkeit
+      - type: figure
+        image: images/organum-frei.svg
+        alt: "Ausschnitt 2: zwei Stimmen über den Silben Cun-cti-po-tens ge-ni-tor. Wenn die untere steigt, fällt oft die obere, einmal treffen sie sich auf demselben Ton."
+        caption: "Ausschnitt 2: freies Organum. Achte darauf, wie sich die Stimmen gegeneinander bewegen."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/organum-melismatisch.svg
+        alt: "Ausschnitt 3: unten zwei lang ausgehaltene Töne (mit Linie) auf den Silben Cun- und cti-, darüber jeweils viele Töne der Oberstimme."
+        caption: "Ausschnitt 3: melismatisches Organum. Die Linie zeigt den ausgehaltenen Ton der Hauptstimme."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "Frage dich: Note gegen Note oder viele Töne gegen einen? Note gegen Note im gleichen Abstand ist Parallelorganum, Note gegen Note mit Gegenbewegung freies Organum, viele gegen einen melismatisches Organum."
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: mehrstimmigkeit-merkmale
+        text: Ordne jeder Art des Organums ihr Merkmal zu.
+        pairs:
+          - left: Parallelorganum
+            right: Note gegen Note im gleichen Abstand
+          - left: freies Organum
+            right: Note gegen Note, auch in Gegenbewegung
+          - left: melismatisches Organum
+            right: viele Töne über einem ausgehaltenen Ton
+        explanation: Von Art zu Art wird die zweite Stimme selbstständiger.
+      - type: ordering
+        id: mehrstimmigkeit-ordnen
+        text: Bringe die Arten des Organums in die zeitliche Reihenfolge, die früheste zuerst.
+        items:
+          - Parallelorganum
+          - freies Organum
+          - melismatisches Organum
+        explanation: Um 900 das Parallelorganum, im 11. Jahrhundert das freie, im 12. Jahrhundert das melismatische Organum. Die zweite Stimme wird immer freier.
+      - type: single-choice
+        id: mehrstimmigkeit-erkennen
+        text: Welche Art des Organums zeigt dieser Ausschnitt?
+        material:
+          - type: figure
+            image: images/organum-melismatisch.svg
+            alt: Unten zwei lang ausgehaltene Töne mit Linie, darüber jeweils viele Töne der Oberstimme.
+            caption: Achte auf das Verhältnis der beiden Stimmen.
+            source: eigene Zeichnung
+            licence: CC-BY-4.0
+        options:
+          - text: melismatisches Organum
+            correct: true
+            info: Über jedem ausgehaltenen Ton der Hauptstimme singt die Oberstimme viele Töne.
+          - text: freies Organum
+            correct: false
+            info: Im freien Organum gehen die Stimmen noch Note gegen Note. Hier stehen viele Töne gegen einen.
+          - text: Parallelorganum
+            correct: false
+            info: Im Parallelorganum laufen beide Stimmen gleich, Ton für Ton. Hier hält die untere Stimme lange aus.
+        explanation: Viele Töne gegen einen ausgehaltenen Ton sind das Kennzeichen des melismatischen Organums.
+      - type: true-false
+        id: mehrstimmigkeit-oben
+        text: Im melismatischen Organum liegt die Choralmelodie in der oberen Stimme.
+        answer: false
+        explanation: Im melismatischen Organum liegt die Choralmelodie unten, in lang ausgehaltenen Tönen. Die neue Stimme darüber singt die vielen Töne.
+        links:
+          - title: Organum (Wikipedia)
+            url: "https://de.wikipedia.org/wiki/Organum"
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: "Hör ein Parallelorganum aus der Musica enchiriadis: Die zweite Stimme läuft im festen Abstand mit. Klingt das für dich eher wie eine Verstärkung oder wie zwei selbstständige Stimmen?"
+      - type: video
+        youtube: kGnCQKRwMfc
+        title: 'Musica enchiriadis - Secuencia "Rex caeli, Domine maris" (organum paralelo)'
+        channel: "Rafael Fernández de Larrinoa"
+  - type: text
+    text: "Als Nächstes: der Übergang vom Mittelalter zur Renaissance und ein neues Bild von Welt und Mensch."

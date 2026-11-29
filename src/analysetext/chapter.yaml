@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Über Musik schreiben
+summary: Fachlich korrekt formulieren, einen Analysetext gliedern und eine gute Einleitung schreiben.
+pages: [fachsprache, analysetext-aufbau, einleitung-schreiben]
+selfAssessment:
+  pages:
+    - exercises:
+        - /analysetext/fachsprache/#fachsprache-parameter
+        - /analysetext/fachsprache/#fachsprache-dynamik
+        - /analysetext/analysetext-aufbau/#analysetext-aufbau-saetze
+    - exercises:
+        - /analysetext/analysetext-aufbau/#analysetext-aufbau-deutung
+        - /analysetext/einleitung-schreiben/#einleitung-schreiben-ordnen
+        - /analysetext/einleitung-schreiben/#einleitung-schreiben-vaganten

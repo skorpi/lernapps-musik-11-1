@@ -1,0 +1,156 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Aufführungspraxis weltlicher Musik
+description: "Wie weltliche Musik im Mittelalter erklang: Melodie, umspielte Melodie, Bordun und Ostinato, improvisiert."
+scope: |
+  Die Seite erklärt, wie weltliche Musik im Mittelalter aufgeführt wurde. Aufgeschrieben war meist nur die einstimmige
+  Melodie; alles andere wurde improvisiert, also spontan und frei zu einer Vorlage gestaltet. Zur Grundmelodie kommen
+  eine umspielte, variierte Fassung der Melodie, eine rhythmische Begleitung und eine harmonische Begleitung. Die
+  umspielte Melodie erklingt gleichzeitig mit der Grundmelodie; so entsteht Heterophonie, eine zufällige
+  Mehrstimmigkeit, weil eine Melodie zugleich in verschiedenen Varianten erklingt. Ein Ostinato ist ein stetig
+  wiederholter Baustein, zum Beispiel ein Rhythmus oder eine kurze Tonfolge, der eine Melodie begleitet. Ein Bordun ist
+  eine Begleitung aus einem Liegeton und seiner Quinte, ausgehend vom Grundton (bei einer Melodie auf d also d und a).
+  Eine akkordische Begleitung wie heute gab es nicht. Wichtig: Wie die Musik genau klang, weiß man nicht; heutige
+  Aufführungen sind Rekonstruktionen.
+blocks:
+  - type: text
+    text: |
+      Den Choral sang man einstimmig und ohne Instrumente. Bei weltlicher Musik war das anders. Auf dieser Seite
+      lernst du die Bausteine kennen, mit denen Musiker ein Lied begleiteten, und erkennst sie im Notenbild.
+  - type: section
+    id: einstieg
+    title: Vier Stimmen, eine Melodie
+    blocks:
+      - type: text
+        text: Ein Lied auf d, wie es eine kleine Gruppe von Musikern hätte spielen können. Jede Stimme macht etwas anderes.
+      - type: figure
+        image: images/stimme-melodie.svg
+        alt: "Stimme A: acht Töne, die von d' stufenweise bis a' steigen und wieder zu d' fallen."
+        caption: "Stimme A"
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/stimme-umspielt.svg
+        alt: "Stimme B: vierzehn Töne, die denselben Weg von d' über a' zurück zu d' gehen, aber mit zusätzlichen Zwischentönen."
+        caption: "Stimme B"
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/stimme-bordun.svg
+        alt: "Stimme C: viermal derselbe Zweiklang aus d' und a', übereinander notiert."
+        caption: "Stimme C"
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/stimme-ostinato.svg
+        alt: "Stimme D: dreimal dieselbe Folge d', a', a', jede mit einer Klammer und den Zahlen 1, 2, 3 darüber."
+        caption: "Stimme D"
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: single-choice
+        id: auffuehrungspraxis-einstieg
+        text: Welche Stimme spielt eine verzierte Fassung von Stimme A?
+        options:
+          - text: Stimme B
+            correct: true
+            info: B geht denselben Weg wie A, von d' hinauf zu a' und zurück, fügt aber Zwischentöne ein.
+          - text: Stimme C
+            correct: false
+            info: C bleibt die ganze Zeit auf denselben zwei Tönen. Sie folgt der Melodie nicht.
+          - text: Stimme D
+            correct: false
+            info: D wiederholt immer dieselben drei Töne. Mit dem Verlauf der Melodie hat das nichts zu tun.
+        explanation: "B umspielt die Melodie. Erklingen A und B zusammen, hört man dieselbe Melodie in zwei Varianten."
+  - type: section
+    id: erklaerung
+    title: Die Bausteine der Begleitung
+    blocks:
+      - type: text
+        text: Aufgeschrieben war meist nur die Melodie. Die Begleitung wurde **improvisiert**, also spontan und frei zur Melodie gestaltet.
+      - type: figure
+        image: images/stimme-bordun.svg
+        alt: "Stimme C noch einmal: viermal derselbe Zweiklang aus d' und a'."
+        caption: "Ein Bordun: Grundton d und Quinte a klingen die ganze Zeit."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: definition
+        term: Heterophonie
+        explanation: Eine Melodie erklingt gleichzeitig in verschiedenen Varianten, So entsteht eine zufällige Mehrstimmigkeit.
+      - type: definition
+        term: Bordun
+        explanation: Begleitung aus einem Liegeton und seiner Quinte, ausgehend vom Grundton (bei einem Lied auf d also d und a).
+      - type: definition
+        term: Ostinato
+        explanation: Ein stetig wiederholter Baustein, etwa ein Rhythmus oder eine kurze Tonfolge.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Bordun und Ostinato wiederholen sich beide. Der Bordun hält aber Töne aus, das Ostinato wiederholt einen kurzen Baustein in Bewegung.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: auffuehrungspraxis-stimmen
+        text: Ordne jeder Stimme aus dem Einstieg ihre Aufgabe zu.
+        pairs:
+          - left: Stimme A
+            right: Grundmelodie
+          - left: Stimme B
+            right: umspielte Melodie
+          - left: Stimme C
+            right: Bordun
+          - left: Stimme D
+            right: Ostinato
+        distractors:
+          - akkordische Begleitung
+        explanation: Eine akkordische Begleitung wie in heutiger Popmusik gab es im Mittelalter nicht. Begleitet wurde mit Bordun, Ostinato und umspielter Melodie.
+      - type: matching
+        id: auffuehrungspraxis-bordun-g
+        text: Ein Bordun besteht aus Grundton und Quinte. Ordne jedem Lied den passenden Bordun zu.
+        pairs:
+          - left: Lied auf d
+            right: d und a
+          - left: Lied auf g
+            right: g und d
+          - left: Lied auf f
+            right: f und c
+          - left: Lied auf e
+            right: e und h
+        distractors:
+          - g und c
+        explanation: Fünf Stufen über dem Grundton liegt die Quinte. g und c bilden dagegen eine Quarte.
+      - type: true-false
+        id: auffuehrungspraxis-heterophonie
+        text: Heterophonie ist eine sorgfältig komponierte Mehrstimmigkeit mit festgelegten Stimmen.
+        answer: false
+        explanation: Heterophonie entsteht zufällig, weil mehrere Musiker dieselbe Melodie gleichzeitig verschieden ausschmücken. Festgelegt war nur die Melodie.
+      - type: multiple-choice
+        id: auffuehrungspraxis-wissen
+        text: Was weiß man über die Aufführung weltlicher Musik im Mittelalter? Wähle alle zutreffenden Aussagen.
+        options:
+          - text: Meist war nur die einstimmige Melodie aufgeschrieben.
+            correct: true
+            info: Begleitstimmen wurden nicht notiert, sondern improvisiert.
+          - text: Die Begleitung wurde improvisiert.
+            correct: true
+            info: Musiker gestalteten Bordun, Ostinato und Verzierungen spontan.
+          - text: Man weiß genau, wie die Musik klang.
+            correct: false
+            info: Weil vieles nicht aufgeschrieben war, sind heutige Aufführungen Rekonstruktionen.
+          - text: Die Begleitung bestand aus Akkorden wie in der Popmusik.
+            correct: false
+            info: Akkordische Begleitung gab es nicht. Dafür klangen Bordun und Ostinato.
+        explanation: Aufgeschrieben war die Melodie, der Rest entstand beim Spielen. Darum klingt jede heutige Aufführung etwas anders.
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: "Hör „Bache, bene venies“ aus der mittelalterlichen Liedersammlung Carmina Burana (mehr dazu zwei Seiten weiter), gespielt von einem Ensemble für mittelalterliche Musik. Welche Begleitformen erkennst du: Bordun, Ostinato, umspielte Melodie? Bedenke: Jede Aufführung ist eine Rekonstruktion."
+      - type: video
+        youtube: _0tpwzFdum4
+        title: "ENSEMBLE ONI WYTARS 18/19  Bache bene venies Concerto di musica medievale - Ravenna"
+        channel: "demiranis"
+  - type: text
+    text: "Als Nächstes: die Instrumente, auf denen diese Musik gespielt wurde."

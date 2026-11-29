@@ -1,0 +1,107 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Liedarten der Minne
+description: "Die Liedarten der höfischen Lyrik an ihrem Inhalt erkennen: Minnelied, Pastourelle, Tagelied, Kreuzlied, Trauerlied, Spruchlied."
+scope: |
+  Die Seite unterscheidet die Liedarten (Topoi, feste Themen) der höfischen Lyrik des Mittelalters nach ihrem Inhalt.
+  Minnelied (Lied der hohen Minne): unerfüllte Liebe zu einer hochgestellten Frau. Pastourelle: die erfüllte Liebe
+  zwischen einem Ritter und einem Bauernmädchen oder einer Hirtin, also niedere Minne. Tagelied: Der Tagesanbruch
+  trennt das liebende Paar nach einer gemeinsamen Nacht. Kreuzlied: Kreuzzugsthematik, etwa der Abschied vor dem Zug
+  ins Heilige Land oder die Ankunft dort (wie im Palästinalied Walthers von der Vogelweide). Trauerlied (Klagelied):
+  auf den Tod des Dienstherrn. Spruchlied: politische, moralische und soziale Themen. Die mittelalterliche Lyrik
+  schätzte es, bekannte Themen kunstvoll neu zu gestalten; das Ich im Lied ist meist kein persönliches Bekenntnis.
+blocks:
+  - type: text
+    text: |
+      Du kennst hohe und niedere Minne. Die Minnesänger dichteten nicht frei drauflos, sondern über feste Themen. Auf
+      dieser Seite lernst du diese Liedarten an ihrem Inhalt zu erkennen.
+  - type: section
+    id: einstieg
+    title: Morgengrauen
+    blocks:
+      - type: text
+        text: |
+          In einem Lied ruft der Wächter auf der Burgmauer: Der Morgen bricht an! Die Dame weckt ihren Geliebten, und
+          die beiden müssen sich schnell trennen, bevor man sie entdeckt.
+      - type: single-choice
+        id: minne-topoi-einstieg
+        text: Wie würdest du dieses Lied nennen?
+        options:
+          - text: Tagelied
+            correct: true
+            info: Der anbrechende Tag trennt das Liebespaar. Daher der Name.
+          - text: Kreuzlied
+            correct: false
+            info: Ein Kreuzlied handelt vom Kreuzzug ins Heilige Land. Hier geht es um ein Liebespaar am Morgen.
+          - text: Spruchlied
+            correct: false
+            info: Spruchlieder haben politische oder moralische Themen, keine Liebesszene.
+        explanation: Das Tagelied ist nach seiner Situation benannt, dem Tagesanbruch.
+  - type: section
+    id: erklaerung
+    title: Feste Themen
+    blocks:
+      - type: table
+        caption: Die Liedarten und ihr Inhalt
+        header: [Liedart, Inhalt]
+        rowHeaders: true
+        rows:
+          - [Minnelied, "unerfüllte Liebe zu einer hochgestellten Frau (hohe Minne)"]
+          - [Pastourelle, "erfüllte Liebe zwischen Ritter und Bauernmädchen (niedere Minne)"]
+          - [Tagelied, "Der Tagesanbruch trennt das liebende Paar."]
+          - [Kreuzlied, "Kreuzzug ins Heilige Land"]
+          - [Trauerlied, "Klage über den Tod des Dienstherrn"]
+          - [Spruchlied, "politische, moralische und soziale Themen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Das Ich im Minnelied erzählt meist nicht vom eigenen Leben. Der Dichter gestaltet ein bekanntes Thema kunstvoll neu.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: minne-topoi-zuordnen
+        text: Ordne jedem Liedinhalt seine Liedart zu.
+        pairs:
+          - left: Ein Ritter trifft auf dem Feld eine Hirtin und gewinnt ihre Liebe.
+            right: Pastourelle
+          - left: Ein Ritter zieht ins Heilige Land und nimmt Abschied.
+            right: Kreuzlied
+          - left: Der Sänger klagt um seinen verstorbenen Herrn.
+            right: Trauerlied
+          - left: Der Sänger kritisiert den Streit um die Königskrone.
+            right: Spruchlied
+        distractors:
+          - Tagelied
+        explanation: Die Liedart erkennt man am Thema. Ein Tagelied hätte die Trennung im Morgengrauen zum Thema.
+      - type: single-choice
+        id: minne-topoi-pastourelle
+        text: Zu welcher Art der Minne gehört die Pastourelle?
+        options:
+          - text: niedere Minne
+            correct: true
+            info: In der Pastourelle ist die Liebe erfüllt, und das Mädchen ist nicht adlig.
+          - text: hohe Minne
+            correct: false
+            info: Hohe Minne gilt einer unerreichbaren, hochgestellten Dame. Ein Bauernmädchen ist das nicht.
+        explanation: Erfüllte Liebe zu einem einfachen Mädchen ist niedere Minne.
+      - type: true-false
+        id: minne-topoi-palaestina
+        text: Walthers Palästinalied über die Ankunft im Heiligen Land ist ein Kreuzlied.
+        answer: true
+        explanation: Es handelt von der Teilnahme an einem Kreuzzug und vom Heiligen Land. Darum zählt es zu den Kreuzliedern.
+      - type: number
+        id: minne-topoi-liebe
+        text: Wie viele der sechs Liedarten in der Tabelle handeln von einer Liebesbeziehung?
+        answer: 3
+        tolerance: 0
+        mistakes:
+          - answer: 2
+            message: Zähl auch das Tagelied mit. Die Trennung im Morgengrauen betrifft ein Liebespaar.
+          - answer: 4
+            message: Kreuz-, Trauer- und Spruchlied haben andere Themen als die Liebe.
+        hint: Geh die Tabelle Zeile für Zeile durch und frag jeweils, ob ein Liebespaar oder eine geliebte Person vorkommt.
+        explanation: Minnelied, Pastourelle und Tagelied handeln von Liebe. Kreuz-, Trauer- und Spruchlied haben andere Themen.
+  - type: text
+    text: "Als Nächstes: wie eine Strophe des Minnesangs gebaut ist, die Barform."

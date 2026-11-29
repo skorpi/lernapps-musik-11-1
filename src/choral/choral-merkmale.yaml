@@ -1,0 +1,137 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Merkmale und Herkunft des Chorals
+description: "Woran du den Gregorianischen Choral erkennst und woher sein Name kommt: einstimmig, lateinisch, ohne Instrumente, ohne Takt."
+scope: |
+  Die Seite nennt die Merkmale des Gregorianischen Chorals und seine Herkunft. Merkmale: Er ist einstimmig (alle singen
+  dieselbe Melodie), lateinisch (die Sprache der Kirche), ohne Instrumente gesungen und hat keinen Takt; der Rhythmus
+  folgt der Sprache, deshalb hat die heutige Übertragung keine Taktstriche und keine Notenhälse. Er ist Musik für den
+  Gottesdienst, gesungen ohne Begleitung, im Kloster vom Konvent, schwierige Teile von Solisten oder der Schola.
+  Herkunft: Der Choral ist nach Papst Gregor I. (Gregor dem Großen, gestorben 604) benannt. Eine spätere Überlieferung
+  erzählt, Gregor habe die Gesänge gesammelt oder sogar selbst erfunden; Historiker sehen ihn heute nicht als
+  Komponisten oder Herausgeber, der Name sollte den Gesängen Autorität geben. In Rom pflegte die Schola cantorum, eine
+  Sängerschule, die Gesänge (belegt gegen Ende des 7. Jahrhunderts). Karl der Große (748–814) ließ im Frankenreich die
+  unterschiedlichen Gesänge der Regionen durch den römischen Gesang ersetzen, um Liturgie und Reich zu vereinheitlichen.
+blocks:
+  - type: text
+    text: |
+      Im Mittelalter war die Kirche der wichtigste Ort für Musik. Auf dieser Seite lernst du, woran du ihren
+      wichtigsten Gesang, den Gregorianischen Choral, erkennst und woher sein Name kommt.
+  - type: section
+    id: einstieg
+    title: Was ist anders?
+    blocks:
+      - type: figure
+        image: images/dies-irae-anfang.svg
+        alt: Notenbild A, ein Choral, acht Notenköpfe ohne Hälse, ohne Taktangabe und ohne Taktstriche, darunter lateinischer Text.
+        caption: "Ausschnitt A: Anfang des „Dies irae“, ein Gregorianischer Choral."
+        source: eigene Zeichnung nach der gemeinfreien Choralmelodie
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/lied-mit-takt.svg
+        alt: Notenbild B, ein Lied mit der Taktangabe 4/4, Notenhälsen und Taktstrichen nach je vier Noten, darunter die Silbe la.
+        caption: "Ausschnitt B: ein Lied, wie du es aus dem Musikunterricht kennst (Melodie für diese App geschrieben)."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: multiple-choice
+        id: choral-merkmale-vergleich
+        text: Was hat Ausschnitt A, der Choral, im Unterschied zu Ausschnitt B? Wähle alle Unterschiede.
+        options:
+          - text: keine Taktangabe
+            correct: true
+            info: Vorn steht nur der Schlüssel. Der Choral hat keinen festen Takt.
+          - text: keine Taktstriche
+            correct: true
+            info: Ohne Takt gibt es auch keine Taktstriche. Der Rhythmus folgt der Sprache.
+          - text: Notenköpfe ohne Hals
+            correct: true
+            info: Ohne Hals zeigt eine Note keine Dauer an. Wie lang ein Ton ist, ergibt sich aus dem Text.
+          - text: mehrere Töne gleichzeitig
+            correct: false
+            info: In beiden Ausschnitten steht immer nur ein Ton auf einmal. Beide sind einstimmig.
+        explanation: "Dem Choral fehlen Takt, Taktstriche und Notenwerte: Er wird frei im Rhythmus der Sprache gesungen."
+  - type: section
+    id: erklaerung
+    title: Die Merkmale und der Name
+    blocks:
+      - type: table
+        caption: Merkmale des Gregorianischen Chorals
+        header: [Merkmal, Bedeutung]
+        rowHeaders: true
+        rows:
+          - [einstimmig, Alle singen dieselbe Melodie.]
+          - [lateinisch, "Latein war die Sprache der Kirche."]
+          - [ohne Instrumente, "Nur Singstimmen, keine Begleitung."]
+          - [ohne Takt, Der Rhythmus folgt der Sprache.]
+          - [für den Gottesdienst, "Er gehört zur Messe und zum Gebet der Mönche."]
+      - type: text
+        text: |
+          Der Name erinnert an **Papst Gregor I.**, Gregor den Großen (gestorben 604). Später erzählte man, er habe die
+          Gesänge gesammelt oder sie sogar vom Heiligen Geist empfangen. Historiker halten das heute für eine Legende:
+          Der berühmte Name sollte den Gesängen Gewicht geben. In Rom pflegte die **Schola cantorum**, eine
+          Sängerschule, die Gesänge. **Karl der Große** (748–814) ließ im Frankenreich die Gesänge der einzelnen Regionen
+          durch den römischen Gesang ersetzen. So wurde der Choral im ganzen Reich einheitlich gesungen.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Choral heißt hier nicht „Chor mit mehreren Stimmen“. Der Gregorianische Choral ist ein einstimmiger Gesang.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: true-false
+        id: choral-merkmale-gregor
+        text: Papst Gregor I. hat die Melodien des Gregorianischen Chorals selbst komponiert.
+        answer: false
+        explanation: Der Choral trägt nur seinen Namen. Dass Gregor die Gesänge gesammelt oder erfunden habe, ist eine spätere Überlieferung, die Historiker für eine Legende halten.
+        links:
+          - title: Gregorianischer Choral (Wikipedia)
+            url: "https://de.wikipedia.org/wiki/Gregorianischer_Choral"
+      - type: ordering
+        id: choral-merkmale-zeit
+        text: Bringe die Stationen der Geschichte des Chorals in die zeitliche Reihenfolge, das Früheste zuerst.
+        items:
+          - Papst Gregor I. stirbt (604).
+          - In Rom ist die Schola cantorum belegt (Ende des 7. Jahrhunderts).
+          - Karl der Große vereinheitlicht die Gesänge im Frankenreich (um 800).
+        explanation: Gregor lebte um 600, die Schola cantorum ist rund hundert Jahre später belegt, Karl der Große herrschte um 800.
+      - type: matching
+        id: choral-merkmale-karl
+        text: Ordne zu, welche Rolle jeder für den Gregorianischen Choral spielte.
+        pairs:
+          - left: Papst Gregor I.
+            right: gab dem Choral seinen Namen
+          - left: Schola cantorum
+            right: pflegte die Gesänge in Rom
+          - left: Karl der Große
+            right: ließ im Frankenreich überall römisch singen
+        explanation: Gregor ist der Namensgeber, die Schola cantorum die Sängerschule in Rom, Karl der Große vereinheitlichte die Gesänge, um sein Reich auch im Gottesdienst einheitlich zu machen.
+      - type: multiple-choice
+        id: choral-merkmale-erkennen
+        text: "Eine Mitschülerin beschreibt eine Aufnahme: „Ein Männerchor singt auf Latein, alle singen dieselbe Melodie, ohne Begleitung, der Rhythmus fließt frei.“ Welche Merkmale des Chorals hat sie gehört?"
+        options:
+          - text: einstimmig
+            correct: true
+            info: „Alle singen dieselbe Melodie“ heißt einstimmig.
+          - text: lateinisch
+            correct: true
+            info: Gesungen wird auf Latein, der Sprache der Kirche.
+          - text: ohne Instrumente
+            correct: true
+            info: "„Ohne Begleitung“ heißt: nur Stimmen, keine Instrumente."
+          - text: fester Takt
+            correct: false
+            info: Sie hört einen frei fließenden Rhythmus. Ein fester Takt gehört nicht zum Choral.
+        explanation: "Einstimmig, lateinisch, ohne Instrumente und ohne Takt: Die Beschreibung passt zum Gregorianischen Choral."
+  - type: section
+    id: hoeren
+    title: Zum Anhören
+    blocks:
+      - type: text
+        text: Hör in das Dies irae hinein und prüfe die Merkmale aus der Tabelle. Welche hörst du sofort, welche siehst du nur im Notenbild?
+      - type: video
+        youtube: 0LUSgVbAnG0
+        title: Dies Irae (Day of Wrath) - Sequence for Mass of the Dead - Gregorian Chant with English Translation
+        channel: Neumes and Tunes
+      - type: text
+        text: "Als Nächstes: Der Choral kennt zwei Stile. Du lernst sie am Notenbild zu unterscheiden."
