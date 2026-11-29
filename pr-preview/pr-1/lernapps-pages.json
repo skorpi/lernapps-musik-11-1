@@ -1,0 +1,108 @@
+{
+  "format": 1,
+  "strand": "none",
+  "pages": [
+    {
+      "path": "grundlagen/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "musik/tonleiter-ganzton-halbton",
+        "musik/dur-tonleiter-bauen",
+        "musik/tonart-vorzeichen",
+        "musik/intervall-benennen"
+      ]
+    },
+    {
+      "path": "choral/choral-merkmale/",
+      "title": "Merkmale und Herkunft des Chorals"
+    },
+    {
+      "path": "choral/syllabisch-melismatisch/",
+      "title": "Syllabisch und melismatisch"
+    },
+    {
+      "path": "choral/messe-ordinarium-proprium/",
+      "title": "Ordinarium und Proprium"
+    },
+    {
+      "path": "choral/psalmodie/",
+      "title": "Die Psalmodie"
+    },
+    {
+      "path": "notation/notation-entwicklung/",
+      "title": "Die Entwicklung der Notation"
+    },
+    {
+      "path": "notation/quadratnotation-lesen/",
+      "title": "Quadratnotation lesen"
+    },
+    {
+      "path": "kirchentonarten/kirchentonarten-stufen/",
+      "title": "Die sechs Kirchentonleitern"
+    },
+    {
+      "path": "kirchentonarten/kirchentonart-bestimmen/",
+      "title": "Kirchentonarten bestimmen"
+    },
+    {
+      "path": "kirchentonarten/kirchentonart-schreiben/",
+      "title": "Kirchentonarten schreiben"
+    },
+    {
+      "path": "kirchentonarten/choral-tonart-vermuten/",
+      "title": "Die Tonart eines Chorals vermuten"
+    },
+    {
+      "path": "weltliche-musik/auffuehrungspraxis/",
+      "title": "Aufführungspraxis weltlicher Musik"
+    },
+    {
+      "path": "weltliche-musik/instrumente-ma/",
+      "title": "Instrumente des Mittelalters"
+    },
+    {
+      "path": "weltliche-musik/spielleute/",
+      "title": "Die Spielleute"
+    },
+    {
+      "path": "weltliche-musik/vaganten-carmina-burana/",
+      "title": "Vaganten und Carmina Burana"
+    },
+    {
+      "path": "weltliche-musik/minnesang/",
+      "title": "Minnesang"
+    },
+    {
+      "path": "weltliche-musik/minne-topoi/",
+      "title": "Liedarten der Minne"
+    },
+    {
+      "path": "weltliche-musik/barform/",
+      "title": "Kanzonenstrophe und Barform"
+    },
+    {
+      "path": "weltliche-musik/mehrstimmigkeit/",
+      "title": "Die Entwicklung der Mehrstimmigkeit"
+    },
+    {
+      "path": "renaissance/weltbild-wandel/",
+      "title": "Der Wandel des Weltbilds"
+    },
+    {
+      "path": "renaissance/menschenbild-wandel/",
+      "title": "Der Wandel des Menschenbilds"
+    },
+    {
+      "path": "analysetext/fachsprache/",
+      "title": "Fachlich korrekt über Musik schreiben"
+    },
+    {
+      "path": "analysetext/analysetext-aufbau/",
+      "title": "Der Aufbau eines Analysetextes"
+    },
+    {
+      "path": "analysetext/einleitung-schreiben/",
+      "title": "Eine Einleitung schreiben"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Die Entwicklung der Notation
+
+Die Seite zeigt, wie sich die Notenschrift entwickelt hat, und lässt Notationsarten an ihren Merkmalen erkennen und
+ordnen. Ab dem 9. Jahrhundert: Neumen ohne Linien (adiastematisch), Zeichen über dem Text, die nur die Richtung der
+Melodie zeigen. In der ersten Hälfte des 11. Jahrhunderts setzt Guido von Arezzo die Neumen auf Linien im
+Terzabstand, die F-Linie rot, die c-Linie gelb; damit ist die Tonhöhe festgelegt. Seit dem Ende des 12. Jahrhunderts:
+Quadratnotation, viereckige Noten auf vier Linien mit C- oder F-Schlüssel, Tonhöhe genau, Tondauer kaum. 13. bis 16.
+Jahrhundert: Mensuralnotation für mehrstimmige Musik, die Tondauern festlegt; ab etwa 1430 mit hohlen, weißen Noten,
+oft rautenförmig. Ab dem 17. Jahrhundert: heutige Notation mit fünf Linien, runden Notenköpfen, Notenwerten, Taktangabe
+und Taktstrichen. Im 20. Jahrhundert: grafische Notation der Neuen Musik mit Linien, Flächen und Formen. Die
+Entwicklung führt Schritt für Schritt zu mehr Genauigkeit: erst die Richtung, dann die Tonhöhe, dann die Dauer, dann
+der Takt; die grafische Notation gibt bewusst wieder Freiheit.
+
+## Gehört nicht dazu
+
+- Grundwissen Musiktheorie (Notenlesen in allen Schlüsseln, Intervalle, Dur und Moll): nur kurz wiederholt
+- authentische und plagale Kirchentöne, Hypo-Modi, Repercussa, Lokrisch
+- Notre-Dame-Schule (Leonin, Perotin), Ars nova und die Musik der Renaissance selbst
+- Vertonungen des Dies irae aus späteren Epochen (Berlioz, Liszt)
+- eigenes Musizieren und Arrangieren
+
+Alle Seiten des Kapitels: [Scope des Kapitels](../../scope/)
